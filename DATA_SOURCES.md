@@ -18,6 +18,12 @@ Every destination record should ultimately include:
 - Source URL(s), publisher, publication/update date where available, and date checked.
 - Seasonal/event details with year and organizer link; never present a recurring event as confirmed for a future date without current confirmation.
 
+## Curated field guides
+
+The first researched field-guide batch covers Parma, Jeonju, Chengdu, Tucson, Bergen and Tsuruoka. Sources are linked at profile level in `profiles.js`. The batch prioritizes UNESCO profiles, official municipal or destination tourism sources, and national cultural institutions. It includes foodway context, foods to investigate, fieldwork anchors and seasonality notes. Each profile carries a status note about source scope and unresolved details. These are editorial research briefs, not exhaustive histories or endorsements of individual businesses.
+
+Seasonal windows are not equivalent to confirmed event dates. For example, the Jeonju profile reflects official tourism guidance that bibimbap vegetables are at their best in spring and autumn; the Tsuruoka profile reflects official city tourism guidance on a late-April to mid-May sansai window and summer produce. Both must be reconfirmed locally for a specific travel year.
+
 ## Current starter data
 
 The current directory contains 66 unique city names and designation years surfaced by UNESCO’s official Gastronomy-filtered Creative Cities directory. The list is treated as the designation source of record. Matara is separately included as a culinary destination, not as a claimed UNESCO City of Gastronomy. Foodway descriptors are editorial starter text and need independent local/institutional sourcing before detailed publication. The directory must not be described as complete.
@@ -30,3 +36,12 @@ The current directory contains 66 unique city names and designation years surfac
 4. Verify current festival dates directly with organizers before publishing dated listings.
 5. Mark uncertain, historical or interpretive material transparently.
 6. Keep sources in the data record so the UI can expose provenance as the directory expands.
+
+
+## Event and experience publishing rules
+
+- Do not publish a future festival date unless it is confirmed by the organizer for that year.
+- Distinguish recurring annual events, seasonal harvest windows, one-off workshops and permanently available visitor experiences.
+- Link experiences to the operator or official tourism/cultural institution; confirm booking requirements, accessibility, fees and current operation directly.
+- Do not imply that a listed activity is available year-round unless the provider says so.
+- Where Indigenous, sacred or community-held knowledge is involved, prioritize community-led sources and respect restrictions on access, photography and publication.
