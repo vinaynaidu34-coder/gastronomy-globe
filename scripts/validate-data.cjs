@@ -16,6 +16,17 @@ for (const c of cities) {
   if (c.verified) assert.ok(c.year && c.unesco, c.name + ": UNESCO metadata missing");
 }
 assert.equal(cities.filter(c => c.id === "matara" && c.verified === false).length, 1, "Matara must remain clearly non-designated");
+const profileSource = fs.readFileSync("profiles.js", "utf8");
+const profileSandbox = { window: {} };
+vm.runInNewContext(profileSource, profileSandbox);
+const profiles = profileSandbox.window.GASTRONOMY_PROFILES;
+assert.equal(profiles.length, 6, "Expected six researched starter field guides");
+assert.equal(new Set(profiles.map(p => p.id)).size, profiles.length, "Profile IDs must be unique");
+for (const p of profiles) {
+  assert.ok(cities.some(c => c.id === p.id && c.verified), p.name + ": profile must map to a verified UNESCO city");
+  assert.ok(p.overview && p.foods.length >= 3 && p.fieldwork.length >= 1, p.name + ": incomplete field guide");
+  assert.ok(p.sources.length >= 1 && p.sources.every(s => /^https:\/\//.test(s.url)), p.name + ": source URLs required");
+}
 const html = fs.readFileSync("index.html", "utf8");
-for (const asset of ["styles.css", "data.js", "app.js"]) assert.ok(html.includes(asset), "Missing asset reference: " + asset);
-console.log("Data validation passed: " + designated.length + " UNESCO cities; " + cities.length + " total destinations.");
+for (const asset of ["styles.css", "data.js", "profiles.js", "app.js"]) assert.ok(html.includes(asset), "Missing asset reference: " + asset);
+console.log("Data validation passed: " + designated.length + " UNESCO cities; " + cities.length + " total destinations; " + profiles.length + " source-attributed city field guides.");
