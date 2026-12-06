@@ -1,0 +1,68 @@
+# Gastronomy Globe
+
+A free, open-source culinary travel guide focused on UNESCO's Creative Cities Network and the food cultures, landscapes, producers and seasonal experiences connected to place.
+
+**Live source repository:** https://github.com/vinaynaidu34-coder/gastronomy-globe
+
+## Run locally
+
+This is a static HTML/CSS/JavaScript application. From the repository root:
+
+```bash
+python -m http.server 8000
+```
+
+Open http://localhost:8000. A local server is recommended because the application loads separate JavaScript data files.
+
+## Current release
+
+- Responsive editorial homepage and navigation
+- Interactive destination map using Leaflet and OpenStreetMap
+- Searchable and region-filtered starter destination directory
+- UNESCO profile links and explicit starter-data caveats
+- Foodways, markets, producers and seasonality editorial sections
+- Culinary calendar framework
+- Trip planner with destination stops, cost estimates, currency selection and notes
+- Browser-local persistence
+- JSON itinerary and CSV budget exports
+- GitHub Pages deployment workflow
+
+## Scope and data integrity
+
+This project is the **UNESCO-oriented culinary travel application**. It is separate from any food-health, disease-prevalence or molecular-gastronomy research archive.
+
+The current destination file is a starter dataset, not a complete or fully audited inventory of UNESCO Cities of Gastronomy. Records carry provenance and verification caveats. Before adding or promoting a destination, verify its current designation and year against the official UNESCO directory and cite reliable local or institutional sources for cultural claims. A city appearing in the culinary destination list is not automatically a UNESCO-designated City of Gastronomy.
+
+Do not interpret sample seasonal descriptions as confirmed event dates. Event schedules, access, prices, opening hours, trail conditions, transport and operator availability must be checked with local organizers and providers before travel.
+
+## Architecture
+
+- `index.html` — application structure
+- `styles.css` — responsive visual system
+- `app.js` — client-side interface and planner logic
+- `data.js` — structured destination records and source registry
+- `DATA_SOURCES.md` — data standards and primary-source starting points
+- `.github/workflows/deploy.yml` — GitHub Pages deployment
+
+Data and application logic are deliberately separated to support later expansion and migration.
+
+## GitHub Pages
+
+The workflow in `.github/workflows/deploy.yml` deploys the repository root to GitHub Pages when changes are pushed to `main`.
+
+1. Open **Settings → Pages** in this repository.
+2. Under **Build and deployment**, set **Source** to **GitHub Actions**.
+3. Open **Actions** and allow the first workflow run to complete.
+4. The Pages URL will be shown in the deployment workflow and in Settings → Pages. For this repository it is expected to be https://vinaynaidu34-coder.github.io/gastronomy-globe/ once deployment succeeds.
+
+## External services
+
+The map uses OpenStreetMap tiles and Leaflet from public CDNs; fonts are loaded from Google Fonts. These require internet access and are subject to their providers' terms, usage policies and availability. This release does not provide live flight search, bookings, live event availability, user accounts, cloud sync or a backend API.
+
+## Contributing
+
+Please include source URLs, access dates where relevant, and a clear verification status for new factual records. Avoid copying copyrighted guidebook content or images without permission.
+
+## License
+
+MIT. See [LICENSE](LICENSE).
