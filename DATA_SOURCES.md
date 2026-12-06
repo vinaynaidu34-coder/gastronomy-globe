@@ -20,7 +20,7 @@ Every destination record should ultimately include:
 
 ## Current starter data
 
-The first release includes a small number of sample destination records to exercise the map, directory and planner. Their UNESCO labels and years are provisional pending a complete record-by-record audit against UNESCO's current directory. Matara is explicitly included as a culinary destination, not as a claimed UNESCO City of Gastronomy. The directory must not be described as complete.
+The current directory contains 66 unique city names and designation years surfaced by UNESCO’s official Gastronomy-filtered Creative Cities directory. The list is treated as the designation source of record. Matara is separately included as a culinary destination, not as a claimed UNESCO City of Gastronomy. Foodway descriptors are editorial starter text and need independent local/institutional sourcing before detailed publication. The directory must not be described as complete.
 
 ## Verification workflow
 
