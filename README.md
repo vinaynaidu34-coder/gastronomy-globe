@@ -31,7 +31,7 @@ Open http://localhost:8000. A local server is recommended because the applicatio
 
 This project is the **UNESCO-oriented culinary travel application**. It is separate from any food-health, disease-prevalence or molecular-gastronomy research archive.
 
-The current destination file is a starter dataset, not a complete or fully audited inventory of UNESCO Cities of Gastronomy. Records carry provenance and verification caveats. Before adding or promoting a destination, verify its current designation and year against the official UNESCO directory and cite reliable local or institutional sources for cultural claims. A city appearing in the culinary destination list is not automatically a UNESCO-designated City of Gastronomy.
+The directory currently contains 66 unique cities returned by UNESCO’s official Gastronomy-filtered Creative Cities directory, with designation years. The source is the official UNESCO directory; designation status should be rechecked periodically because the network changes. Foodway notes are concise editorial descriptors, not fully researched cultural histories. A separate Matara record is explicitly labelled as a culinary destination, not a UNESCO-designated City of Gastronomy.
 
 Do not interpret sample seasonal descriptions as confirmed event dates. Event schedules, access, prices, opening hours, trail conditions, transport and operator availability must be checked with local organizers and providers before travel.
 
