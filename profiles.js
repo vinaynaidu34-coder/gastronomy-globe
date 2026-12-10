@@ -93,10 +93,7 @@ window.GASTRONOMY_PROFILES = [
       {label:"Tsuruoka tourism — about the city",url:"https://www.tsuruokacity.com/about"}
     ],
     status:"National cultural-agency and official city tourism sources; seasonal windows are indicative, not guaranteed."
-  }
-
-
-  ,
+  },
   {
     id:"uccn-ele-m", name:"Belém", country:"Brazil", focus:"Amazonian biodiversity, island food systems and the Ver-o-Peso market",
     overview:"Belém’s gastronomy is inseparable from its Amazon estuary setting and the exchange between its urban markets and island communities. UNESCO identifies seafood, açaí, cocoa and pupunha among the city’s local products, and describes the historic Ver-o-Peso market as a central food institution. Approach the city through ingredient diversity, riverine supply networks, market work and the knowledge of the people who grow, gather, sell and prepare food. Do not treat Amazonian ingredients or Indigenous food knowledge as generic commodities; seek community-led interpretation.",
