@@ -56,3 +56,14 @@ Four additional city guides have been added: Belém, Dénia, Gaziantep and Phuke
 - Phuket: Hokkien, Peranakan, Malay and Southern Thai influences; Phuket Old Town eateries and traditional dishes; future festival dates remain unconfirmed.
 
 The application now expects ten source-attributed city field guides. The 66-city UNESCO directory remains the starter directory; this batch does not claim to complete the full producer, market, workshop, festival or budget datasets. These require separate, record-level research and validation.
+
+## Researched field-guide batch 3 (10 December 2026)
+
+Four additional city guides have been added: Macao, Hyderabad, Hatay and Belo Horizonte.
+
+- Macao: Macanese gastronomy as intangible cultural heritage; Portuguese, African, Indian, Southeast Asian and Chinese culinary exchange; wet-market research.
+- Hyderabad: Deccan and Nizami foodways; biryani, haleem, Irani chai and Telangana grains and chutneys; Ramadan seasonality is handled using a variable lunar calendar.
+- Hatay: Mediterranean-Levantine foodways, local cheeses, salty yoğurt, aromatic plants and künefe; current venue, safety, reconstruction and access status must be checked before travel.
+- Belo Horizonte: Minas Gerais food culture, Mercado Central, regional products, family agriculture and coffee supply-chain events.
+
+The application now expects fourteen source-attributed city field guides. Historical festival descriptions are not treated as future event confirmations. Market and producer-level operating details remain subject to direct verification.

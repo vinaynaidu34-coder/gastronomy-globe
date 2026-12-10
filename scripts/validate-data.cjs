@@ -20,7 +20,7 @@ const profileSource = fs.readFileSync("profiles.js", "utf8");
 const profileSandbox = { window: {} };
 vm.runInNewContext(profileSource, profileSandbox);
 const profiles = profileSandbox.window.GASTRONOMY_PROFILES;
-assert.equal(profiles.length, 10, "Expected ten researched city field guides after Batch 2");
+assert.equal(profiles.length, 14, "Expected fourteen researched city field guides after Batch 3");
 assert.equal(new Set(profiles.map(p => p.id)).size, profiles.length, "Profile IDs must be unique");
 for (const p of profiles) {
   assert.ok(cities.some(c => c.id === p.id && c.verified), p.name + ": profile must map to a verified UNESCO city");
