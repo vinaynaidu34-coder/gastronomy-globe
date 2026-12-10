@@ -289,10 +289,7 @@ window.GASTRONOMY_PROFILES = [
       {label:"UNESCO — Zahlé 2017 monitoring report",url:"https://www.unesco.org/sites/default/files/medias/fichiers/2025/01/ZAHLE_Monitoring_Report_2017.pdf"}
     ],
     status:"UNESCO city profile and historical monitoring report. The report is not evidence that past projects or venues remain operational; verify current conditions before travel."
-  }
-
-
-  ,
+  },
   {
     id:"uccn-stersnd", name:"Östersund", country:"Sweden", focus:"Jämtland food systems, small-scale artisan producers and sustainable local sourcing",
     overview:"Östersund’s gastronomy is shaped by the sparsely populated Jämtland region and a strong connection between urban consumers and rural producers. UNESCO highlights local sustainable food and the role of Eldrimner, Sweden’s national centre for small-scale artisan food processing, in supporting training and product development. The local REKO-ring model offers a direct relationship between consumers and food producers. Use Östersund to investigate how small-scale production, regional ingredients and food entrepreneurship connect across a rural-urban food system.",
