@@ -161,4 +161,73 @@ window.GASTRONOMY_PROFILES = [
     status:"UNESCO and Thai government sources. Specific vendors, opening hours, event dates and workshop availability require current confirmation."
   }
 
+
+  ,
+  {
+    id:"uccn-acao", name:"Macao", country:"China", focus:"Macanese heritage cuisine at the meeting point of Chinese and Portuguese maritime worlds",
+    overview:"Macao’s food culture grew from centuries of port-city exchange. The official heritage record describes Macanese gastronomy as a blend of Portuguese cooking methods with ingredients and techniques from Africa, India, Southeast Asia and local Chinese traditions. This is not simply generic fusion cuisine: family recipes, maritime trade histories and the continuity of a distinct Macanese community are central to the story. Compare Macanese home-style dishes with Cantonese foodways and the city’s wider international dining culture.",
+    foods:["African chicken","Minchi","Tacho","Macanese curry","Egg tarts","Almond cookies","Pork chop buns"],
+    fieldwork:[
+      {name:"Explore Macao’s wet-market culture",kind:"Market and food-supply study",why:"The official Macao gastronomy portal describes local wet markets, including the Red Market, as places to encounter fresh produce, meat, poultry and fish. Observe the range of ingredients and ask vendors about local versus imported supply.",url:"https://www.gastronomy.gov.mo/"},
+      {name:"Study Macanese gastronomy as intangible heritage",kind:"Living heritage research",why:"Macao’s Cultural Heritage Bureau documents the history and cultural blending behind Macanese gastronomy. Use the official record to distinguish this heritage from broader Portuguese or Cantonese restaurant traditions.",url:"https://www.culturalheritage.mo/en/detail/100032"},
+      {name:"Investigate the Macao Food Festival programme",kind:"Culinary event research",why:"UNESCO identifies the Macao Food Festival as a major event connecting local and international chefs. Treat this as recurring-event background only; confirm the current edition, venue and dates with the tourism bureau.",url:"https://www.unesco.org/en/creative-cities/macao"}
+    ],
+    season:"This guide does not assign harvest windows to Macanese dishes. Market availability reflects a highly connected urban food supply. Festival dates and programmes must be checked with the Macao Government Tourism Office for the intended year.",
+    sources:[
+      {label:"UNESCO — Macao Creative City of Gastronomy",url:"https://www.unesco.org/en/creative-cities/macao"},
+      {label:"Macao Cultural Heritage Bureau — Macanese Gastronomy",url:"https://www.culturalheritage.mo/en/detail/100032"},
+      {label:"Macao official gastronomy portal",url:"https://www.gastronomy.gov.mo/"}
+    ],
+    status:"UNESCO, official cultural-heritage and government gastronomy sources. Respect the distinction between Macanese heritage cuisine and the wider cuisines available in Macao."
+  },
+  {
+    id:"uccn-yderabad", name:"Hyderabad", country:"India", focus:"Deccan foodways, Nizami kitchens and a city-wide everyday food economy",
+    overview:"Hyderabad’s culinary identity reflects the Deccan Plateau and centuries of interaction among Telugu, Deccani, Persianate and Mughal-influenced food traditions. UNESCO describes a city-wide food economy that spans formal restaurants and informal food outlets. Telangana Tourism connects royal-kitchen influences with local staples such as rice, millets and pulses, while the district administration documents dishes including dum biryani, haleem, Irani chai and regional snacks. Read the cuisine beyond its best-known biryani: compare everyday breakfast, tea culture, grain-based foods, chutneys and festival cooking.",
+    foods:["Hyderabadi dum biryani","Haleem","Irani chai","Qubani ka meetha","Sarva pindi","Sakinalu","Gongura pachadi"],
+    fieldwork:[
+      {name:"Compare Old City food traditions",kind:"Urban foodscape study",why:"UNESCO describes Hyderabad’s extensive network of formal and informal food enterprises. Use a walk through the older city districts to compare specialist eateries, tea shops and street-food vendors; verify current access and opening times locally.",url:"https://www.unesco.org/en/creative-cities/hyderabad"},
+      {name:"Study Telangana’s grain, spice and chutney traditions",kind:"Ingredient and cooking study",why:"Telangana Tourism documents rice, millets, pulses, jowar and bajra breads, gongura chutney and regional snacks alongside Hyderabadi dishes.",url:"https://tourism.telangana.gov.in/experience/gastronomy"},
+      {name:"Trace haleem and Ramadan food culture",kind:"Seasonal and religious foodways",why:"The Hyderabad district administration describes haleem as a Ramadan-season food tradition. Treat the lunar calendar as variable and check current local arrangements; do not assume every outlet or event follows the same schedule.",url:"https://hyderabad.telangana.gov.in/culture-heritage/"}
+    ],
+    season:"Haleem is especially associated with Ramadan; the Gregorian dates change each year with the lunar calendar. Other dishes are available across the year, but specific outlets and festival programmes should be checked before travel.",
+    sources:[
+      {label:"UNESCO — Hyderabad Creative City of Gastronomy",url:"https://www.unesco.org/en/creative-cities/hyderabad"},
+      {label:"Telangana Tourism — Gastronomy",url:"https://tourism.telangana.gov.in/experience/gastronomy"},
+      {label:"Hyderabad District Administration — Culture and Heritage / Food",url:"https://hyderabad.telangana.gov.in/culture-heritage/"}
+    ],
+    status:"UNESCO, state tourism and district administration sources. Ramadan dates vary annually; vendor-level details and event programmes require current confirmation."
+  },
+  {
+    id:"uccn-atay", name:"Hatay", country:"Türkiye", focus:"Mediterranean-Levantine foodways, aromatic plants and a multicultural culinary landscape",
+    overview:"Hatay’s gastronomy reflects its position at the meeting point of the Mediterranean, Anatolia and the Middle East, with a long history of trade and cultural exchange. GoTürkiye describes a broad repertoire built from grains, legumes, vegetables, fruits, herbs and spices, while UNESCO highlights the region’s aromatic-plant economy and food-related social initiatives. Künefe is an important specialty, but breakfast cheeses, salty yoğurt, pomegranate syrup and everyday vegetable and grain dishes offer a wider view of local food culture.",
+    foods:["Hatay künefe","Sürk cheese","Hatay tulum çökeleği","Salty yoğurt","Pomegranate syrup","Zahter and local herbs","Haytalı"],
+    fieldwork:[
+      {name:"Study Hatay’s regional cuisine and dairy traditions",kind:"Food heritage and producer research",why:"GoTürkiye documents local cheeses, herb-rich breakfast foods, salty yoğurt, pomegranate syrup and künefe. Use the source to identify product traditions, then verify which producers and shops are currently operating.",url:"https://goturkiye.com/hatay/taste"},
+      {name:"Investigate the Hatay Agriculture Fair and Künefe Festival",kind:"Agriculture and festival research",why:"UNESCO identifies these events as part of the city’s gastronomy and agricultural promotion. This is not a current event listing; verify future dates and operating status with local organizers.",url:"https://www.unesco.org/en/creative-cities/hatay"},
+      {name:"Trace künefe from cheese-making to pastry craft",kind:"Product and craft study",why:"Compare the role of local unsalted künefe cheese, shredded pastry and slow cooking described by the national tourism authority. Ask makers about sourcing and technique rather than assuming a single standardized recipe.",url:"https://goturkiye.com/hatay/taste"}
+    ],
+    season:"GoTürkiye describes pomegranate syrup production using fruit gathered in August–September; treat this as an indicative regional window and confirm current harvest and producer availability. Hatay’s operating conditions and access can change during recovery and reconstruction; verify current official travel notices, transport, venue status and local host guidance before making plans.",
+    sources:[
+      {label:"UNESCO — Hatay Creative City of Gastronomy",url:"https://www.unesco.org/en/creative-cities/hatay"},
+      {label:"GoTürkiye — Taste the Rich Cuisine of Hatay",url:"https://goturkiye.com/hatay/taste"}
+    ],
+    status:"UNESCO and national tourism authority sources. This guide does not imply that any specific venue or activity is currently operating; verify safety, reconstruction, access and producer status before travel."
+  },
+  {
+    id:"uccn-elo-orizonte", name:"Belo Horizonte", country:"Brazil", focus:"Minas Gerais food culture, market sociability and regional agricultural supply",
+    overview:"Belo Horizonte offers an urban entry point into the food culture of Minas Gerais. UNESCO connects the region’s cuisine with a history of cultural exchange and highlights the role of fairs and agricultural producers. Brazil’s national tourism portal describes the Mercado Central as a long-running meeting place with hundreds of stores selling regional cheeses, produce, snacks and other Minas Gerais specialties. Use the market to investigate how rural products, small-scale processors, urban eating and regional identity meet in the city.",
+    foods:["Pão de queijo","Feijão tropeiro","Minas Gerais cheeses","Fresh produce and preserves","Regional sweets","Coffee"],
+    fieldwork:[
+      {name:"Explore Mercado Central with a regional-food lens",kind:"Market and producer discovery",why:"Visit Brasil describes the market as a major place to encounter Minas Gerais cheeses, fruits, vegetables, snacks and regional products. Compare stalls, ask about producer origins and look for seasonal specialties.",url:"https://visitbrasil.com/en/discover-the-delights-of-belo-horizontes-central-market/"},
+      {name:"Research family agriculture and coffee events",kind:"Agriculture and supply-chain study",why:"UNESCO highlights AGRIMINAS and International Coffee Week as events connecting producers, agricultural products and supply chains. Confirm the current calendar and venue with organizers before planning a visit.",url:"https://www.unesco.org/en/creative-cities/belo-horizonte"},
+      {name:"Compare market foods with everyday boteco cooking",kind:"Urban food culture study",why:"Use the Central Market as a starting point, then compare regional dishes and snacks in neighborhood restaurants. Record how cheeses, beans, breads and preserves are used in different settings.",url:"https://www.unesco.org/en/creative-cities/belo-horizonte"}
+    ],
+    season:"The Central Market operates as a year-round food destination, but individual products and agricultural events vary. Coffee and family-agriculture event dates must be confirmed with organizers; this profile does not publish unverified future dates.",
+    sources:[
+      {label:"UNESCO — Belo Horizonte Creative City of Gastronomy",url:"https://www.unesco.org/en/creative-cities/belo-horizonte"},
+      {label:"Visit Brasil — Discover Belo Horizonte’s Central Market",url:"https://visitbrasil.com/en/discover-the-delights-of-belo-horizontes-central-market/"}
+    ],
+    status:"UNESCO and Brazil’s national tourism portal. Verify current market hours, stall availability and future agricultural event dates."
+  }
+
 ];
