@@ -78,3 +78,14 @@ Four additional city guides have been added: Shunde, Popayán, Ensenada and Zahl
 - Zahlé: Bekaa Valley grapes, arak heritage, mezze, Berdawni riverside dining and the Festival of the Vine.
 
 The application now expects eighteen source-attributed city field guides. Future festival dates, seafood availability, market access and producer visits are not inferred from historical sources and require direct confirmation.
+
+## Researched field-guide batch 5 (10 December 2026)
+
+Four additional city guides have been added: Östersund, Rasht, Alba and Burgos.
+
+- Östersund: Jämtland local food systems, REKO-ring direct producer connections, Eldrimner and a self-guided food walk.
+- Rasht: Sefīd-Rūd delta foodways, seasonal fish and produce, Gamaj clay-pot cooking and the Sabzeh Festival as historical context.
+- Alba: white truffle ecology and supply chain, Langhe Roero agriculture, the autumn fair and regional food education.
+- Burgos: Morcilla de Burgos, regional food craft, the Gastronomic District and the Human Motors food-science research programme.
+
+The application now expects twenty-two source-attributed city field guides. Market/producer participation, seasonal product availability, future event dates and public access to research or training programmes require direct confirmation.
