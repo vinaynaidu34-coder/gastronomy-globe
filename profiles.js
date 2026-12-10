@@ -93,5 +93,72 @@ window.GASTRONOMY_PROFILES = [
       {label:"Tsuruoka tourism — about the city",url:"https://www.tsuruokacity.com/about"}
     ],
     status:"National cultural-agency and official city tourism sources; seasonal windows are indicative, not guaranteed."
+  },
+  {
+    id:"uccn-ele-m", name:"Belém", country:"Brazil", focus:"Amazonian biodiversity, island food systems and the Ver-o-Peso market",
+    overview:"Belém’s gastronomy is inseparable from its Amazon estuary setting and the exchange between its urban markets and island communities. UNESCO identifies seafood, açaí, cocoa and pupunha among the city’s local products, and describes the historic Ver-o-Peso market as a central food institution. Approach the city through ingredient diversity, riverine supply networks, market work and the knowledge of the people who grow, gather, sell and prepare food. Do not treat Amazonian ingredients or Indigenous food knowledge as generic commodities; seek community-led interpretation.",
+    foods:["Açaí","Tucupi","Pupunha","Amazonian fish and seafood","Cocoa","Regional herbs and seasonings"],
+    fieldwork:[
+      {name:"Explore the Ver-o-Peso complex",kind:"Historic market and food-system study",why:"The municipal authority describes a complex that includes the open market, meat and iron markets, fish landing/market spaces and the Feira do Açaí. Observe how products arrive and move through the market; ask vendors about sourcing and seasonality.",url:"https://agencia.belem.pa.gov.br/reforma-do-ver-o-peso-e-festejada-em-meio-a-aniversario-da-feira/"},
+      {name:"Study Belém’s food-biodiversity agenda",kind:"Food systems and research",why:"UNESCO documents the city’s focus on food technology, sustainable agrofood systems and links between urban and rural communities. Use this as a framework for further university and community-led research.",url:"https://www.unesco.org/en/creative-cities/belem"}
+    ],
+    season:"This guide does not assign fixed harvest months to Amazonian products. Availability can vary by species, river conditions, producer and supply chain; ask vendors and local producers about what is in season during the visit. No future festival dates are asserted.",
+    sources:[
+      {label:"UNESCO — Belém Creative City of Gastronomy",url:"https://www.unesco.org/en/creative-cities/belem"},
+      {label:"Belém municipal government — Ver-o-Peso complex and market workers (27 March 2026)",url:"https://agencia.belem.pa.gov.br/reforma-do-ver-o-peso-e-festejada-em-meio-a-aniversario-da-feira/"}
+    ],
+    status:"UNESCO city profile and current municipal reporting; ingredient seasonality and individual vendor details require on-site confirmation. Community knowledge should be sourced with consent."
+  },
+  {
+    id:"uccn-e-nia", name:"Dénia", country:"Spain", focus:"Mediterranean fishing, red shrimp and rice shaped by sea and orchard",
+    overview:"Dénia’s food culture connects the Mediterranean fishing economy with local rice, citrus and agricultural products from the Marina Alta. UNESCO describes a local food ecosystem approach that links fresh, seasonal and indigenous produce with sustainable gastronomy. The destination’s official tourism material identifies red shrimp, rice, dried octopus, salted fish and local preparations such as arròs a banda as useful entry points. Study the relationship between fishing, market distribution, cooking and the local landscape rather than reducing the city to one luxury ingredient.",
+    foods:["Gamba roja de Dénia","Arròs a banda","Seafood rice","Dried octopus","Cocas","Salted fish and citrus"],
+    fieldwork:[
+      {name:"Follow the red shrimp from fishing to kitchen",kind:"Sea-to-table field study",why:"The official destination guide documents the fishing, cooking and cultural story of Dénia’s red shrimp. Use it to frame questions about fishing work, landing, distribution and preparation; verify access to working boats or facilities independently.",url:"https://denia.net/en/discover/enogastronomy/explore-our-dishes-and-products/the-soundtrack-of-the-red-shrimp/"},
+      {name:"Explore rice and local products",kind:"Ingredient and landscape study",why:"Dénia’s tourism authority explains the role of rice, nearby wetland cultivation, fish-market products and seafood in local rice dishes.",url:"https://denia.net/en/producto/rice/"},
+      {name:"Observe the Red Prawn creative-cuisine competition",kind:"Culinary event and market venue",why:"The municipal authority reported the 2026 final at Mercat Municipal de Dénia. Treat this as evidence of the event’s recent operation, not confirmation of next year’s date.",url:"https://www.denia.es/es/denia/actualitat/noticia.aspx?id=7626"}
+    ],
+    season:"Fishing, market supply and produce availability vary. Check current local fishery rules, market information and the municipal event calendar before planning around a catch or competition. The 2026 competition report does not confirm a future edition date.",
+    sources:[
+      {label:"UNESCO — Dénia Creative City of Gastronomy",url:"https://www.unesco.org/en/creative-cities/denia"},
+      {label:"Dénia tourism — UNESCO Creative City profile",url:"https://denia.net/en/denia-unesco-creative-city/"},
+      {label:"Dénia tourism — rice and local products",url:"https://denia.net/en/producto/rice/"},
+      {label:"Dénia municipality — 2026 Red Prawn competition",url:"https://www.denia.es/es/denia/actualitat/noticia.aspx?id=7626"}
+    ],
+    status:"UNESCO, official destination and municipal sources. Confirm market access, fishing operations, event dates and current product availability locally."
+  },
+  {
+    id:"uccn-aziantep", name:"Gaziantep", country:"Türkiye", focus:"Silk Road exchange, pistachio craft and a deep regional culinary repertoire",
+    overview:"Gaziantep’s cuisine reflects its position on historic trade routes and the movement of people, ingredients and techniques across southeastern Anatolia. The national tourism authority describes a broad repertoire spanning kebabs, aubergine dishes, stuffed vegetables, soups, pastries and desserts, while UNESCO links gastronomy to intercultural dialogue and local economic life. Antep pistachio and baklava are prominent, but the field guide should extend into everyday meals, spice combinations, preservation and the skill transmitted between generations.",
+    foods:["Antep baklava","Antep pistachios","Beyran","Katmer","Lahmacun","Stuffed vegetables","Kebabs and aubergine dishes"],
+    fieldwork:[
+      {name:"Visit the Emine Göğüş Culinary Museum",kind:"Food heritage museum",why:"GoTürkiye identifies the museum as a place to learn about Gaziantep’s culinary culture. Check current opening hours and any guided-program availability before visiting.",url:"https://goturkiye.com/gaziantep/taste"},
+      {name:"Study baklava and pistachio craft",kind:"Product and craft study",why:"Use the national tourism authority’s account of baklava production and protected product status as a starting point; compare ingredient quality, pastry technique and producer explanations.",url:"https://goturkiye.com/gaziantep/taste"},
+      {name:"Investigate the city’s gastronomy festival programme",kind:"Festival research",why:"UNESCO documents the Pistachio Culture and Art Festival and other local food gatherings. The profile does not assume that historical schedules will repeat; verify current dates with organizers.",url:"https://www.unesco.org/en/creative-cities/gaziantep"}
+    ],
+    season:"Pistachio and other agricultural product availability should be checked with local producers for the travel year. UNESCO’s festival descriptions are not a current event calendar; confirm dates and programme directly before booking.",
+    sources:[
+      {label:"UNESCO — Gaziantep Creative City of Gastronomy",url:"https://www.unesco.org/en/creative-cities/gaziantep"},
+      {label:"GoTürkiye — Gaziantep taste and culinary culture",url:"https://goturkiye.com/gaziantep/taste"},
+      {label:"UNESCO — Gaziantep 2019 monitoring report",url:"https://www.unesco.org/sites/default/files/medias/fichiers/2025/01/GAZIANTEP_Monitoring_Report_2019.pdf"}
+    ],
+    status:"UNESCO and national tourism authority sources. The UNESCO monitoring report describes historical programmes; do not treat its planned or past activities as currently operating."
+  },
+  {
+    id:"uccn-hket", name:"Phuket", country:"Thailand", focus:"Hokkien and Peranakan foodways in a southern Thai island setting",
+    overview:"Phuket’s culinary culture reflects generations of exchange among Hokkien Chinese, Peranakan, Malay and Southern Thai communities. The Thai Government Public Relations Department highlights family-run eateries, traditional breakfast shops, noodle houses and street-food vendors in Phuket Old Town, alongside dishes such as Hokkien noodles, o-tao, lo-ba and o-aew. UNESCO’s city profile connects gastronomy with intergenerational transmission, local food resources and cultural festivals. Approach the cuisine as a living island food culture, not simply a tourist checklist.",
+    foods:["Phuket Hokkien noodles","O-tao","Lo-ba","O-aew","Moo hong","Peranakan and Southern Thai dishes"],
+    fieldwork:[
+      {name:"Take a food-focused walk through Phuket Old Town",kind:"Historic district and everyday foodways",why:"The Thai government’s 2026 feature identifies Old Town as a concentration of long-established local eateries, traditional breakfast spots, noodle shops and street-food vendors. Choose locally owned establishments and ask about family recipes and culinary histories.",url:"https://thailand.prd.go.th/en/content/category/detail/id/2078/iid/507622"},
+      {name:"Trace Hokkien and Peranakan influences",kind:"Cultural food study",why:"Compare noodle, breakfast and snack traditions while documenting which techniques and ingredients reflect Hokkien, Peranakan, Malay and Southern Thai exchange.",url:"https://www.unesco.org/en/creative-cities/phuket"},
+      {name:"Research the Old Town Festival and food heritage programme",kind:"Festival and living heritage research",why:"UNESCO describes the Old Town Festival as a setting for gastronomy, crafts and folk art. Treat this as background only; confirm the next edition’s dates and programme with current local organizers.",url:"https://www.unesco.org/en/creative-cities/phuket"}
+    ],
+    season:"This guide does not assign unverified festival dates or a single island-wide seafood season. Check local market supply, weather conditions and event announcements for the intended travel period.",
+    sources:[
+      {label:"UNESCO — Phuket Creative City of Gastronomy",url:"https://www.unesco.org/en/creative-cities/phuket"},
+      {label:"Thailand Government Public Relations Department — Phuket food culture (30 May 2026)",url:"https://thailand.prd.go.th/en/content/category/detail/id/2078/iid/507622"}
+    ],
+    status:"UNESCO and Thai government sources. Specific vendors, opening hours, event dates and workshop availability require current confirmation."
   }
+
 ];
