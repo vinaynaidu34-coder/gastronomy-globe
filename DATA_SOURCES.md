@@ -67,3 +67,14 @@ Four additional city guides have been added: Macao, Hyderabad, Hatay and Belo Ho
 - Belo Horizonte: Minas Gerais food culture, Mercado Central, regional products, family agriculture and coffee supply-chain events.
 
 The application now expects fourteen source-attributed city field guides. Historical festival descriptions are not treated as future event confirmations. Market and producer-level operating details remain subject to direct verification.
+
+## Researched field-guide batch 4 (10 December 2026)
+
+Four additional city guides have been added: Shunde, Popayán, Ensenada and Zahlé.
+
+- Shunde: Cantonese culinary technique, ingredient freshness and culinary arts education.
+- Popayán: pipián, traditional cooks, peer-reviewed gastronomic tourism research and the municipal Gastronomic Congress.
+- Ensenada: Pacific seafood, fishing and mariculture, seafood carts and the wider Baja California food system.
+- Zahlé: Bekaa Valley grapes, arak heritage, mezze, Berdawni riverside dining and the Festival of the Vine.
+
+The application now expects eighteen source-attributed city field guides. Future festival dates, seafood availability, market access and producer visits are not inferred from historical sources and require direct confirmation.

@@ -225,6 +225,70 @@ window.GASTRONOMY_PROFILES = [
       {label:"Visit Brasil — Discover Belo Horizonte’s Central Market",url:"https://visitbrasil.com/en/discover-the-delights-of-belo-horizontes-central-market/"}
     ],
     status:"UNESCO and Brazil’s national tourism portal. Verify current market hours, stall availability and future agricultural event dates."
+  },
+  {
+    id:"uccn-hnde", name:"Shunde", country:"China", focus:"Cantonese culinary technique and the flavors of the Pearl River Delta",
+    overview:"Shunde is recognized by UNESCO as one of the cradles of Cantonese cuisine. Its culinary approach emphasizes preserving ingredient flavor and balancing texture, aroma, color and freshness. UNESCO also points to the city’s culinary arts academies, making Shunde a useful place to study both everyday food culture and the transmission of professional cooking skills. Treat the city as a lens into Cantonese technique and the Pearl River Delta food environment rather than assuming that one dish represents the region.",
+    foods:["Cantonese cuisine","Freshwater fish preparations","Dim sum","Seasonal river-delta produce","Roasted and steamed dishes"],
+    fieldwork:[
+      {name:"Study Shunde’s culinary technique framework",kind:"Culinary skills research",why:"UNESCO describes Shunde chefs’ attention to ingredient flavor, texture and presentation. Use these descriptors to compare steaming, roasting, stir-frying and other techniques in local meals.",url:"https://www.unesco.org/en/creative-cities/shunde"},
+      {name:"Investigate culinary arts education",kind:"Food knowledge transmission",why:"UNESCO identifies culinary arts academies as part of the city’s gastronomic ecosystem. Research public-facing demonstrations or visitor programmes directly with institutions before planning a visit.",url:"https://www.unesco.org/en/creative-cities/shunde"}
+    ],
+    season:"No city-wide harvest calendar or future festival date is asserted. Freshwater fish and seasonal produce availability should be checked with local markets and restaurants during the intended travel period.",
+    sources:[
+      {label:"UNESCO — Shunde Creative City of Gastronomy",url:"https://www.unesco.org/en/creative-cities/shunde"}
+    ],
+    status:"UNESCO city profile. Named academies, market operators, visitor access and current event programmes still require local verification."
+  },
+  {
+    id:"uccn-opaya-n", name:"Popayán", country:"Colombia", focus:"Traditional Pato cuisine, pipián and the knowledge of traditional cooks",
+    overview:"Popayán’s gastronomy is a cultural inheritance shaped by Indigenous, African and Spanish influences, with food traditions carrying symbolism, ritual and local memory. The city’s best-known preparations include empanadas de pipián, tamales and carantanta. A peer-reviewed study of gastronomic tourism in Popayán provides a useful research complement to official city material. The annual Gastronomic Congress is a practical point of contact with traditional cooks, academic discussion and regional food culture, but each edition’s programme must be checked independently.",
+    foods:["Empanadas de pipián","Tamales de pipián","Carantanta","Champús","Tortilla soup","Traditional preserves and sweets"],
+    fieldwork:[
+      {name:"Attend or research the Gastronomic Congress",kind:"Traditional cooking and knowledge exchange",why:"The municipal government reported the 24th Congress for October 2026, including traditional cuisine, workshops and academic spaces. That edition has passed; use the official municipal page to monitor future announcements rather than assuming next year’s dates.",url:"https://www.popayan.gov.co/NuestraAlcaldia/SaladePrensa/Paginas/Del-22-al-25-de-octubre-Popay%C3%A1n-abre-las-puertas-a-la-XXIV-versi%C3%B3n-del-Congreso-Gastron%C3%B3mico.aspx"},
+      {name:"Study pipián and traditional food tourism",kind:"Food history and culinary research",why:"A peer-reviewed study examines tourist gastronomic satisfaction in Popayán and discusses emblematic local preparations such as empanadas de pipián. Use it to frame interviews with traditional cooks and food producers.",url:"https://link.springer.com/article/10.1186/s42779-019-0044-0"},
+      {name:"Explore the official city tourism material",kind:"Local food orientation",why:"The municipal tourism office publishes visitor material and identifies local dishes and culinary traditions. Check the current edition and any listed public experiences.",url:"https://www.popayan.gov.co/SecretariasyEntidades/Turismo/PublishingImages/Paginas/Material-tur%C3%ADstico-oficial-de-Popay%C3%A1n/Revista%20Popay%C3%A1n%20Encantadora%20Ed.%20N%C2%BA%201.pdf"}
+    ],
+    season:"The Gastronomic Congress is a recurring event, but the 2026 dates are historical and do not confirm a future edition. Verify the current programme with the municipal culture and tourism office.",
+    sources:[
+      {label:"UNESCO — Popayán Creative City of Gastronomy",url:"https://www.unesco.org/en/creative-cities/popayan"},
+      {label:"Popayán municipality — 2026 Gastronomic Congress announcement",url:"https://www.popayan.gov.co/NuestraAlcaldia/SaladePrensa/Paginas/Del-22-al-25-de-octubre-Popay%C3%A1n-abre-las-puertas-a-la-XXIV-versi%C3%B3n-del-Congreso-Gastron%C3%B3mico.aspx"},
+      {label:"Journal of Ethnic Foods — Gastronomic satisfaction in Popayán (2020)",url:"https://link.springer.com/article/10.1186/s42779-019-0044-0"}
+    ],
+    status:"UNESCO, municipal and peer-reviewed research sources. Prioritize traditional cooks and community-led interpretation; do not generalize one recipe or household practice to the whole city."
+  },
+  {
+    id:"uccn-nsenada", name:"Ensenada", country:"Mexico", focus:"Pacific seafood, fishing and mariculture, Baja Med creativity and wine-country links",
+    overview:"Ensenada’s food identity is grounded in its Pacific coast, fishing and mariculture, alongside the agricultural and wine-producing landscape of Baja California. UNESCO highlights the city’s maritime resources and its position as a major wine-producing centre in Mexico. The state tourism authority describes Ensenada’s seafood carts and creative cuisine as distinctive parts of the local food scene. Follow the route from coastal catch and shellfish to street food and regional restaurants, while treating the Valle de Guadalupe wine landscape as a connected but distinct part of the regional food system.",
+    foods:["Fish tacos","Pacific clams and shellfish","Local oysters","Seafood cocktails","Baja Med cuisine","Regional produce"],
+    fieldwork:[
+      {name:"Compare seafood carts and local street food",kind:"Street-food and coastal supply study",why:"Baja California’s official tourism portal describes Ensenada’s seafood carts and the city’s creative cuisine. Observe sourcing, preparation and the relationship between coastal catch and street-food culture.",url:"https://www.bajacalifornia.travel/en/editorial/ensenada-la-gastronomia-mas-creativa"},
+      {name:"Study the seafood-to-table supply chain",kind:"Fishing and mariculture research",why:"UNESCO identifies Ensenada as a centre for fishing and mariculture. Use this context to investigate species, aquaculture, seasonality and sustainable sourcing with local operators.",url:"https://www.unesco.org/en/creative-cities/ensenada"},
+      {name:"Connect coastal cuisine with the regional agricultural landscape",kind:"Regional food-system route",why:"UNESCO describes Ensenada’s wine production and maritime economy as important parts of its gastronomic base. Check current public access and transport before linking coastal and inland visits.",url:"https://www.unesco.org/en/creative-cities/ensenada"}
+    ],
+    season:"Seafood availability is species- and fishery-dependent; check current local catch, shellfish safety notices and harvest restrictions. Winery and agricultural experiences require direct confirmation of current operating hours and transport.",
+    sources:[
+      {label:"UNESCO — Ensenada Creative City of Gastronomy",url:"https://www.unesco.org/en/creative-cities/ensenada"},
+      {label:"Baja California official tourism — Ensenada creative cuisine",url:"https://www.bajacalifornia.travel/en/editorial/ensenada-la-gastronomia-mas-creativa"},
+      {label:"Baja California official tourism — Ensenada culinary treasure",url:"https://www.bajacalifornia.travel/en/editorial/ensenada-a-culinary-treasure-in-baja-california"}
+    ],
+    status:"UNESCO and state tourism sources. Confirm current fishing, shellfish safety, producer access, venue operation and transportation before travel."
+  },
+  {
+    id:"uccn-ahle", name:"Zahlé", country:"Lebanon", focus:"Bekaa Valley grapes, arak heritage and the social culture of the table",
+    overview:"Zahlé’s food culture is closely tied to the Bekaa Valley’s agricultural landscape, especially grapes, wine and arak. UNESCO describes the city’s cafés and traditional food culture as part of its identity, and highlights the Berdawni riverside restaurants as a historic social setting. Approach the city through vineyards, agricultural producers, mezze and the social rituals of shared meals. The Festival of the Vine is a longstanding cultural reference, but current event dates must be confirmed before travel.",
+    foods:["Lebanese mezze","Grape-based products","Arak as a regional heritage product","Traditional breads","Bekaa Valley produce","Riverside restaurant dishes"],
+    fieldwork:[
+      {name:"Trace the grape-growing and arak heritage of the Bekaa",kind:"Agriculture and food heritage study",why:"UNESCO describes grapes, wine and arak as central to Zahlé’s cultural identity. Use this as a starting point for researching local vineyards and producers; verify current visitor access and operating status directly.",url:"https://www.unesco.org/en/creative-cities/zahle"},
+      {name:"Explore the Berdawni riverside dining tradition",kind:"Food and social history",why:"UNESCO identifies the Berdawni River’s waterside restaurants as a longstanding part of Zahlé’s food culture. Confirm current restaurant operations, access and local conditions before visiting.",url:"https://www.unesco.org/en/creative-cities/zahle"},
+      {name:"Research the Festival of the Vine",kind:"Seasonal cultural-event research",why:"UNESCO describes the Festival of the Vine as traditionally held in September. This is historical calendar context, not a confirmed future event date; check the municipality and organizers for current plans.",url:"https://www.unesco.org/en/creative-cities/zahle"}
+    ],
+    season:"UNESCO describes the Festival of the Vine as traditionally taking place in September, but future dates are not confirmed here. Check current local conditions, transport, venue operations and official travel guidance before planning a visit.",
+    sources:[
+      {label:"UNESCO — Zahlé Creative City of Gastronomy",url:"https://www.unesco.org/en/creative-cities/zahle"},
+      {label:"UNESCO — Zahlé 2017 monitoring report",url:"https://www.unesco.org/sites/default/files/medias/fichiers/2025/01/ZAHLE_Monitoring_Report_2017.pdf"}
+    ],
+    status:"UNESCO city profile and historical monitoring report. The report is not evidence that past projects or venues remain operational; verify current conditions before travel."
   }
 
 ];

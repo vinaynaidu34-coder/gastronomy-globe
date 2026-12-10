@@ -20,7 +20,7 @@ Open http://localhost:8000. A local server is recommended because the applicatio
 - Interactive destination map using Leaflet and OpenStreetMap
 - Searchable and region-filtered starter destination directory
 - UNESCO profile links and explicit starter-data caveats
-- Fourteen source-attributed city field guides covering Parma, Jeonju, Chengdu, Tucson, Bergen, Tsuruoka, Belém, Dénia, Gaziantep, Phuket, Macao, Hyderabad, Hatay and Belo Horizonte
+- Eighteen source-attributed city field guides covering Parma, Jeonju, Chengdu, Tucson, Bergen, Tsuruoka, Belém, Dénia, Gaziantep, Phuket, Macao, Hyderabad, Hatay, Belo Horizonte, Shunde, Popayán, Ensenada and Zahlé
 - Fieldwork anchors for producer visits, food workshops, living agricultural heritage and comparative tastings
 - Seasonal guidance that distinguishes indicative produce windows from confirmed event dates
 - Searchable field guides with source and verification notes
