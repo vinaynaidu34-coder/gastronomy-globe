@@ -45,3 +45,14 @@ The current directory contains 66 unique city names and designation years surfac
 - Link experiences to the operator or official tourism/cultural institution; confirm booking requirements, accessibility, fees and current operation directly.
 - Do not imply that a listed activity is available year-round unless the provider says so.
 - Where Indigenous, sacred or community-held knowledge is involved, prioritize community-led sources and respect restrictions on access, photography and publication.
+
+## Researched field-guide batch 2 (10 December 2026)
+
+Four additional city guides have been added: Belém, Dénia, Gaziantep and Phuket. Each guide includes foodways, practical fieldwork anchors, seasonality cautions, source URLs and a verification note. Sources prioritize UNESCO city profiles, municipal reporting, national tourism authorities and official destination organizations.
+
+- Belém: Amazonian ingredients and biodiversity; Ver-o-Peso market complex; island and urban food-system connections.
+- Dénia: Mediterranean fishing, red shrimp, rice and local food ecosystems; municipal reporting confirms the 2026 Red Prawn competition took place, but no future date is inferred.
+- Gaziantep: Silk Road culinary exchange, pistachio and baklava craft, museum research and festival background; historical UNESCO reporting is not treated as a current calendar.
+- Phuket: Hokkien, Peranakan, Malay and Southern Thai influences; Phuket Old Town eateries and traditional dishes; future festival dates remain unconfirmed.
+
+The application now expects ten source-attributed city field guides. The 66-city UNESCO directory remains the starter directory; this batch does not claim to complete the full producer, market, workshop, festival or budget datasets. These require separate, record-level research and validation.
