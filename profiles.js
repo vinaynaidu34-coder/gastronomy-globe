@@ -225,10 +225,7 @@ window.GASTRONOMY_PROFILES = [
       {label:"Visit Brasil — Discover Belo Horizonte’s Central Market",url:"https://visitbrasil.com/en/discover-the-delights-of-belo-horizontes-central-market/"}
     ],
     status:"UNESCO and Brazil’s national tourism portal. Verify current market hours, stall availability and future agricultural event dates."
-  }
-
-
-  ,
+  },
   {
     id:"uccn-hnde", name:"Shunde", country:"China", focus:"Cantonese culinary technique and the flavors of the Pearl River Delta",
     overview:"Shunde is recognized by UNESCO as one of the cradles of Cantonese cuisine. Its culinary approach emphasizes preserving ingredient flavor and balancing texture, aroma, color and freshness. UNESCO also points to the city’s culinary arts academies, making Shunde a useful place to study both everyday food culture and the transmission of professional cooking skills. Treat the city as a lens into Cantonese technique and the Pearl River Delta food environment rather than assuming that one dish represents the region.",
