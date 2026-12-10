@@ -159,10 +159,7 @@ window.GASTRONOMY_PROFILES = [
       {label:"Thailand Government Public Relations Department — Phuket food culture (30 May 2026)",url:"https://thailand.prd.go.th/en/content/category/detail/id/2078/iid/507622"}
     ],
     status:"UNESCO and Thai government sources. Specific vendors, opening hours, event dates and workshop availability require current confirmation."
-  }
-
-
-  ,
+  },
   {
     id:"uccn-acao", name:"Macao", country:"China", focus:"Macanese heritage cuisine at the meeting point of Chinese and Portuguese maritime worlds",
     overview:"Macao’s food culture grew from centuries of port-city exchange. The official heritage record describes Macanese gastronomy as a blend of Portuguese cooking methods with ingredients and techniques from Africa, India, Southeast Asia and local Chinese traditions. This is not simply generic fusion cuisine: family recipes, maritime trade histories and the continuity of a distinct Macanese community are central to the story. Compare Macanese home-style dishes with Cantonese foodways and the city’s wider international dining culture.",
