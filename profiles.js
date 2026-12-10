@@ -291,4 +291,72 @@ window.GASTRONOMY_PROFILES = [
     status:"UNESCO city profile and historical monitoring report. The report is not evidence that past projects or venues remain operational; verify current conditions before travel."
   }
 
+
+  ,
+  {
+    id:"uccn-stersnd", name:"Östersund", country:"Sweden", focus:"Jämtland food systems, small-scale artisan producers and sustainable local sourcing",
+    overview:"Östersund’s gastronomy is shaped by the sparsely populated Jämtland region and a strong connection between urban consumers and rural producers. UNESCO highlights local sustainable food and the role of Eldrimner, Sweden’s national centre for small-scale artisan food processing, in supporting training and product development. The local REKO-ring model offers a direct relationship between consumers and food producers. Use Östersund to investigate how small-scale production, regional ingredients and food entrepreneurship connect across a rural-urban food system.",
+    foods:["Jämtland cheeses","Arctic char","Game and locally sourced meats","Small-scale artisan preserves","Regional dairy and produce"],
+    fieldwork:[
+      {name:"Meet producers through REKO-ring Östersund",kind:"Direct producer connection",why:"The official destination organization describes REKO-ring as a way for consumers to meet and buy directly from local food producers without an intermediary. Check current ordering windows, pickup arrangements and producer participation.",url:"https://visitostersund.se/en/ostersund-creative-city-of-gastronomy/"},
+      {name:"Explore Eldrimner’s artisan food network",kind:"Food craft and skills research",why:"UNESCO identifies Eldrimner as Sweden’s national centre for small-scale artisan food processing, supporting producers through guidance, training and product development.",url:"https://www.unesco.org/en/creative-cities/ostersund"},
+      {name:"Follow the self-guided food walk",kind:"City food orientation",why:"The official destination site publishes a self-guided food walk connecting restaurants, taverns and delicatessens. Check current participating venues before setting out.",url:"https://visitostersund.se/en/self-guided-food-walk-of-ostersund/"}
+    ],
+    season:"Local products vary by producer and season. Use REKO-ring announcements and direct producer information for current availability; do not infer a universal season for game, fish or dairy.",
+    sources:[
+      {label:"UNESCO — Östersund Creative City of Gastronomy",url:"https://www.unesco.org/en/creative-cities/ostersund"},
+      {label:"Visit Östersund — Creative City of Gastronomy and REKO-ring",url:"https://visitostersund.se/en/ostersund-creative-city-of-gastronomy/"},
+      {label:"Visit Östersund — Self-guided food walk",url:"https://visitostersund.se/en/self-guided-food-walk-of-ostersund/"}
+    ],
+    status:"UNESCO and official destination sources. REKO pickup dates, producer participation and food-walk venue details require current confirmation."
+  },
+  {
+    id:"uccn-asht", name:"Rasht", country:"Iran", focus:"Caspian delta foodways, seasonal fish and Gilaki culinary heritage",
+    overview:"Rasht’s food culture is closely tied to the fertile Sefīd-Rūd delta and the Caspian Sea. UNESCO emphasizes local fish species, in-season produce, inherited cooking methods and the use of traditional Gamaj clay pots. The city’s food system links agricultural communities with urban markets and culinary training. Study the relationship between wetlands, rice-growing landscapes, fish supply and herb-rich regional cooking rather than reducing Gilaki cuisine to a short list of dishes.",
+    foods:["Caspian fish preparations","Smoked fish","Gilaki herb-based dishes","Local rice","Seasonal vegetables and produce","Gamaj-pot cooking"],
+    fieldwork:[
+      {name:"Study the Sefīd-Rūd delta food system",kind:"Landscape and ingredient research",why:"UNESCO describes the delta’s natural resources, fish species and in-season products as central to Rasht’s gastronomy. Use this framework to investigate fisheries, agriculture and market supply with local sources.",url:"https://www.unesco.org/en/creative-cities/rasht"},
+      {name:"Research the Sabzeh Festival and Rural Heritage Museum",kind:"Living heritage and food culture",why:"UNESCO describes the Sabzeh Festival as a setting for traditional crafts, folk art and gastronomy, including cooking in Gamaj clay pots. Its historic description is not confirmation of a current programme or date.",url:"https://www.unesco.org/en/creative-cities/rasht"},
+      {name:"Investigate local food training and agro-food workshops",kind:"Food skills and sustainability",why:"UNESCO notes that Rasht offers gastronomy and agro-food vocational training focused on sustainable production and consumption. Verify current public access and programme availability with local institutions.",url:"https://www.unesco.org/en/creative-cities/rasht"}
+    ],
+    season:"Fish and agricultural products are seasonal and species-dependent. UNESCO’s profile does not provide a current harvest calendar; verify local fishing, weather, market supply and access conditions for the intended travel period.",
+    sources:[
+      {label:"UNESCO — Rasht Creative City of Gastronomy",url:"https://www.unesco.org/en/creative-cities/rasht"}
+    ],
+    status:"UNESCO city profile. Specific market vendors, fish species in season, workshops and event dates need local verification before publication as actionable listings."
+  },
+  {
+    id:"uccn-lba", name:"Alba", country:"Italy", focus:"White truffle, Langhe Roero agriculture and the culture of seasonal food fairs",
+    overview:"Alba is the historic centre of the Langhe Roero area in Piedmont and is internationally associated with the white truffle. UNESCO describes a local food economy in which small agricultural and food businesses coexist with larger companies, alongside the city’s links to Slow Food. The White Truffle Fair and Vinum connect local products with public spaces, food education and cultural programming. Use Alba to study the ecology and commerce of truffles, the work of specialist producers and the wider regional food landscape.",
+    foods:["Alba white truffle","Langhe hazelnuts","Regional cheeses","Fresh pasta and tajarin","Seasonal mushrooms","Langhe Roero agricultural products"],
+    fieldwork:[
+      {name:"Explore the Alba White Truffle supply chain",kind:"Seasonal product and producer study",why:"The regional tourism authority explains the white truffle’s biological cycle and its importance to Langhe Monferrato Roero cuisine. Ask local experts about habitat, responsible harvesting and traceability.",url:"https://www.visitlmr.it/en/prodotti/alba-white-truffle"},
+      {name:"Research the International White Truffle Fair",kind:"Seasonal food fair",why:"UNESCO describes the fair as a month-long autumn event in Alba’s historic centre. This is recurring-event context, not confirmation of dates for a future edition; check the municipality and fair organizer.",url:"https://www.unesco.org/en/creative-cities/alba"},
+      {name:"Study Alba’s food and creative-industry connections",kind:"Food culture and regional economy",why:"UNESCO identifies the Bocuse d’Or Italy Academy, food-design initiatives and cross-city exchanges as parts of Alba’s gastronomy ecosystem. Verify public visitor access to any training or industry programme.",url:"https://www.unesco.org/en/creative-cities/alba"}
+    ],
+    season:"The White Truffle Fair is described by UNESCO as an autumn event, and the product’s availability follows a biological cycle. Confirm current harvest conditions, legal collection rules, fair dates and producer access for the travel year.",
+    sources:[
+      {label:"UNESCO — Alba Creative City of Gastronomy",url:"https://www.unesco.org/en/creative-cities/alba"},
+      {label:"Visit Langhe Monferrato Roero — Alba White Truffle",url:"https://www.visitlmr.it/en/prodotti/alba-white-truffle"},
+      {label:"Alba municipality — International White Truffle Fair",url:"https://comune.alba.cn.it/it/news/taglio-del-nastro-per-la-95a-edizione-della-fiera-internazionale-del-tartufo-bianco-dalba-dedicata-al-tema-profondo-rispetto"}
+    ],
+    status:"UNESCO, regional tourism and municipal sources. The cited municipal announcement is for the 2025 edition; future dates and current truffle availability must be checked."
+  },
+  {
+    id:"uccn-rgos", name:"Burgos", country:"Spain", focus:"Castilian food heritage, morcilla craft and food-science research",
+    overview:"Burgos connects regional food traditions with a distinctive research interest in gastronomy, food energy and human evolution. UNESCO describes the city’s Human Motors project and its wider creative gastronomy industry. Morcilla de Burgos is a well-documented regional specialty; the official tourism source explains its ingredients and historical development, including the incorporation of rice. Explore the relationship between traditional processing, regional identity, food science and contemporary culinary practice.",
+    foods:["Morcilla de Burgos","Roast lamb","Local cheeses","Castilian breads","Traditional soups and stews"],
+    fieldwork:[
+      {name:"Study Morcilla de Burgos and its production tradition",kind:"Protected regional product research",why:"The official Burgos tourism site describes the sausage’s ingredients and historical development. Use it to investigate rice, horcal onion, spices and local processing traditions; confirm current producer visits independently.",url:"https://turismoburgos.org/morcilla-de-burgos/"},
+      {name:"Explore the city’s Gastronomic District",kind:"Urban food culture and local business research",why:"UNESCO describes Burgos’ plan for a Gastronomic District in the city centre. Verify the current district map, participating venues and public programming with the local tourism authority.",url:"https://www.unesco.org/en/creative-cities/burgos"},
+      {name:"Investigate the Human Motors research programme",kind:"Food science and human evolution",why:"UNESCO documents Burgos’ research connecting food energy consumption and human evolution, involving the University of Burgos. Treat this as a research lead and confirm current projects and public access with the university.",url:"https://www.unesco.org/en/creative-cities/burgos"}
+    ],
+    season:"No single seasonal window is asserted for morcilla or the wider city cuisine. Confirm current producer access, food-science programme availability and any future gastronomic events directly with local institutions.",
+    sources:[
+      {label:"UNESCO — Burgos Creative City of Gastronomy",url:"https://www.unesco.org/en/creative-cities/burgos"},
+      {label:"Burgos official tourism — Morcilla de Burgos",url:"https://turismoburgos.org/morcilla-de-burgos/"}
+    ],
+    status:"UNESCO and official tourism sources. The Human Motors programme and Gastronomic District require current confirmation before being treated as bookable visitor experiences."
+  }
+
 ];
