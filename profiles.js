@@ -759,4 +759,91 @@ window.GASTRONOMY_PROFILES = [
     status:"UNESCO and official national tourism sources. Plantation visits and masterclasses may be seasonal and village-based; confirm current providers, transport and event dates."
   }
 
+
+  ,
+  {
+    id:"uccn-hetchabri", name:"Phetchaburi", country:"Thailand", focus:"The City of Three Flavors: palm sugar, sea salt, key lime and royal-influenced regional cooking",
+    geographicScope:"Phetchaburi city and province, Thailand, including agricultural communities and coastal areas such as Cha-am and Ban Laem. Some seafood and farm-producer experiences are outside the city centre.",
+    lastVerified:"2026-12-28", verificationStatus:"Verified against UNESCO and the Tourism Authority of Thailand. The cited 2026 City of Three Flavors event took place in May 2026 and is historical; no future edition dates are confirmed.",
+    overview:"Phetchaburi’s cuisine is shaped by biodiversity, coastal and agricultural production, and a meeting of local, royal-court, Chinese and Mon influences. The Tourism Authority of Thailand describes the province as the City of Three Tastes—salty, sweet and sour—through sea salt, key limes and palm sugar. Signature preparations include khao chae, kaeng kua hua tan (toddy-palm curry), khanom cheen thotman and kuaitiao nam daeng. The dessert tradition includes khanom mo kaeng, khanom tan and lod chong namtan khon. Study the relationship between sugar-palm landscapes, salt production, local ingredients and community food artisans.",
+    foods:["Khao chae","Kaeng kua hua tan (toddy-palm curry)","Khanom cheen thotman","Kuaitiao nam daeng","Khanom mo kaeng","Khanom tan","Lod chong namtan khon","Sea salt, key lime and palm sugar"],
+    fieldwork:[
+      {name:"Trace Phetchaburi's palm-sugar production",kind:"Agricultural processing and artisan craft",why:"The Tourism Authority of Thailand identifies palm sugar as one of the province's defining ingredients and links it to local desserts and cooking. Seek out local sugar-palm producers and confirm whether demonstrations, farm visits or direct sales are currently offered.",url:"https://www.tatnews.org/2021/11/phetchaburi-honoured-with-unesco-creative-city-of-gastronomy-status/"},
+      {name:"Compare the three-flavour ingredient system",kind:"Regional ingredient and food-systems study",why:"The Tourism Authority of Thailand describes sea salt, key limes and palm sugar as the salty, sour and sweet foundations of Phetchaburi's food identity, alongside direct farm-to-food-business supply chains. Use this framework to compare producer practices and local dishes.",url:"https://www.tatnews.org/2021/11/phetchaburi-honoured-with-unesco-creative-city-of-gastronomy-status/"},
+      {name:"Explore the local dessert and royal-influenced food repertoire",kind:"Culinary heritage and technique research",why:"The national tourism authority documents khao chae, toddy-palm curry, khanom cheen thotman, khanom mo kaeng, khanom tan and lod chong namtan khon. Ask local cooks and family producers about seasonal variations and recipe transmission.",url:"https://www.tatnews.org/2021/11/phetchaburi-honoured-with-unesco-creative-city-of-gastronomy-status/"},
+      {name:"Monitor the City of Three Flavors public food programme",kind:"Food event and community workshops",why:"Tourism Thailand documented a City of Three Flavors event at Phra Nakhon Khiri in May 2026 with local dishes and DIY workshops. Those dates have passed; use the official event listing as a precedent and check for a future edition before planning around it.",url:"https://www.tourismthailand.org/Articles/unesco-creative-city-of-gastronomy-en"}
+    ],
+    season:"The Tourism Authority of Thailand identifies local salt, key lime and palm sugar production but does not provide a complete harvest calendar. Verify producer schedules and coastal seafood availability. The 22–24 May 2026 City of Three Flavors event is historical, not a future date.",
+    sources:[
+      {label:"UNESCO — Phetchaburi Creative City of Gastronomy",url:"https://www.unesco.org/en/creative-cities/phetchaburi"},
+      {label:"Tourism Authority of Thailand — Phetchaburi's UNESCO gastronomy heritage",url:"https://www.tatnews.org/2021/11/phetchaburi-honoured-with-unesco-creative-city-of-gastronomy-status/"},
+      {label:"Tourism Thailand — City of Three Flavors event (22–24 May 2026)",url:"https://www.tourismthailand.org/Articles/unesco-creative-city-of-gastronomy-en"}
+    ],
+    status:"UNESCO and Thailand's national tourism authority. Phetchaburi province includes coastal and rural food systems beyond the urban centre; confirm producer visits and future event dates."
+  },
+  {
+    id:"uccn-oen", name:"Rouen", country:"France", focus:"Norman terroir, Rouen-style duck, orchard products, cheeses, cider and producer-led markets",
+    geographicScope:"Rouen city and the Seine Valley/Normandy supply region. Fruit routes, orchards and some producers are located outside the urban centre.",
+    lastVerified:"2026-12-28", verificationStatus:"Verified against UNESCO and the official Visit Rouen destination authority. Published market hours and bookable tasting experiences should be reconfirmed before visiting.",
+    overview:"Rouen’s gastronomy reflects its historic port role and its position as a cultural and commercial centre for Normandy. UNESCO highlights the city's local produce, restaurant sector, Fête du Ventre and bakery training. Visit Rouen documents Rouen-style duck, Norman cheeses such as Camembert, Livarot and Neufchâtel, scallops, cider, Calvados, Pommeau, apple douillons and mirlitons. The city's food culture is closely connected to local markets and the Seine Valley orchards, where apples, pears and cherries are sold directly by growers. Study Rouen as a bridge between the city market, Normandy's agricultural hinterland and the regional culinary craft economy.",
+    foods:["Canard à la rouennaise (Rouen-style duck)","Camembert, Livarot and Neufchâtel cheeses","Scallops and seafood","Farmhouse cider","Calvados and Pommeau","Apple douillons","Mirlitons de Rouen","Apples, pears and cherries"],
+    fieldwork:[
+      {name:"Visit Marché Saint-Marc with a local food guide",kind:"Market, producer and tasting experience",why:"Visit Rouen lists a guided market experience with a gastronomy specialist, producer meetings and tastings of local products. The official listing includes the market address and an activity description; check current dates, language, price and booking availability.",url:"https://en.visiterouen.com/book/saint-marcs-market-the-taste-in-your-basket-rouen-en-4216406/"},
+      {name:"Explore Rouen's local markets and Norman food districts",kind:"Market and regional product discovery",why:"The destination authority identifies Marché Saint-Marc as the city's oldest and largest market and documents other local markets with cheese, seafood and sweet products. Check current trading days and hours before visiting.",url:"https://en.visiterouen.com/heritages/gastronomy/rouen-gourmande/"},
+      {name:"Follow the Seine Valley Fruit Route",kind:"Orchard and short-supply-chain research",why:"Visit Rouen describes orchards of apples, pears and cherries along the Seine and notes that growers sell fruit directly at the roadside. Confirm harvest windows and farm-gate access with growers before travelling outside the city.",url:"https://en.visiterouen.com/heritages/gastronomy/from-the-basket-to-the-plate/"},
+      {name:"Research Rouen à Table! and the Fête du Ventre",kind:"Food festival and culinary exchange",why:"UNESCO documents the Fête du Ventre as a major event for Normandy's gastronomic heritage, while Visit Rouen describes Rouen à Table! as a citywide autumn event. Event editions and dates change; consult the current organizer calendar.",url:"https://en.visiterouen.com/heritages/gastronomy/rouen-creative-city-of-gastronomy-unesco/"}
+    ],
+    season:"Visit Rouen describes autumn food events and the Seine Valley fruit route; apple, pear and cherry harvests vary by producer and year. Exact event dates and current market schedules must be confirmed.",
+    sources:[
+      {label:"UNESCO — Rouen Creative City of Gastronomy",url:"https://www.unesco.org/en/creative-cities/rouen"},
+      {label:"Visit Rouen — Rouen, UNESCO Creative City",url:"https://en.visiterouen.com/heritages/gastronomy/rouen-creative-city-of-gastronomy-unesco/"},
+      {label:"Visit Rouen — In the belly of Rouen",url:"https://en.visiterouen.com/heritages/gastronomy/in-the-belly-of-rouen/"},
+      {label:"Visit Rouen — Rouen Gourmande and Saint-Marc Market",url:"https://en.visiterouen.com/heritages/gastronomy/rouen-gourmande/"},
+      {label:"Visit Rouen — From basket to plate",url:"https://en.visiterouen.com/heritages/gastronomy/from-the-basket-to-the-plate/"}
+    ],
+    status:"UNESCO and official destination authority sources. Orchard experiences extend into the Seine Valley; confirm harvest timing, producer access, market hours and future festival dates."
+  },
+  {
+    id:"uccn-aint-etersbrg", name:"Saint Petersburg", country:"Russian Federation", focus:"Multi-ethnic imperial and northern Russian food traditions, historic hospitality and contemporary culinary festivals",
+    geographicScope:"Saint Petersburg city, Russian Federation. The city's culinary identity reflects multiple regional and international influences; this guide does not treat one menu as representative of all residents or communities.",
+    lastVerified:"2026-12-28", verificationStatus:"Verified against UNESCO and the official Saint Petersburg travel portal. Festival listings on the UNESCO profile are programme references; current events, venue operation and travel conditions require independent confirmation.",
+    overview:"Saint Petersburg's cuisine reflects its history as a multi-ethnic imperial port and cultural centre, with Russian and other culinary traditions meeting in the city's restaurants and households. UNESCO describes the city's effort to preserve historical Saint Petersburg cuisine while supporting new culinary projects and professional exchange. The official city travel portal offers a restaurant directory with examples of Russian dishes such as pies, pancakes, dumplings, caviar, carp and moose stew, alongside pickled vegetables and preserves. These are examples from selected venues, not an exhaustive or exclusive city menu. Use the city to explore how historic hospitality, imperial-era food culture and contemporary culinary entrepreneurship intersect.",
+    foods:["Russian pies and pirozhki","Pancakes and blini","Dumplings and pelmeni","Fish and freshwater carp","Caviar and traditional appetizers","Pickled vegetables and preserves","Regional soups and meat dishes"],
+    fieldwork:[
+      {name:"Use the official city travel portal's restaurant directory",kind:"Local restaurant and menu research",why:"The official Saint Petersburg travel portal maintains a 'Where to eat' directory with venue profiles and examples of Russian cuisine. Use it to identify current options, then confirm opening hours, menus, reservations and operating status directly with each venue.",url:"https://visit-petersburg.ru/en/leisure/restorany/"},
+      {name:"Explore historic Russian cuisine through selected city venues",kind:"Food history and dining traditions",why:"The city portal's Katyusha profile describes pies, pancakes, dumplings, caviar, carp and moose stew, and offers dumpling-making masterclasses. Treat this as one restaurant's menu and experience, not a citywide culinary definition; confirm current availability with the venue.",url:"https://visit-petersburg.ru/en/leisure/restorany/tp-199356-katyusha/"},
+      {name:"Research the Saint Petersburg Cuisine initiative",kind:"Culinary identity and small-business research",why:"UNESCO describes the city's 'Saint Petersburg Cuisine' project and gastronomic card as efforts to promote local culinary identity and support small and medium-sized businesses. Verify current project status and any public route or card availability with the city programme.",url:"https://www.unesco.org/en/creative-cities/saint-petersburg"},
+      {name:"Track the Restaurant Festival, Maslenitsa and other food events",kind:"Seasonal event and culinary exchange",why:"UNESCO lists the Saint Petersburg Restaurant Festival, Oh Yes! Food!, Maslenitsa and MeGustro among the city's gastronomic events. These are recurring programme references, not confirmed future dates; consult the current official event calendar.",url:"https://www.unesco.org/en/creative-cities/saint-petersburg"}
+    ],
+    season:"UNESCO lists recurring gastronomic festivals but does not confirm future dates in the profile. Check current city event listings, restaurant operations and travel guidance shortly before planning.",
+    sources:[
+      {label:"UNESCO — Saint Petersburg Creative City of Gastronomy",url:"https://www.unesco.org/en/creative-cities/saint-petersburg"},
+      {label:"Official Saint Petersburg travel portal — Where to eat",url:"https://visit-petersburg.ru/en/leisure/restorany/"},
+      {label:"Official Saint Petersburg travel portal — Katyusha restaurant profile",url:"https://visit-petersburg.ru/en/leisure/restorany/tp-199356-katyusha/"},
+      {label:"Official Saint Petersburg travel portal",url:"https://visit-petersburg.ru/en/"}
+    ],
+    status:"UNESCO and official city travel portal sources. Menu examples are venue-specific, not universal; verify current venue operations, events and travel conditions before visiting."
+  },
+  {
+    id:"uccn-anta-aria-da-eira", name:"Santa Maria da Feira", country:"Portugal", focus:"Fogaça da Feira, Fogaceiras heritage, seasonal agricultural products and community food traditions",
+    geographicScope:"Santa Maria da Feira municipality in the Porto Metropolitan Area, northern Portugal. Several agricultural products and community food traditions are distributed across the municipality's parishes and surrounding rural areas.",
+    lastVerified:"2026-12-28", verificationStatus:"Verified against UNESCO, the municipal government and ICFG member-city profile. Annual event traditions are documented, but future programme details and visitor access require confirmation.",
+    overview:"Santa Maria da Feira's culinary identity is strongly linked to Fogaça da Feira, a certified traditional sweet bread associated with the Fogaceiras Festival and a centuries-old vow to São Sebastião. The municipal heritage portal also documents Regueifa Doce, seasonal agricultural products, fish, meat, dairy, craft beer and Châmoa liqueur and wine. Local food heritage is embedded in community rituals such as the annual Fogaceiras procession, Easter baking, corn-husking gatherings and the grape harvest. Study the city through its bread-making traditions, food festivals, local agriculture and the way culinary heritage supports cultural identity and community participation.",
+    foods:["Fogaça da Feira","Regueifa Doce","Caladinhos","Trouxas de Santa Maria","Local fish and meat dishes","Dairy products","Kiwi fruit, blueberries and strawberries","Feirense craft beer and Châmoa"],
+    fieldwork:[
+      {name:"Learn about Fogaça da Feira and its certified production",kind:"Traditional bread craft and local product",why:"The municipal government identifies Fogaça da Feira as the emblematic sweet bread of the municipality and links it to local history and the Fogaceiras Festival. Use the municipal product information to research its shape, baking tradition and certified production; confirm current bakery visits directly.",url:"https://cm-feira.pt/gastronomic-heritage"},
+      {name:"Research the Fogaceiras Festival and annual procession",kind:"Living heritage and community ritual",why:"The municipality documents the festival's origins in 1500 and its annual recreation on 20 January. The recurring date is historical context, not a confirmation of the next edition's programme; check the municipality's event announcements and access arrangements.",url:"https://cm-feira.pt/gastronomic-heritage"},
+      {name:"Explore Regueifa Doce and Easter food customs",kind:"Seasonal baking and household tradition",why:"The municipal heritage material describes Regueifa Doce as an Easter-season sweet bread traditionally prepared by family matriarchs and shared with relatives and godchildren. Ask local bakeries about seasonal production and current visitor demonstrations.",url:"https://cm-feira.pt/web/guest/foga%C3%A7a-da-feira1"},
+      {name:"Trace the municipality's agricultural and dairy food system",kind:"Local producer and seasonal agriculture research",why:"The municipal heritage portal identifies kiwi, blueberries, strawberries, purple passion fruit, vegetables, fish, meat and dairy as parts of the local food economy. Use its product links to find producers and confirm direct visits, harvest windows and farm-gate sales.",url:"https://cm-feira.pt/gastronomic-heritage"}
+    ],
+    season:"The Fogaceiras Festival is traditionally held on 20 January and Regueifa Doce is associated with Easter. These are recurring cultural windows, not confirmation of future event programmes. Fruit harvests and producer visits are seasonal; confirm directly.",
+    sources:[
+      {label:"UNESCO — Santa Maria da Feira Creative City of Gastronomy",url:"https://www.unesco.org/en/creative-cities/santa-maria-da-feira"},
+      {label:"Santa Maria da Feira municipal government — Gastronomic heritage",url:"https://cm-feira.pt/gastronomic-heritage"},
+      {label:"Santa Maria da Feira municipal government — Fogaça and Regueifa Doce",url:"https://cm-feira.pt/web/guest/foga%C3%A7a-da-feira1"},
+      {label:"ICFG — Santa Maria da Feira member-city profile",url:"https://icfg.global/cities/members/santa-maria-da-feira"}
+    ],
+    status:"UNESCO, municipal and ICFG sources. Food experiences extend across the municipality; confirm bakery visits, farm access, seasonal production and future festival details."
+  }
+
 ];
