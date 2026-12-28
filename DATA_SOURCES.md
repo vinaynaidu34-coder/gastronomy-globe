@@ -122,3 +122,14 @@ Four additional city guides have been added: Bendigo, Bergamo, Mérida and Porto
 - Portoviejo: Montubio foodways, viche, tonga, plantain and peanut ingredients, Mercadazo, Culinary Cup, food festivals and the Universidad Técnica de Manabí Culinary Lab.
 
 All four profiles record geographic scope, last-verified date and verification status. Published market hours, experience prices, recurring festival descriptions and venue programmes are treated as leads requiring confirmation, not guaranteed current availability.
+
+## Researched field-guide batch 9 (28 December 2026)
+
+Four additional city guides have been added: Yangzhou, Overstrand Hermanus, Bohicon and Buraidah.
+
+- Yangzhou: Huaiyang cuisine, morning tea (zaocha), Fuchun Teahouse, shaomai and dim sum, culinary training and food-themed festivals.
+- Overstrand Hermanus: Cape South Coast wine routes, Pinot Noir and Chardonnay, abalone aquaculture, artisanal cheese, farm stalls and regional culinary events. The designation covers multiple towns across a coastal region.
+- Bohicon: Afitin, Houawélio and Bômiho; the agricultural market; seasonal oranges, mangoes, tomatoes and peppers; and small-scale processing to reduce post-harvest losses.
+- Buraidah: Qassim dates, Klija pastry, Qursan, Matazeez, Jareesh and Hunaini; the Dates Carnival; the Klija Festival; and productive-family food entrepreneurship.
+
+All four profiles record geographic scope, last-verified date and verification status. Historical event windows and published venue/programme descriptions are not treated as confirmed future bookings. Local food terms are retained without unsupported recipe claims.
