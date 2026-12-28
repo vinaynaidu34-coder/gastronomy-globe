@@ -1170,10 +1170,7 @@ window.GASTRONOMY_PROFILES = [
       {label:"Visit Porto and North Portugal — Matosinhos joins UNESCO Creative Cities Network",url:"https://www.visitportoandnorth.travel/en/article/matosinhos-joins-UNESCO's-creative-cities-network-as-a-city-of-gastronomy"}
     ],
     status:"UNESCO, municipal tourism and regional tourism sources. Confirm current market hours, seafood availability, route participation and access to maritime heritage sites."
-  }
-
-
-  ,
+  },
   {
     id:"uccn-anzho", name:"Quanzhou", country:"China", focus:"Minnan maritime foodways, Fujian cuisine, noodles, seafood and the culinary legacy of the Maritime Silk Road",
     geographicScope:"Quanzhou city and its coastal districts in Fujian Province, China. Some seafood dishes and regional feasts are associated with surrounding coastal towns such as Shishi.",
@@ -1202,7 +1199,7 @@ window.GASTRONOMY_PROFILES = [
     overview:"San Javier de Loncomilla's gastronomy is rooted in the rural traditions and viticultural landscape of the Maule Region. UNESCO describes a centuries-old wine culture, including historic País and Torontel grape varieties and unique Criolla vines. Wine production supports related crafts such as artisanal vinegar and spirits, while sun-dried wine and mistelas preserve knowledge passed down through generations of winegrowers and families. The city links vineyards with cultural venues, harvest celebrations and enogastronomic events. Study San Javier through old-vine viticulture, rural family traditions, wine-based beverages, local ingredients and the relationship between agricultural identity and community festivals.",
     foods:["País grape wines","Torontel grape wines","Sun-dried wine","Mistelas","Artisanal spirits","Artisanal vinegar","Traditional rural Maule dishes and seasonal produce"],
     fieldwork:[
-      {name:"Explore the Loncomilla Valley wine network",kind:"Wine route and rural producer visits",why:"Enoturismo Chile documents the Valle de Loncomilla wine association and lists wineries open to tourism in San Javier and nearby communities. Confirm cellar-door hours, tasting reservations, transport and whether vineyard tours are currently offered.",url:"https://www.enoturismochile.cl/enoturismochile.cl/asociaciones-del-vino/valle-del-loncomilla/"},
+      {name:"Explore the Loncomilla Valley wine network",kind:"Wine route and rural producer visits",why:"Enoturismo Chile documents the Valle de Loncomilla wine association and lists wineries open to tourism in San Javier and nearby communities. Confirm cellar-door hours, tasting reservations, transport and whether vineyard tours are currently offered.",url:"https://www.enoturismochile.cl/asociaciones-del-vino/valle-del-loncomilla/"},
       {name:"Study País, Torontel and old-vine heritage",kind:"Viticulture and genetic diversity",why:"UNESCO identifies País, Torontel and unique NN Criolla vines as important elements of San Javier's viticultural heritage. Ask local winegrowers about vineyard age, training systems, dry-farming practices and the role of these varieties in regional wines.",url:"https://www.unesco.org/en/creative-cities/san-javier-de-loncomilla"},
       {name:"Research sun-dried wine, mistelas and artisanal spirits",kind:"Traditional fermentation and beverage craft",why:"UNESCO names sun-dried wine, mistelas and artisanal spirits as beverages that preserve generations of local knowledge. Use this as a lead for producer interviews and tastings; verify the current producers, methods and visitor access directly.",url:"https://www.unesco.org/en/creative-cities/san-javier-de-loncomilla"},
       {name:"Track Maule harvest festivals and enogastronomic events",kind:"Seasonal wine and food culture",why:"UNESCO describes annual harvest festivals and cultural celebrations as important to San Javier's community life. Chile Travel documents Maule Valley vendimia events and wine routes; verify the current year's dates and participating wineries before planning.",url:"https://chile.travel/blog/vendimia-2026-en-chile-la-fiesta-dedicada-exclusivamente-al-vino-2/"}
