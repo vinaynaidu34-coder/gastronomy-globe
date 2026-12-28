@@ -433,10 +433,7 @@ window.GASTRONOMY_PROFILES = [
       {label:"Visit Panamá — Culture and Gastronomy",url:"https://www.tourismpanama.com/culture-cuisine/"}
     ],
     status:"UNESCO and official national tourism sources. National tourism content also describes experiences outside Panama City; those are excluded from the city itinerary unless explicitly identified as regional extensions."
-  }
-
-
-  ,
+  },
   {
     id:"uccn-araty", name:"Paraty", country:"Brazil", focus:"Caiçara coastal foodways, cachaça craft and biodiversity-linked sustainable gastronomy",
     geographicScope:"Paraty municipality, Rio de Janeiro state, Brazil; includes coastal fishing communities and rural/forest-linked food systems. Community-based activities may be outside the historic centre.",
