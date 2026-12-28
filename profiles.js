@@ -354,6 +354,85 @@ window.GASTRONOMY_PROFILES = [
       {label:"Burgos official tourism — Morcilla de Burgos",url:"https://turismoburgos.org/morcilla-de-burgos/"}
     ],
     status:"UNESCO and official tourism sources. The Human Motors programme and Gastronomic District require current confirmation before being treated as bookable visitor experiences."
+  },
+  {
+    id:"uccn-loriano-polis", name:"Florianópolis", country:"Brazil", focus:"Azorean and Indigenous foodways, oyster mariculture and the island’s seafood culture",
+    geographicScope:"Florianópolis municipality, Santa Catarina, Brazil; island and mainland food routes. Oyster-mariculture references are associated with the municipality and its coastal production areas.",
+    lastVerified:"2026-12-28", verificationStatus:"Verified against UNESCO and the municipal Creative City portal; Fenaostra 2026 dates are historical and have passed. Future editions and route access require confirmation.",
+    overview:"Florianópolis brings Indigenous and Azorean influences together with a coastal food system shaped by fishing, shellfish and mariculture. The municipal Creative City portal highlights tainha (mullet), anchovy, oysters and seafood, and describes food routes across the island and mainland. Oyster production is not simply a menu theme: the city’s Fenaostra festival explicitly connects local oyster producers, restaurants, mariculture and Manezinha cultural expression. Read the destination through the relationship between marine resources, local producers and food identity.",
+    foods:["Oysters and oyster preparations","Tainha (mullet)","Anchovy","Local seafood","Indigenous- and Azorean-influenced food traditions"],
+    fieldwork:[
+      {name:"Follow a municipal gastronomic route",kind:"Regional foodway orientation",why:"The official Creative City portal describes food routes across the island and mainland and encourages visitors to connect local products, cooks and restaurants. Confirm current route maps, participating businesses and transport before setting out.",url:"https://cidadecriativa.floripa.br/en/florianopolis/"},
+      {name:"Study the oyster-mariculture chain through Fenaostra",kind:"Producer and mariculture research",why:"The 24th Fenaostra ran 6–12 October 2026 at CentroSul. The municipal tourism department and Creative City portal describe it as a meeting point for oyster producers, restaurants, visitors and mariculture. These are past dates, not a future booking; monitor official announcements for the next edition.",url:"https://cidadecriativa.floripa.br/en/fenaostra-2026-reforca-gastronomia-maricultura-e-cultura-de-florianopolis/"},
+      {name:"Compare local seafood with Manezinha food culture",kind:"Culinary and cultural interpretation",why:"The city portal connects food traditions to Indigenous and Azorean influences and names tainha, anchovy, oysters and seafood. Use restaurant conversations and public cultural programming to distinguish local traditions from generic Brazilian coastal menus.",url:"https://cidadecriativa.floripa.br/en/florianopolis/"}
+    ],
+    season:"Fenaostra 2026 took place 6–12 October 2026; do not reuse those dates for a future trip. Fishing seasons and oyster supply vary and should be checked with local authorities and producers. No future festival dates are confirmed here.",
+    sources:[
+      {label:"UNESCO — Florianópolis Creative City of Gastronomy",url:"https://www.unesco.org/en/creative-cities/florianopolis"},
+      {label:"Florianópolis municipal Creative City portal — city foodways",url:"https://cidadecriativa.floripa.br/en/florianopolis/"},
+      {label:"Florianópolis municipal tourism department — Fenaostra 2026",url:"http://floripa.sc.gov.br/entidades/smtdi/index.php?pagina=notpagina&noti=27830"},
+      {label:"Florianópolis Creative City portal — Fenaostra and mariculture",url:"https://cidadecriativa.floripa.br/en/fenaostra-2026-reforca-gastronomia-maricultura-e-cultura-de-florianopolis/"}
+    ],
+    status:"UNESCO and municipal sources. The Fenaostra 2026 event has passed; confirm future dates, current route operators, producers and venue access before treating any experience as bookable."
+  },
+  {
+    id:"uccn-enaventra", name:"Buenaventura", country:"Colombia", focus:"Afro-Colombian Pacific foodways, traditional cooks, seafood and mangrove-linked ingredients",
+    geographicScope:"Buenaventura urban area and the wider Bahía Málaga/Colombian Pacific coastal area. The piangua gathering experience described by Colombia Travel is in La Plata, Bahía Málaga, not in the city centre.",
+    lastVerified:"2026-12-28", verificationStatus:"Verified against UNESCO and Colombia’s official tourism portal. Historic market redevelopment and community experiences require current access and operator confirmation.",
+    overview:"Buenaventura’s gastronomy is inseparable from Afro-Colombian cultural history, Pacific coastal ecology and the knowledge of traditional cooks. UNESCO describes local fruits and seafood as the foundation of traditional cuisine, identifies women as central to culinary creativity and notes the importance of traditional market networks. Colombia Travel documents a community-led piangua (ark clam) gathering and preparation experience in La Plata, Bahía Málaga. Treat this as a wider regional food-system experience, not a city-centre activity.",
+    foods:["Pacific fish and seafood","Piangua (ark clam)","Local Pacific fruits","Seafood preparations and ceviche","Afro-Colombian traditional cuisine"],
+    fieldwork:[
+      {name:"Learn from traditional cooks and market networks",kind:"Living food heritage",why:"UNESCO identifies traditional cooks, especially women, and market-based cooperation networks as central to Buenaventura’s culinary culture. The UNESCO profile describes José Hilario López market redevelopment as a planned initiative; confirm the market’s current condition, access and participating cooks locally before visiting.",url:"https://www.unesco.org/en/creative-cities/buenaventura"},
+      {name:"Explore a community-led piangua experience in Bahía Málaga",kind:"Mangrove food-system experience",why:"Colombia Travel describes a guided visit in La Plata where local people demonstrate piangua gathering in mangroves and a local chef prepares the catch. Confirm current community authorization, conservation practices, season, transport and operator availability; do not collect shellfish independently.",url:"https://colombia.travel/en/buenaventura"},
+      {name:"Study Pacific seafood and fruit traditions",kind:"Regional ingredient research",why:"UNESCO and Colombia’s national tourism portal describe the diversity of Pacific seafood and local fruits as key foundations of the region’s cuisine. Use community-led interpretation and avoid presenting one recipe as representative of all Afro-Colombian communities.",url:"https://www.unesco.org/en/creative-cities/buenaventura"}
+    ],
+    season:"No current festival dates or piangua harvest calendar are asserted. Shellfish gathering is subject to local rules, ecological conditions and community protocols. Verify transport, safety, weather and access with official local contacts before travel.",
+    sources:[
+      {label:"UNESCO — Buenaventura Creative City of Gastronomy",url:"https://www.unesco.org/en/creative-cities/buenaventura"},
+      {label:"Colombia Travel — Buenaventura and Bahía Málaga experiences",url:"https://colombia.travel/en/buenaventura"},
+      {label:"Colombia Country Brand — Colombian Pacific Coast cuisine",url:"https://colombia.co/en/colombia-country/colombia-culture/gastronomy/the-culinary-delights-and-treats-of-the-colombian-pacific-coast"}
+    ],
+    status:"UNESCO and national tourism sources. The Bahía Málaga/La Plata activity is outside the urban core; confirm local operators, community consent, transport, environmental protocols and current safety/access conditions."
+  },
+  {
+    id:"uccn-ochabamba", name:"Cochabamba", country:"Bolivia", focus:"Andean valley agriculture, grain heritage, traditional cooking and a major food-fair economy",
+    geographicScope:"Cochabamba city and its surrounding Andean valley and departmental food-producing region. Market and agricultural references should be checked for exact municipality and travel access.",
+    lastVerified:"2026-12-28", verificationStatus:"Verified against UNESCO and a dated regional travel-food guide. The food guide is secondary editorial material; fair dates, market conditions and current institutional programmes require confirmation.",
+    overview:"Cochabamba’s gastronomic identity is tied to the fertile Andean valley and a long history of grain production. UNESCO describes the city’s pre-Columbian and Inka-era agricultural importance, a large food-sector economy, sustainable agro-food research and a calendar of gastronomic fairs. Contemporary regional food writing identifies silpancho, pique macho, chicharrón and sopa de maní among the dishes visitors encounter. The best research lens is the connection between valley agriculture, market exchange, household cooking and the city’s food-business ecosystem.",
+    foods:["Silpancho","Pique macho","Chicharrón de cerdo","Sopa de maní","Maize and potato preparations","Chicha de maíz"],
+    fieldwork:[
+      {name:"Use La Cancha as a market-research starting point",kind:"Market and regional supply-chain study",why:"A recent regional food guide identifies La Cancha as a major place to understand the city’s market culture and valley produce. Treat this as a secondary-source lead; verify current market sections, access, opening arrangements and safe visitor practices locally.",url:"https://www.bolivianlife.com/travel-tips/cochabamba-bolivia-s-food-capital-and-what-to-eat-there/"},
+      {name:"Compare traditional valley dishes",kind:"Comparative tasting and food-history research",why:"The regional guide documents silpancho, pique macho, chicharrón and sopa de maní. Compare ingredients and preparation with local cooks rather than treating one restaurant version as definitive.",url:"https://www.bolivianlife.com/travel-tips/cochabamba-bolivia-s-food-capital-and-what-to-eat-there/"},
+      {name:"Track Expo Alimenta and the city’s gastronomic fairs",kind:"Food-sector and innovation research",why:"UNESCO identifies Expo Alimenta as a flagship food-export event and describes fairs as platforms for businesses, food-system exchange and agro-food innovation. The UNESCO profile is not a current event calendar; confirm the next edition and public access with organizers.",url:"https://www.unesco.org/en/creative-cities/cochabamba"},
+      {name:"Investigate valley agriculture and food sovereignty",kind:"Agriculture and food-systems research",why:"UNESCO describes Cochabamba’s historical grain production and current work on sustainable and ecological agro-food systems. Use this as a research frame for local grains, potatoes and producer networks; confirm public farm visits directly.",url:"https://www.unesco.org/en/creative-cities/cochabamba"}
+    ],
+    season:"The UNESCO profile describes recurring fairs but does not establish future event dates. Produce availability varies across the valley; verify harvest windows, market days and event schedules locally.",
+    sources:[
+      {label:"UNESCO — Cochabamba Creative City of Gastronomy",url:"https://www.unesco.org/en/creative-cities/cochabamba"},
+      {label:"Bolivian Life — Cochabamba food capital and regional dishes (updated 28 August 2026)",url:"https://www.bolivianlife.com/travel-tips/cochabamba-bolivia-s-food-capital-and-what-to-eat-there/"}
+    ],
+    status:"UNESCO plus secondary regional food reporting. La Cancha and named food experiences are research leads, not verified bookings; confirm market access, producer visits and event schedules."
+  },
+  {
+    id:"uccn-anama-ity", name:"Panama City", country:"Panama", focus:"Intercultural Panamanian cuisine, Afro-Caribbean street food and a network of urban gastronomic hubs",
+    geographicScope:"Panama City, Panama Province. Some Indigenous and Afro-Caribbean heritage examples on the national tourism portal are located elsewhere in Panama and are not presented here as city-centre experiences.",
+    lastVerified:"2026-12-28", verificationStatus:"Verified against UNESCO and Panama’s official tourism authority. Named hubs and markets are official tourism leads; venue operations and current access require confirmation.",
+    overview:"Panama City’s food culture reflects Indigenous, African, Spanish, Caribbean, Chinese and other migration histories, shaped by its position between the Pacific and the Darién region. UNESCO describes a large and diverse restaurant and food-kiosk sector and a city strategy built around intercultural gastronomy, collaboration and food-sector development. The national tourism authority identifies five urban gastronomic hubs and highlights traditional dishes, informal street food and projects supporting traditional cooks. Keep the city’s own foodscape distinct from regional experiences elsewhere in the country.",
+    foods:["Sancocho","Carimañolas","Tamales","Guacho","Rondón","Ceviche and fresh seafood","Afro-Caribbean fried fish and patacones"],
+    fieldwork:[
+      {name:"Compare the five official gastronomic hubs",kind:"Urban foodway route",why:"Panama’s official tourism authority identifies Casco Antiguo, San Francisco, El Cangrejo, Costa del Este and Cinta Costera as five gastronomic hubs. Compare their different mixes of traditional, international, fusion and street-food offerings; verify current venue hours and reservations.",url:"https://www.tourismpanama.com/culture-cuisine/tastes-of-panama/restaurants/"},
+      {name:"Explore Sabores del Chorrillo and traditional street cooking",kind:"Traditional cooks and neighborhood food culture",why:"The official tourism authority describes Sabores del Chorrillo as a project to recognize traditional cooks and the neighborhood’s fried fish and patacones food culture. Confirm current programme, vendors and opening times before visiting.",url:"https://www.tourismpanama.com/culture-cuisine/tastes-of-panama/restaurants/"},
+      {name:"Visit Mercado San Felipe Neri and Mercado del Marisco",kind:"Public market and ingredient research",why:"The official tourism authority recommends Mercado San Felipe Neri for observing national produce and identifies Mercado del Marisco as a classic seafood and ceviche stop. Confirm current market operations, renovation status, hours and food-safety notices before travel.",url:"https://www.tourismpanama.com/culture-cuisine/tastes-of-panama/restaurants/"},
+      {name:"Trace the city’s intercultural culinary history",kind:"Food history and gastrodiplomacy",why:"UNESCO describes the city’s Collaboratory and biogastronomic research ambitions, while the tourism authority connects local cuisine to Indigenous, African, European and later migrant influences. Use these sources to frame conversations with cooks and food businesses.",url:"https://www.unesco.org/en/creative-cities/panama-city"}
+    ],
+    season:"No future festival dates are confirmed. Market operations, seafood availability, restaurant hours and any special cultural programming should be checked with the venue or organizer shortly before travel.",
+    sources:[
+      {label:"UNESCO — Panama City Creative City of Gastronomy",url:"https://www.unesco.org/en/creative-cities/panama-city"},
+      {label:"Visit Panamá — Taste of Panamá",url:"https://www.tourismpanama.com/culture-cuisine/tastes-of-panama/"},
+      {label:"Visit Panamá — Creative Gastronomic City and urban food hubs",url:"https://www.tourismpanama.com/culture-cuisine/tastes-of-panama/restaurants/"},
+      {label:"Visit Panamá — Culture and Gastronomy",url:"https://www.tourismpanama.com/culture-cuisine/"}
+    ],
+    status:"UNESCO and official national tourism sources. National tourism content also describes experiences outside Panama City; those are excluded from the city itinerary unless explicitly identified as regional extensions."
   }
 
 ];

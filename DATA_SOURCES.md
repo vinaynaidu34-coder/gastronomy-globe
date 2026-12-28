@@ -89,3 +89,14 @@ Four additional city guides have been added: Östersund, Rasht, Alba and Burgos.
 - Burgos: Morcilla de Burgos, regional food craft, the Gastronomic District and the Human Motors food-science research programme.
 
 The application now expects twenty-two source-attributed city field guides. Market/producer participation, seasonal product availability, future event dates and public access to research or training programmes require direct confirmation.
+
+## Researched field-guide batch 6 (28 December 2026)
+
+Four additional city guides have been added: Florianópolis, Buenaventura, Cochabamba and Panama City.
+
+- Florianópolis: Indigenous and Azorean food influences, seafood, oyster mariculture, municipal food routes and the 2026 Fenaostra. The 6–12 October 2026 dates are historical and have passed.
+- Buenaventura: Afro-Colombian Pacific food heritage, traditional cooks and market networks, seafood and fruits, plus the community-led piangua experience described for La Plata in Bahía Málaga. This regional experience is outside the city centre.
+- Cochabamba: Andean valley grain and agricultural history, silpancho and other regional dishes, La Cancha as a secondary-source market lead, and Expo Alimenta as a UNESCO-documented food-sector event. The food guide is secondary editorial material.
+- Panama City: intercultural cuisine, five gastronomic hubs, Sabores del Chorrillo, Mercado San Felipe Neri and Mercado del Marisco, using Panama's official tourism authority for visitor leads.
+
+Each Batch 6 profile records geographic scope, last verification date and verification status. Historic event dates are not treated as future confirmations; market operations, local access, producer visits and future event dates require direct confirmation.
