@@ -923,6 +923,88 @@ window.GASTRONOMY_PROFILES = [
       {label:"Chaozhou City of Gastronomy — official portal",url:"https://www.czcityofgastronomy.com/"}
     ],
     status:"UNESCO and secondary reporting. Chaozhou's cuisine is shared across the wider Chaoshan region; confirm current public access to tea experiences, culinary events and city gastronomy programme."
+  },
+  {
+    id:"uccn-riborg", name:"Fribourg", country:"Switzerland", focus:"Gruyère and Vacherin AOP cheeses, moitié-moitié fondue, Bénichon and bilingual food traditions",
+    geographicScope:"Fribourg city and the wider Canton of Fribourg, Switzerland. Gruyère cheese production and several regional food experiences are located in the surrounding canton rather than the city centre.",
+    lastVerified:"2026-12-28", verificationStatus:"Verified against UNESCO and the official Fribourg regional tourism portal. Producer tours and seasonal festival details require current confirmation.",
+    overview:"Fribourg's gastronomy is rooted in a strong agri-food region and its French- and German-speaking cultural influences. UNESCO highlights Gruyère cheese production, a large restaurant sector and community events such as Bénichon and St Nicholas Day. The regional tourism authority identifies moitié-moitié fondue, made with Gruyère AOP and Vacherin Fribourgeois AOP, as the area's signature dish. Other traditions include cuchaule saffron bread, biscômes honey gingerbread, meringues with double cream and seasonal Bénichon foods. Fribourg is also home to Bluefactory, an innovation district built on the historic Cardinal brewery site, where food and circular-economy research connect with the region's culinary heritage.",
+    foods:["Fondue moitié-moitié","Gruyère AOP","Vacherin Fribourgeois AOP","Cuchaule saffron bread","Biscômes honey gingerbread","Meringues with double cream","Bénichon seasonal dishes","Regional dairy and farm products"],
+    fieldwork:[
+      {name:"Compare moitié-moitié and Vacherin fondue traditions",kind:"Cheese craft and regional food ritual",why:"The official Fribourg tourism portal identifies moitié-moitié fondue, made with Gruyère AOP and Vacherin Fribourgeois AOP, as a signature regional dish. Compare preparation, cheese ratios and accompaniments at local restaurants; confirm menus and reservations.",url:"https://fribourg.ch/en/fribourg/the-cheese-fondue/"},
+      {name:"Visit Gruyère and regional cheese producers",kind:"Dairy and protected-origin product research",why:"UNESCO identifies Gruyère as a major agricultural and export product for the region. The Fribourg tourism portal links to the canton’s dairy and terroir experiences; confirm producer tours, tastings, transport and seasonal access directly.",url:"https://fribourg.ch/en/tourism/"},
+      {name:"Research Bénichon and St Nicholas food traditions",kind:"Seasonal living heritage",why:"UNESCO documents Bénichon harvest celebrations and St Nicholas Day as community food events, including biscômes and shared fondues. The exact local programme varies by municipality and year; consult current event calendars before planning.",url:"https://www.unesco.org/en/creative-cities/fribourg"},
+      {name:"Explore Bluefactory's agri-food innovation ecosystem",kind:"Food innovation and circular economy",why:"UNESCO identifies Bluefactory, built on the historic Cardinal brewery site, as an innovation district connected to the regional agri-food ecosystem. Verify current public exhibitions, research events and visitor access before arranging a visit.",url:"https://www.unesco.org/en/creative-cities/fribourg"}
+    ],
+    season:"Bénichon is associated with the autumn harvest period, while St Nicholas Day takes place in December. Exact community celebrations vary; confirm the current municipal calendar. Cheese producer access and dairy tours require direct booking.",
+    sources:[
+      {label:"UNESCO — Fribourg Creative City of Gastronomy",url:"https://www.unesco.org/en/creative-cities/fribourg"},
+      {label:"Fribourg Region — UNESCO Creative Cities Network",url:"https://fribourg.ch/en/fribourg/creative-cities-network-unesco/"},
+      {label:"Fribourg Region — The Cheese Fondue",url:"https://fribourg.ch/en/fribourg/the-cheese-fondue/"},
+      {label:"Fribourg Swiss — The serious business of cooking",url:"https://www.fribourg.swiss/en/the-serious-business-of-cooking/"}
+    ],
+    status:"UNESCO and official regional tourism sources. The city and canton have distinct food geographies; cheese dairies and rural experiences require travel beyond Fribourg city."
+  },
+  {
+    id:"uccn-angneng-ity", name:"Gangneung City", country:"South Korea", focus:"Chodang tofu, East Sea seafood, mountain-foraged foods and a distinctive coffee culture",
+    geographicScope:"Gangneung city, Gangwon Special Self-Governing Province, South Korea, including Chodang-dong and coastal food districts along the East Sea.",
+    lastVerified:"2026-12-28", verificationStatus:"Verified against UNESCO and the official Gangneung municipal Creative City gastronomy portal. Current market hours, restaurant operations and festival schedules require confirmation.",
+    overview:"Gangneung's food culture is shaped by its ecological position between mountains, valleys, lakes and the East Sea. The municipal gastronomy portal describes wild edible greens, mushrooms, seaweed, seafood, potatoes, buckwheat and local grains as foundations of the region's cooking. Chodang tofu is made using saltwater and is sold by around 20 local producers in Chodang-dong; other distinctive foods include potato ongshimi, mulhoe, jang-kalguksu and traditional hangwa sweets. The city has also developed a major coffee culture and annual coffee festival. Study Gangneung through the relationship between mountain and marine ingredients, tofu production, fermentation, coffee entrepreneurship and contemporary reinterpretations of local food.",
+    foods:["Chodang sundubu (soft tofu)","Potato ongshimi","Mulhoe (cold raw fish soup)","Jang-kalguksu","Hangwa traditional sweets","East Sea seafood","Wild greens and mountain mushrooms","Gangneung coffee"],
+    fieldwork:[
+      {name:"Explore Chodang-dong tofu makers",kind:"Tofu craft and local ingredient study",why:"The official municipal gastronomy portal states that around 20 locations in Chodang-dong make and sell Chodang tofu, traditionally set with saltwater. Compare soft tofu, tofu stews and contemporary tofu dishes; verify current shops and opening hours before visiting.",url:"https://www.gn.go.kr/creativecity/eng/html/food/food2"},
+      {name:"Study Gangneung's mountain and coastal foodways",kind:"Ecological food heritage",why:"The city portal describes local use of wild greens, mushrooms, potatoes, buckwheat, seaweed and seafood, including potato ongshimi and mulhoe. Use the official food pages to map dishes to their landscapes and ask local cooks about seasonal ingredient variation.",url:"https://www.gn.go.kr/creativecity/eng/html/food/food1"},
+      {name:"Explore the Gangneung coffee culture and Coffee Festival",kind:"Coffee craft and creative economy",why:"The municipal gastronomy portal includes a dedicated coffee section and describes the Gangneung Coffee Festival, including hand-drip performances and competitions. Check the current festival programme and participating roasters before travel.",url:"https://www.gn.go.kr/creativecity/eng/html/food/food4"},
+      {name:"Track the Gangneung National Food Competition",kind:"Culinary innovation and professional exchange",why:"UNESCO describes the National Food Competition as a platform for local chefs and culinary talent. This is a recurring programme reference, not confirmation of future dates; check the current city event calendar.",url:"https://www.unesco.org/en/creative-cities/gangneung-city"}
+    ],
+    season:"The Coffee Festival and National Food Competition are recurring events, but future dates are not confirmed here. Mountain greens, mushrooms and seafood vary by season; check local market and producer availability.",
+    sources:[
+      {label:"UNESCO — Gangneung City Creative City of Gastronomy",url:"https://www.unesco.org/en/creative-cities/gangneung-city"},
+      {label:"Gangneung municipal gastronomy portal — food traditions",url:"https://www.gn.go.kr/creativecity/eng/html/food/food1"},
+      {label:"Gangneung municipal gastronomy portal — Chodang tofu and traditional food",url:"https://www.gn.go.kr/creativecity/eng/html/food/food2"},
+      {label:"Gangneung municipal gastronomy portal — coffee",url:"https://www.gn.go.kr/creativecity/eng/html/food/food4"}
+    ],
+    status:"UNESCO and municipal gastronomy sources. Food examples and producer references are city-specific; confirm current opening hours, event dates and seasonal availability."
+  },
+  {
+    id:"uccn-erakleion", name:"Herakleion", country:"Greece", focus:"Cretan diet, olive oil, edible greens, wine, cheeses and seasonal village foodways",
+    geographicScope:"Herakleion city and the wider Heraklion regional unit on Crete, Greece. Olive groves, vineyards and village food experiences extend beyond the city centre into surrounding agricultural districts.",
+    lastVerified:"2026-12-28", verificationStatus:"Verified against UNESCO, the official Visit Heraklion gastronomy portal and Visit Greece. Winery and producer visits require current booking confirmation.",
+    overview:"Herakleion's gastronomy is an urban expression of the wider Cretan diet, rooted in olive oil, seasonal produce, herbs, cheeses, wine and local hospitality. UNESCO describes a landscape with extensive olive cultivation and more than 150 species of edible greens, while the city's tourism portal highlights traditional ingredients such as mizithra, graviera, stakovoutiro, syglino and apaki. Visit Greece identifies dishes including pilafi, chochlioi (snails), apaki, kalitsounia and dakos. The region's wine culture dates back millennia, and vineyards around Peza and Archanes offer a way to connect city dining with rural production. Study Herakleion through the Cretan diet, edible plant knowledge, olive oil, wine and the social role of tavernas and meze.",
+    foods:["Dakos","Chochlioi (Cretan snails)","Apaki smoked pork","Kalitsounia pies","Cretan graviera and mizithra","Stakovoutiro","Cretan olive oil","Local wines and pilafi"],
+    fieldwork:[
+      {name:"Explore Herakleion's local products and food routes",kind:"Regional food orientation",why:"The Visit Heraklion portal links to local products, olive oil, wine roads, Cretan recipes and dishes to try. Use it to plan a city-to-village food route and confirm current opening hours and producer availability.",url:"https://visitheraklion.eu/en/homepageen/city-of-gastronomy/"},
+      {name:"Visit olive-oil producers and learn about the Cretan diet",kind:"Agriculture and food-health heritage",why:"UNESCO identifies olive cultivation and seasonal local foods as central to the region. The official tourism portals describe olive oil as a defining product; confirm mill visits, tastings and harvest-season access with producers.",url:"https://www.visitgreece.tech/en/experiences/gastronomy/traditional-cuisine/gastronomy-in-heraklion"},
+      {name:"Follow the Peza and Archanes wine routes",kind:"Wine tourism and regional agriculture",why:"Visit Greece identifies wineries in Peza, Archanes and surrounding areas as visitor experiences with tastings and local hospitality. Confirm appointments, transport and seasonal availability directly with each winery.",url:"https://www.visitgreece.tech/en/experiences/gastronomy/traditional-cuisine/gastronomy-in-heraklion"},
+      {name:"Study Cretan edible greens and traditional village cooking",kind:"Ethnobotany and living food knowledge",why:"UNESCO describes more than 150 species of edible greens as part of the region's cultural and social heritage. Ask local cooks about seasonal horta, herbs and traditional preparations; do not forage without local guidance and permission.",url:"https://www.unesco.org/en/creative-cities/herakleion"}
+    ],
+    season:"Olive harvest and grape harvest are seasonal, and edible greens vary with rainfall and local conditions. Winery tours and food festivals require current organizer or producer confirmation.",
+    sources:[
+      {label:"UNESCO — Herakleion Creative City of Gastronomy",url:"https://www.unesco.org/en/creative-cities/herakleion"},
+      {label:"Visit Heraklion — City of Gastronomy",url:"https://visitheraklion.eu/en/homepageen/city-of-gastronomy/"},
+      {label:"Visit Greece — Gastronomy in Heraklion",url:"https://www.visitgreece.tech/en/experiences/gastronomy/traditional-cuisine/gastronomy-in-heraklion"}
+    ],
+    status:"UNESCO and official tourism sources. Many olive-oil and wine experiences are in the wider regional unit, not the city centre; confirm producer access and transport."
+  },
+  {
+    id:"uccn-loilo-ity", name:"Iloilo City", country:"Philippines", focus:"Ilonggo fiesta foodways, La Paz batchoy, pancit molo, KBL and seafood traditions",
+    geographicScope:"Iloilo City, Western Visayas, Philippines. Some dishes and ingredients are shared across Panay Island and the wider Western Visayas region.",
+    lastVerified:"2026-12-28", verificationStatus:"Verified against UNESCO and the Iloilo City gastronomy portal maintained by the city M.I.C.E. Center. Directory entries, event calendars and venue operations require current confirmation.",
+    overview:"Iloilo City's gastronomy is rooted in Ilonggo daily life and the culture of fiestas and communal banquets. UNESCO documents the city's recipe-book project, Flavours of Iloilo, the Timplada culinary event, and an annual festival that supports small food businesses. The city gastronomy portal highlights La Paz batchoy, pancit molo, KBL (kadyos-baboy-langka), laswa, binakol and seafood dishes such as adobado nga alimusan. Markets and neighborhood food stalls are central to the city's culinary identity. Explore Iloilo through noodle soups, fiesta cooking, souring agents such as batuan, local seafood and the transmission of household recipes.",
+    foods:["La Paz batchoy","Pancit molo","KBL (kadyos-baboy-langka)","Laswa vegetable soup","Binakol","Adobado nga alimusan (eel-tailed catfish)","Ilonggo seafood and fiesta dishes"],
+    fieldwork:[
+      {name:"Explore La Paz Public Market and its batchoy tradition",kind:"Market and signature dish research",why:"The city gastronomy portal identifies La Paz batchoy as an iconic Iloilo noodle soup and lists La Paz Public Market in its food directory. Confirm current vendor locations, opening hours and any changes to the directory before visiting.",url:"https://iloilocitygastronomy.ph/food/la-paz-batchoy/"},
+      {name:"Visit Iloilo Central Market and local food stalls",kind:"Market and regional ingredient discovery",why:"The official city gastronomy portal includes Iloilo Central Market in its food directory and highlights markets as places to explore Ilonggo ingredients and dishes. Check current market access, trading hours and participating stalls.",url:"https://iloilocitygastronomy.ph/"},
+      {name:"Compare batchoy, pancit molo, KBL and laswa",kind:"Recipe and household food-history research",why:"The city gastronomy portal documents these dishes and their ingredients, including kadyos, pork, jackfruit and batuan in KBL. Use the recipes as starting points for cook interviews and record variations rather than assuming a single standard preparation.",url:"https://iloilocitygastronomy.ph/"},
+      {name:"Track Timplada and the Flavours of Iloilo programme",kind:"Culinary education and food enterprise",why:"UNESCO describes Timplada, a recipe-book project and annual business-facing gastronomy festival as tools for preserving and promoting Iloilo's food culture. These programme descriptions are not future date confirmations; check the current city M.I.C.E. Center calendar.",url:"https://www.unesco.org/en/creative-cities/iloilo-city"}
+    ],
+    season:"Fiesta and culinary events are tied to local calendars and may vary by year. No future Timplada or festival dates are asserted. Seafood availability and market hours should be checked shortly before visiting.",
+    sources:[
+      {label:"UNESCO — Iloilo City Creative City of Gastronomy",url:"https://www.unesco.org/en/creative-cities/iloilo-city"},
+      {label:"Iloilo City Gastronomy — official city M.I.C.E. Center portal",url:"https://iloilocitygastronomy.ph/"},
+      {label:"Iloilo City Gastronomy — La Paz Batchoy",url:"https://iloilocitygastronomy.ph/food/la-paz-batchoy/"}
+    ],
+    status:"UNESCO and city gastronomy portal sources. Some dishes are shared across Panay and Western Visayas; verify market vendors, directory listings, event dates and current venue operations."
   }
 
 ];
