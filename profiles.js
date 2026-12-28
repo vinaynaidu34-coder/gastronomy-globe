@@ -1005,10 +1005,7 @@ window.GASTRONOMY_PROFILES = [
       {label:"Iloilo City Gastronomy — La Paz Batchoy",url:"https://iloilocitygastronomy.ph/food/la-paz-batchoy/"}
     ],
     status:"UNESCO and city gastronomy portal sources. Some dishes are shared across Panay and Western Visayas; verify market vendors, directory listings, event dates and current venue operations."
-  }
-
-
-  ,
+  },
   {
     id:"uccn-kongsamba", name:"Nkongsamba", country:"Cameroon", focus:"Moungo coffee, Penja pepper, cocoa and a short-supply-chain agricultural food culture",
     geographicScope:"Nkongsamba city and the wider Moungo Division, Littoral Region, Cameroon. Coffee, pepper and other agricultural products are grown across the surrounding region and should not be represented as city-centre products.",
