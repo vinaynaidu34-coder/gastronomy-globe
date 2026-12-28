@@ -596,4 +596,91 @@ window.GASTRONOMY_PROFILES = [
     status:"UNESCO and city programme material reproduced by The Food Capitals network. Confirm market location/hours, current festival dates, university programme access and regional producer visits before travel."
   }
 
+
+  ,
+  {
+    id:"uccn-angzho", name:"Yangzhou", country:"China", focus:"Huaiyang cuisine, morning tea culture, refined dim sum and culinary skills transmission",
+    geographicScope:"Yangzhou city, Jiangsu Province, China, within the Yangtze River Delta. The Huaiyang culinary tradition extends beyond Yangzhou across a broader regional food culture.",
+    lastVerified:"2026-12-28", verificationStatus:"Verified against UNESCO and the Yangzhou municipal tourism information portal. The cited 2025 festival and anniversary details are historical; current events and visitor access require confirmation.",
+    overview:"Yangzhou is identified by UNESCO as a cradle of Huaiyang cuisine, with a large culinary sector and a strong focus on preserving food heritage through education and international exchange. The city’s morning tea (zaocha) tradition brings tea, steamed snacks and dim sum together as a distinctive daily food ritual. Official Yangzhou tourism reporting documents Fuchun Teahouse’s long history and the recognition of its tea and dim sum preparation skills as intangible cultural heritage in 2022. The city also supports culinary training and food-themed festivals, making it a useful destination for studying knife skills, ingredient handling, hospitality and the transmission of regional cooking knowledge.",
+    foods:["Huaiyang cuisine","Yangzhou fried rice","Yangzhou zaocha (morning tea)","Shaomai and traditional dim sum","Fuchun tea and refreshments","Seasonal river-delta ingredients"],
+    fieldwork:[
+      {name:"Experience Yangzhou morning tea culture",kind:"Tea-house ritual and dim sum research",why:"The official Yangzhou tourism portal documents morning tea as a living culinary tradition and Fuchun Teahouse’s 140-year history. Its tea and dim sum preparation skills were recognized as intangible cultural heritage in 2022. Check current opening hours, service arrangements and visitor policies directly.",url:"https://www.seeyangzhou.com/2025-11/20/c_1172222.htm"},
+      {name:"Visit or research the Huaiyang Cuisine Museum",kind:"Culinary heritage and skills interpretation",why:"Official Yangzhou tourism reporting describes the Huaiyang Cuisine Museum as a site for intangible cultural heritage food demonstrations and culinary exchange. Confirm current opening status, exhibitions, demonstrations and public access before visiting.",url:"https://subsites.chinadaily.com.cn/yangzhoutravel/2025-06/11/c_1130639.htm"},
+      {name:"Study culinary training and professional knowledge transfer",kind:"Culinary education",why:"UNESCO describes Yangzhou’s food and cuisine education institutions and the Yangzhou Overseas Chinese Cuisine Celebration Centre, which trains international chefs. Treat the UNESCO description as an institutional lead and confirm whether any current classes or public demonstrations are available.",url:"https://www.unesco.org/en/creative-cities/yangzhou"},
+      {name:"Track Huaiyang food festivals and public demonstrations",kind:"Food festival and culinary exchange research",why:"UNESCO documents annual food-themed conferences, exhibitions, festivals and contests, including the Cross-Strait Vegetarian Culture Expo. The official tourism portal publishes current event stories; verify the next edition’s dates and programme rather than assuming historical schedules continue unchanged.",url:"https://www.unesco.org/en/creative-cities/yangzhou"}
+    ],
+    season:"Food festivals and morning-tea programmes vary by year. The cited 2025 Morning Tea Culture Week and Fuchun Teahouse anniversary are historical events; confirm future schedules and venue access directly.",
+    sources:[
+      {label:"UNESCO — Yangzhou Creative City of Gastronomy",url:"https://www.unesco.org/en/creative-cities/yangzhou"},
+      {label:"See Yangzhou — Fuchun Teahouse and morning tea heritage (20 November 2025)",url:"https://www.seeyangzhou.com/2025-11/20/c_1172222.htm"},
+      {label:"See Yangzhou — 2025 Morning Tea Culture Week",url:"https://subsites.chinadaily.com.cn/yangzhoutravel/2025-06/11/c_1130639.htm"},
+      {label:"See Yangzhou — official food and culinary stories",url:"https://www.seeyangzhou.com/food.html"}
+    ],
+    status:"UNESCO and official city tourism information. Confirm museum access, teahouse operating details, culinary classes and future event dates before travel."
+  },
+  {
+    id:"uccn-verstrand-ermans", name:"Overstrand Hermanus", country:"South Africa", focus:"Cape South Coast wine routes, abalone aquaculture, artisanal cheese and coastal food culture",
+    geographicScope:"The Overstrand region of South Africa’s Western Cape, including Hermanus, Stanford, Gansbaai, Kleinmond, Betty’s Bay and Pringle Bay. This is a regional designation; many farms, wineries and producers are outside Hermanus town.",
+    lastVerified:"2026-12-28", verificationStatus:"Verified against UNESCO and the Overstrand Creative City of Gastronomy portal. The region's own pages include older venue and route information; confirm current operator access and availability.",
+    overview:"Overstrand Hermanus is a regional food-and-wine destination on South Africa’s Cape South Coast. UNESCO highlights the Hermanus Wine Route, Hemel-en-Aarde Pinot Noir, the annual Pinot Noir week, FynArts and the region’s work on food security, skills development and abalone farming. The regional Creative City portal documents a wider network of wine routes, artisanal cheese, farm stalls, restaurants and abalone producers. The food system is shaped by coastal marine resources, vineyards, local farms and a strong visitor economy; treat the designation as a regional itinerary rather than a single-town restaurant list.",
+    foods:["Hemel-en-Aarde Pinot Noir and Chardonnay","Regional seafood","Farmed abalone (perlemoen)","Klein River artisanal cheeses","Local farm produce","Cape South Coast wines and craft beverages"],
+    fieldwork:[
+      {name:"Explore the Hermanus and Stanford wine routes",kind:"Wine and food-pairing route",why:"The official Overstrand gastronomy portal describes the Hermanus and Stanford wine routes and regional food experiences, including winery restaurants and farm stalls. Confirm tasting reservations, transport, designated-driver arrangements and current opening times directly with wineries.",url:"https://overstrandcityofgastronomy.com/"},
+      {name:"Research abalone aquaculture and responsible seafood",kind:"Aquaculture and marine food-system study",why:"UNESCO identifies abalone farms as part of the region’s strategy to reduce pressure on wild ocean resources. The Overstrand portal describes Heart of Abalone as offering a tour and tasting experience. Confirm current operation, conservation practices and booking availability before visiting.",url:"https://overstrandcityofgastronomy.com/hidden-hermanus/"},
+      {name:"Visit or research regional artisanal cheese production",kind:"Small-scale dairy and producer craft",why:"The Overstrand portal identifies Klein River as a regional cheese producer and describes its long-standing cheesemaking tradition. Confirm whether tours, tastings or direct sales are currently offered.",url:"https://overstrandcityofgastronomy.com/about/"},
+      {name:"Study Pinot Noir week and FynArts food programming",kind:"Seasonal wine and culinary events",why:"UNESCO describes the annual Pinot Noir week and the FynArts Festival as platforms for regional wine and gastronomic arts. These are recurring-event references; check the current organizer calendar for exact dates and programmes.",url:"https://www.unesco.org/en/creative-cities/overstrand-hermanus"}
+    ],
+    season:"UNESCO describes Pinot Noir week and FynArts as annual events; exact future dates are not confirmed. Wine harvest, seafood availability and abalone farm tours are operator- and season-dependent. Confirm all visits and transport before travel.",
+    sources:[
+      {label:"UNESCO — Overstrand Hermanus Creative City of Gastronomy",url:"https://www.unesco.org/en/creative-cities/overstrand-hermanus"},
+      {label:"Overstrand Creative City of Gastronomy — regional food and wine portal",url:"https://overstrandcityofgastronomy.com/"},
+      {label:"Overstrand Creative City — Hidden Hermanus and abalone",url:"https://overstrandcityofgastronomy.com/hidden-hermanus/"},
+      {label:"Overstrand Creative City — regional profile and producer context",url:"https://overstrandcityofgastronomy.com/about/"}
+    ],
+    status:"UNESCO and regional Creative City sources. The designation covers a 230-km coastal region; winery, farm, cheese and aquaculture visits require direct confirmation and may involve inter-town travel."
+  },
+  {
+    id:"uccn-ohicon", name:"Bohicon", country:"Benin", focus:"Afitin, Houawélio, local culinary specialties and the agricultural market crossroads of central Benin",
+    geographicScope:"Bohicon municipality and its surrounding agricultural communes in central Benin. Seasonal produce moves through the city’s large market from nearby communities and is redistributed to other cities.",
+    lastVerified:"2026-12-28", verificationStatus:"Verified against UNESCO and the ICFG member-city profile. UNESCO's food names are retained in local form where precise composition is not established by the retrieved sources.",
+    overview:"Bohicon is a major commercial and agricultural crossroads in Benin, with culinary traditions that include Afitin, a condiment made from sumbala seeds, and Houawélio, a fermented corn paste passed between generations. UNESCO also identifies Bômiho as a local culinary specialty. The ICFG member-city profile describes a large agricultural market supplied by surrounding communes with seasonal oranges, mangoes, tomatoes and peppers. It also documents the challenge of post-harvest losses and local processing initiatives that turn surplus citrus into juice and tomatoes and peppers into purée. Bohicon offers a strong fieldwork lens on fermented ingredients, market distribution, seasonal agriculture and food-waste reduction.",
+    foods:["Afitin (sumbala-seed condiment)","Houawélio (fermented corn paste)","Bômiho (UNESCO-named local specialty; preparation requires local confirmation)","Seasonal oranges and mangoes","Tomatoes and peppers","Local sauces and corn-based preparations"],
+    fieldwork:[
+      {name:"Study the Bohicon agricultural market",kind:"Regional market and distribution research",why:"The ICFG member-city profile describes Bohicon as a major agricultural market receiving produce from surrounding communes and redistributing it to other cities. Confirm current market location, trading days, access and whether guided visits are available.",url:"https://icfg.global/cities/members/bohicon"},
+      {name:"Learn about Afitin and Houawélio with local food practitioners",kind:"Fermentation and culinary heritage",why:"UNESCO identifies Afitin, made from sumbala seeds, and Houawélio, a fermented corn paste, as important local food traditions. Ask local cooks and producers about ingredient sourcing, fermentation methods and household variation; do not assume one recipe represents all communities.",url:"https://www.unesco.org/en/creative-cities/bohicon"},
+      {name:"Trace seasonal produce and post-harvest processing",kind:"Agriculture and food-loss reduction",why:"The ICFG profile describes seasonal flows of oranges, mangoes, tomatoes and peppers, and small processing units that convert unsold produce into juice and purée. Verify which units remain active and whether producer visits or demonstrations are possible.",url:"https://icfg.global/cities/members/bohicon"},
+      {name:"Research local culinary festivals and cultural enterprise",kind:"Living heritage and local economy",why:"UNESCO describes Bohicon’s aim to build a cultural industry around local specialties, including Bômiho, with hotels, cafés and restaurants as part of the city’s culinary economy. Confirm current festival programmes and public activities with municipal or local organizers.",url:"https://www.unesco.org/en/creative-cities/bohicon"}
+    ],
+    season:"The ICFG profile notes that rainfall variability affects seasonal produce and post-harvest losses. Oranges, mangoes, tomatoes and peppers are seasonal; no exact harvest dates are asserted. Verify market supply and processing activity locally.",
+    sources:[
+      {label:"UNESCO — Bohicon Creative City of Gastronomy",url:"https://www.unesco.org/en/creative-cities/bohicon"},
+      {label:"ICFG — Bohicon member-city profile and agricultural market",url:"https://icfg.global/cities/members/bohicon"},
+      {label:"Slow Food Foundation — Soumbala/locust bean paste background",url:"https://www.fondazioneslowfood.com/en/ark-of-taste-slow-food/soumbala-locust-bean-paste/"}
+    ],
+    status:"UNESCO and ICFG sources. Bômiho's precise ingredients and preparation need confirmation from local practitioners; market and processing-unit access require direct arrangements."
+  },
+  {
+    id:"uccn-raidah", name:"Buraidah", country:"Saudi Arabia", focus:"Qassim date agriculture, Klija pastry heritage and productive-family food entrepreneurship",
+    geographicScope:"Buraidah city and the wider Qassim Region, Saudi Arabia. Dates, agricultural production and festival activity extend across the regional palm-growing economy.",
+    lastVerified:"2026-12-28", verificationStatus:"Verified against UNESCO, the Buraydah Creative City portal and the official Qassim Tourism Portal. The cited recurring festival windows are historical/indicative and not confirmed dates for the next edition.",
+    overview:"Buraidah’s food identity is closely tied to Qassim’s date-growing economy, traditional markets and home-based food production. UNESCO highlights the Dates Festival and the Klija and Traditional Food Festival as important platforms for local dishes and intangible heritage. The official Buraydah Creative City portal documents Klija as a wheat-based pastry filled with date molasses, honey or sugar, flavored with black lime and cinnamon, and historically prepared by women for family and social occasions. It also describes the Dates Carnival as a major seasonal market for multiple date varieties, producers and exporters. The city’s gastronomy programme links food heritage to women’s entrepreneurship, productive families and local economic development.",
+    foods:["Qassim dates, including Sukkari, Al-Saqi, Al-Khalas and Al-Barhi","Klija (wheat pastry with date molasses, honey or sugar)","Qursan","Matazeez","Jareesh","Hunaini"],
+    fieldwork:[
+      {name:"Explore the Buraydah International Dates Carnival",kind:"Date agriculture and producer marketplace",why:"The official Buraydah Creative City portal describes the carnival as a major date-marketing event with an auction and a wide range of regional date varieties. Its page gives an indicative early-August harvest/festival window lasting several months; confirm the next edition's exact dates, venue and public access with organizers.",url:"https://buccn.sa/posts/Events/20/Buraydah-Dates-Carnival"},
+      {name:"Study Klija and the productive-family tradition",kind:"Traditional pastry craft and women's entrepreneurship",why:"The official city portal documents Klija's ingredients and its role in social customs, home-based production and the annual festival. Use this as a starting point for learning from local producers about inherited recipes, baking methods and small-business development.",url:"https://www.buccn.sa/posts/Gastronomy/12/kleja"},
+      {name:"Research the Klija Festival",kind:"Food heritage and local enterprise",why:"The Qassim Tourism Portal lists the Klija Festival in Buraidah and describes stalls for local productive families, food trucks and cultural activities. The portal gives a January 8 start and ten-day duration as a listing, but the next edition's dates must be reconfirmed with the organizer.",url:"https://www.alqassim.gov.sa/QassimTourism/DestinationDetails/7?culture=en-US&ui-culture=en-US"},
+      {name:"Explore the official Buraydah gastronomy catalogue",kind:"Regional food and recipe discovery",why:"The city portal lists Qursan, Matazeez, Jareesh and Hunaini alongside Klija. Use the individual entries to study ingredients and preparation; confirm which local producers or restaurants currently offer each dish.",url:"https://buccn.sa/posts/Gastronomy"}
+    ],
+    season:"The city portal describes the Dates Carnival as beginning around early August and continuing through the date-harvest season; the Klija Festival is traditionally associated with January. These are indicative recurring windows, not confirmed future dates. Check official organizer announcements before travel.",
+    sources:[
+      {label:"UNESCO — Buraidah Creative City of Gastronomy",url:"https://www.unesco.org/en/creative-cities/buraidah"},
+      {label:"Buraydah Creative City — official gastronomy portal",url:"https://buccn.sa/"},
+      {label:"Buraydah Creative City — Klija heritage and ingredients",url:"https://www.buccn.sa/posts/Gastronomy/12/kleja"},
+      {label:"Buraydah Creative City — Dates Carnival",url:"https://buccn.sa/posts/Events/20/Buraydah-Dates-Carnival"},
+      {label:"Qassim Tourism Portal — Klija Festival",url:"https://www.alqassim.gov.sa/QassimTourism/DestinationDetails/7?culture=en-US&ui-culture=en-US"}
+    ],
+    status:"UNESCO, official city gastronomy and regional tourism sources. Festival dates, date varieties available, market schedules and access to family producers require confirmation with local organizers."
+  }
+
 ];
