@@ -133,3 +133,14 @@ Four additional city guides have been added: Yangzhou, Overstrand Hermanus, Bohi
 - Buraidah: Qassim dates, Klija pastry, Qursan, Matazeez, Jareesh and Hunaini; the Dates Carnival; the Klija Festival; and productive-family food entrepreneurship.
 
 All four profiles record geographic scope, last-verified date and verification status. Historical event windows and published venue/programme descriptions are not treated as confirmed future bookings. Local food terms are retained without unsupported recipe claims.
+
+## Researched field-guide batch 10 (28 December 2026)
+
+Four additional city guides have been added: Huai’an, Kermanshah, Kuching and Lankaran.
+
+- Huai’an: Huaiyang cuisine, Xuyi crayfish, Hongze Lake hairy crab, rice and aquaculture; regional products are distinguished from city-centre experiences.
+- Kermanshah: Dandeh kebab, Khoresht-e Khalal, Ash-e Abbasali, Nan-e Berenji and Saji/Tiri bread traditions, with the role of women's baking knowledge.
+- Kuching: Sarawak laksa, kolo mee, ayam pansuh, sago linut, umai and kek lapis; public markets, cooking classes and food-fair research leads.
+- Lankaran: lavangi, pumpkin plov, tea, citrus, rice and Caspian seafood; plantation tours and seasonal cooking masterclasses.
+
+All four profiles record geographic scope, last-verified date and verification status. Regional foods and village experiences are distinguished from city-centre offerings; current tour availability, market schedules, food seasons and future event dates require confirmation.
