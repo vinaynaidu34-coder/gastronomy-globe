@@ -100,3 +100,14 @@ Four additional city guides have been added: Florianópolis, Buenaventura, Cocha
 - Panama City: intercultural cuisine, five gastronomic hubs, Sabores del Chorrillo, Mercado San Felipe Neri and Mercado del Marisco, using Panama's official tourism authority for visitor leads.
 
 Each Batch 6 profile records geographic scope, last verification date and verification status. Historic event dates are not treated as future confirmations; market operations, local access, producer visits and future event dates require direct confirmation.
+
+## Researched field-guide batch 7 (28 December 2026)
+
+Four additional city guides have been added: Paraty, San Antonio, Afyonkarahisar and Arequipa.
+
+- Paraty: caiçara, Indigenous and quilombola foodways; paçoca-de-banana, farofa-de-feijão, cachaça craft, artisanal fishing and sustainable aquaculture.
+- San Antonio: Indigenous, Mexican, Tejano, African American and European foodways; culinary heritage interpretation, the City of Gastronomy programme and UTSA cookbook archives.
+- Afyonkarahisar: sucuk, kaymak, lokum, poppy-seed pastries, göce tarhanası, regional dishes and geographical-indication research through the official GastroAfyon portal.
+- Arequipa: picanterías as National Cultural Heritage, rocoto relleno, solterito, adobo, chupe de camarones and corn-based chicha traditions.
+
+All four profiles record geographic scope, last-verified date and verification status. Historic event calendars and older venue-opening reports are not treated as current confirmations. District-level products and community experiences are explicitly distinguished from the city centre.

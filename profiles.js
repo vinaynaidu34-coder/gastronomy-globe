@@ -433,6 +433,84 @@ window.GASTRONOMY_PROFILES = [
       {label:"Visit Panamá — Culture and Gastronomy",url:"https://www.tourismpanama.com/culture-cuisine/"}
     ],
     status:"UNESCO and official national tourism sources. National tourism content also describes experiences outside Panama City; those are excluded from the city itinerary unless explicitly identified as regional extensions."
+  },
+  {
+    id:"uccn-araty", name:"Paraty", country:"Brazil", focus:"Caiçara coastal foodways, cachaça craft and biodiversity-linked sustainable gastronomy",
+    geographicScope:"Paraty municipality, Rio de Janeiro state, Brazil; includes coastal fishing communities and rural/forest-linked food systems. Community-based activities may be outside the historic centre.",
+    lastVerified:"2026-12-28", verificationStatus:"Verified against UNESCO and the International Council for Local Environmental Initiatives/ICFG member profile. Historic festival and planned programme details are not current event or booking confirmations.",
+    overview:"Paraty’s food culture reflects Indigenous, Portuguese and African histories and the living traditions of caiçara, Indigenous and quilombola communities. UNESCO identifies paçoca-de-banana, farofa-de-feijão and cachaça-making knowledge as part of its culinary identity. The ICFG member profile adds seafood, fish-and-banana stew and manuê cake, and describes contemporary links between artisanal fishing, sustainable aquaculture, agroforestry and short food supply chains. Read Paraty through the relationship between coast, Atlantic Forest biodiversity, traditional communities and food craft.",
+    foods:["Paçoca-de-banana","Farofa-de-feijão","Fish and banana stew","Manuê cake","Seafood and caiçara preparations","Artisanal cachaça"],
+    fieldwork:[
+      {name:"Study artisanal cachaça production",kind:"Producer craft and agricultural heritage",why:"UNESCO identifies cachaça-making know-how as a distinctive part of Paraty’s heritage and references a Cachaça, Culture and Flavors Festival. Contact distilleries directly for current visitor access, production calendars and responsible tasting options.",url:"https://www.unesco.org/en/creative-cities/paraty"},
+      {name:"Learn about caiçara and quilombola foodways",kind:"Community-led living heritage",why:"The ICFG member profile describes living caiçara, Indigenous and quilombola traditions and community-based tourism. Choose experiences led by the communities themselves and confirm consent, group size, language, price and transport with organizers.",url:"https://icfg.global/cities/members/paraty"},
+      {name:"Trace the artisanal fishing and sustainable aquaculture chain",kind:"Coastal food-system research",why:"The ICFG profile describes support for short supply chains, artisanal fishing and sustainable aquaculture. UNESCO also documents a historical focus on strengthening the Fish Market supply chain; do not assume older proposed projects remain active.",url:"https://icfg.global/cities/members/paraty"},
+      {name:"Research the historic Folia Gastronômica and cachaça festival tradition",kind:"Food-event heritage",why:"UNESCO documents the Folia Gastronômica and Cachaça, Culture and Flavors Festival as part of the city’s gastronomic programming. These references are historical; check current municipal and organizer calendars before planning around an event.",url:"https://www.unesco.org/en/creative-cities/paraty"}
+    ],
+    season:"Fishing is subject to local closed seasons and environmental rules; UNESCO documents a municipal closed-fishing-season policy but does not provide a current calendar here. Check current regulations, rainfall and event announcements before travel.",
+    sources:[
+      {label:"UNESCO — Paraty Creative City of Gastronomy",url:"https://www.unesco.org/en/creative-cities/paraty"},
+      {label:"ICFG — Paraty member-city profile and sustainable food systems",url:"https://icfg.global/cities/members/paraty"}
+    ],
+    status:"UNESCO and ICFG member-city sources. Community experiences, distillery visits, fishing access, current policy implementation and future festival dates require direct confirmation."
+  },
+  {
+    id:"uccn-an-ntonio", name:"San Antonio", country:"United States", focus:"Indigenous, Mexican, Tejano, African American and European foodways in a living culinary crossroads",
+    geographicScope:"San Antonio city and surrounding Bexar County, Texas, United States. Some food traditions and agricultural histories extend across the wider South Texas region.",
+    lastVerified:"2026-12-28", verificationStatus:"Verified against UNESCO, the City of San Antonio's World Heritage Office gastronomy portal and Visit San Antonio's official destination guide.",
+    overview:"San Antonio’s food heritage is a layered meeting of Indigenous, Spanish, Mexican, Tejano, African American and European traditions. UNESCO describes the region as a long-standing cultural crossroads, with Native food knowledge preceding Spanish colonization and later waves of migration adding ingredients and techniques. Visit San Antonio highlights corn, beans, squash, pecans and wild game in Indigenous foodways, followed by tamales, chili and tortillas in Mexican community food culture and barbecue, smoked meats, okra, beans and greens in African American traditions. The city’s contemporary gastronomy work links heritage preservation with food entrepreneurship, education and sustainable food access.",
+    foods:["Tex-Mex and Mexican-American foodways","Puffy tacos and breakfast tacos","Tamales and fresh tortillas","Chili and enchiladas","Barbecue and smoked meats","Corn, beans, squash and pecans"],
+    fieldwork:[
+      {name:"Follow the city’s culinary heritage interpretation",kind:"Food history and cultural route",why:"Visit San Antonio documents the region’s Indigenous foodways, Spanish mission-era exchange, Mexican community cooking, African American food traditions and the Chili Queens. Use the guide to build a history-led tasting route rather than treating Tex-Mex as a single-origin cuisine.",url:"https://www.visitsanantonio.com/san-antonio-culture/culinary-heritage/"},
+      {name:"Explore the UNESCO City of Gastronomy programme",kind:"Culinary events and public learning",why:"The City of San Antonio World Heritage Office maintains a dedicated gastronomy programme with community projects, sustainability initiatives, chef ambassadors and event listings. Confirm current classes, events and registration through the programme calendar.",url:"https://www.sacityofgastronomy.org/"},
+      {name:"Research Mexican cookbook collections at UTSA",kind:"Food history and archival research",why:"The official city gastronomy portal points visitors to UTSA Special Collections' Mexican cookbook collection, a useful primary-source route for studying recipes, household knowledge and cross-border culinary exchange. Check collection access and reading-room requirements.",url:"https://digital.utsa.edu/digital/custom/mexicancookbooks"},
+      {name:"Investigate food access and sustainable culinary enterprise",kind:"Urban food systems",why:"UNESCO describes the Mobile Mercado, Healthy Neighbourhoods and culinary business accelerator initiatives as examples of food access and entrepreneurship work. Verify which programmes remain active and whether public participation is available.",url:"https://www.unesco.org/en/creative-cities/san-antonio"}
+    ],
+    season:"No future festival dates are asserted. The City of Gastronomy programme maintains event listings; check current schedules, registration and venue details before planning a visit.",
+    sources:[
+      {label:"UNESCO — San Antonio Creative City of Gastronomy",url:"https://www.unesco.org/en/creative-cities/san-antonio"},
+      {label:"City of San Antonio — UNESCO Creative City of Gastronomy",url:"https://www.sacityofgastronomy.org/"},
+      {label:"Visit San Antonio — Culinary Heritage",url:"https://www.visitsanantonio.com/san-antonio-culture/culinary-heritage/"}
+    ],
+    status:"UNESCO, municipal programme and official destination sources. The UNESCO page includes programme descriptions that may be historical; verify active initiatives, event listings and public access before treating them as current experiences."
+  },
+  {
+    id:"uccn-yonkarahisar", name:"Afyonkarahisar", country:"Türkiye", focus:"Geographically indicated regional products, poppy-seed pastries, dairy craft and Anatolian culinary heritage",
+    geographicScope:"Afyonkarahisar city and province, Türkiye. Several named products, including Şuhut potato and Şuhut keşkek, are associated with specific districts in the wider province rather than the city centre.",
+    lastVerified:"2026-12-28", verificationStatus:"Verified against the official Afyonkarahisar GastroAfyon city gastronomy portal. Individual producer listings, geographical-indication status and public venue access should be checked before travel.",
+    overview:"Afyonkarahisar’s food culture reflects its agricultural and livestock economy and its position between Central Anatolia and the Aegean. The official GastroAfyon portal identifies sucuk, kaymak and lokum as signature products and documents a wider cuisine of meat dishes, soups, vegetables, grains and pastries. Poppy seed and poppy-seed oil are especially important in local baked goods; göce and düğü (cracked wheat/bulgur preparations), eggplant dishes and ceremonial sıra yemeği meals are also described in the city’s culinary heritage material. The province’s food identity is best understood through protected products, regional ingredients and the skills used to transform them.",
+    foods:["Afyon sucuk","Afyon kaymağı","Afyon lokumu","Haşhaşlı bükme and other poppy-seed pastries","Göce tarhanası","Afyon kebabı","Patlıcan böreği","Şuhut keşkek"],
+    fieldwork:[
+      {name:"Trace the province’s registered food products",kind:"Geographical-indication and producer research",why:"The official GastroAfyon portal identifies sucuk, kaymak, lokum and Şuhut potato among the province’s recognized products and describes work to protect local product standards. Verify current registration records and contact producers directly before planning visits.",url:"https://en.gastroafyon.org/"},
+      {name:"Study Afyonkarahisar’s regional cooking repertoire",kind:"Traditional food and technique research",why:"The city’s culinary heritage page documents poppy-seed pastries, göce tarhanası, Afyon kebabı, patlıcan böreği, ilibada dolması and sıra yemeği. Use it to compare grain preparation, pastry techniques, meat cookery and ceremonial meal structures.",url:"https://en.gastroafyon.org/yemek-kulturumuz/"},
+      {name:"Investigate the Gastronomy Mansion visitor programme",kind:"Culinary interpretation and demonstration lead",why:"The official portal reports that a restored historic mansion opened as a Gastronomy Mansion in 2021 to present local dishes. This is a historical opening report, not proof of current visitor hours; verify whether the venue is operating and whether demonstrations are offered.",url:"https://en.gastroafyon.org/haberler/"},
+      {name:"Monitor the official gastronomy activities feed",kind:"Festival and workshop research",why:"GastroAfyon publishes city gastronomy news and activity announcements. Use the live organizer feed for future workshops and events rather than reusing undated or historic festival references.",url:"https://en.gastroafyon.org/haberler/"}
+    ],
+    season:"No future festival dates or seasonal product windows are confirmed. Check local agricultural calendars, producer availability and current event announcements; district products may require travel beyond Afyonkarahisar city.",
+    sources:[
+      {label:"GastroAfyon — official city gastronomy portal",url:"https://en.gastroafyon.org/"},
+      {label:"GastroAfyon — Afyonkarahisar culinary heritage",url:"https://en.gastroafyon.org/yemek-kulturumuz/"},
+      {label:"GastroAfyon — city gastronomy activities and historical venue announcements",url:"https://en.gastroafyon.org/haberler/"}
+    ],
+    status:"Official city gastronomy portal. The Gastronomy Mansion report is from 2021; current operation, product certification and producer access require direct verification."
+  },
+  {
+    id:"uccn-reqipa", name:"Arequipa", country:"Peru", focus:"Picanterías as living social heritage, Andean ingredients and volcanic-valley cuisine",
+    geographicScope:"Arequipa city and the surrounding Chili River valley, Peru. Some ingredients and pilgrimage/event references extend to outlying districts of the wider province.",
+    lastVerified:"2026-12-28", verificationStatus:"Verified against UNESCO search/profile information and Peru's official national tourism portal. The cited Peru tourism article is dated 14 March 2022; recurring festival references are not future date confirmations.",
+    overview:"Arequipa’s culinary identity is closely tied to picanterías: traditional social dining spaces where regional dishes and beverages are prepared and shared. UNESCO describes corn as a major historical crop and chicha as a local drink, while Peru’s official tourism portal records the picantería as National Cultural Heritage in 2015 because of its role as a meeting place across social groups and its preservation of regional cooking. Signature dishes named by the national tourism authority include rocoto relleno, solterito, adobo, escribano and chupe de camarones. Study the picantería not only as a restaurant format but as a social institution that transmits recipes, beverage traditions and local identity.",
+    foods:["Rocoto relleno","Solterito","Adobo arequipeño","Escribano","Chupe de camarones","Chicha de guiñapo and other corn drinks"],
+    fieldwork:[
+      {name:"Experience a traditional picantería as a social institution",kind:"Living culinary heritage",why:"Peru’s official tourism portal states that Arequipa’s picantería was declared National Cultural Heritage in 2015, emphasizing its role in social interaction and regional food and beverage preparation. Seek locally recognized establishments and ask about the history of the picantera tradition.",url:"https://peru.info/en-us/tourism/blogperu/3/16/did-you-know-that-picanterias-are-national-heritage--learn-about-this-and-other-arequipa-traditions"},
+      {name:"Compare signature dishes and corn-based beverages",kind:"Regional cuisine and ingredient study",why:"The national tourism authority identifies rocoto relleno, solterito, adobo, escribano and chupe de camarones, while UNESCO describes the historical role of corn and chicha. Compare household and picantería preparations without treating a single recipe as universal.",url:"https://peru.info/en-us/tourism/blogperu/3/16/did-you-know-that-picanterias-are-national-heritage--learn-about-this-and-other-arequipa-traditions"},
+      {name:"Research Arequipa’s food fairs and culinary exchange",kind:"Food-event heritage",why:"UNESCO describes local and international food events that bring picanterías together and create opportunities for knowledge exchange. The profile does not confirm future dates; check the city’s current event announcements and organizer information.",url:"https://www.unesco.org/en/creative-cities/arequipa"},
+      {name:"Trace the relationship between valley agriculture and the table",kind:"Agro-food landscape research",why:"UNESCO’s profile describes corn as a historic crop and the city’s picantería culture as a bridge between traditional and contemporary gastronomy. Use this as a starting point for researching local produce, river-valley ingredients and food markets.",url:"https://www.unesco.org/en/creative-cities/arequipa"}
+    ],
+    season:"Peru’s official tourism portal describes the Arequipa Carnival as traditionally occurring around late February and early March, but the cited article is historical. Verify the current year's programme; no future dates are confirmed here.",
+    sources:[
+      {label:"UNESCO — Arequipa Creative City of Gastronomy",url:"https://www.unesco.org/en/creative-cities/arequipa"},
+      {label:"Peru official tourism portal — picanterías and Arequipa traditions (14 March 2022)",url:"https://peru.info/en-us/tourism/blogperu/3/16/did-you-know-that-picanterias-are-national-heritage--learn-about-this-and-other-arequipa-traditions"}
+    ],
+    status:"UNESCO and official national tourism sources. Festival details cited are historical; current picantería operations, public food events and market access require confirmation."
   }
 
 ];
