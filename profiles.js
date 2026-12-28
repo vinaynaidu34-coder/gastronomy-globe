@@ -1088,10 +1088,7 @@ window.GASTRONOMY_PROFILES = [
       {label:"Okanagan Nation Alliance — Syilx 101: How Food Was Given",url:"https://learn.syilx.org/how-food-was-given-four-food-chiefs/"}
     ],
     status:"UNESCO, municipal, tourism and Indigenous educational sources. The Okanagan Valley is larger than Kelowna city; Indigenous food knowledge must be approached through Syilx-led and authorized sources."
-  }
-
-
-  ,
+  },
   {
     id:"uccn-anceston", name:"Launceston", country:"Australia", focus:"Northern Tasmanian paddock-to-plate culture, fermentation, cool-climate wines and regional producers",
     geographicScope:"Launceston city and Northern Tasmania, including the Tamar Valley and surrounding agricultural region. Many farms, wineries, distilleries and cheese producers are outside the city centre.",
