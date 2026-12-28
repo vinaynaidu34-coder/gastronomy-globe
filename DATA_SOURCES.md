@@ -144,3 +144,14 @@ Four additional city guides have been added: Huai’an, Kermanshah, Kuching and 
 - Lankaran: lavangi, pumpkin plov, tea, citrus, rice and Caspian seafood; plantation tours and seasonal cooking masterclasses.
 
 All four profiles record geographic scope, last-verified date and verification status. Regional foods and village experiences are distinguished from city-centre offerings; current tour availability, market schedules, food seasons and future event dates require confirmation.
+
+## Researched field-guide batch 11 (28 December 2026)
+
+Four additional city guides have been added: Phetchaburi, Rouen, Saint Petersburg and Santa Maria da Feira.
+
+- Phetchaburi: City of Three Tastes ingredients (sea salt, key lime and palm sugar), khao chae, toddy-palm curry, khanom mo kaeng and local artisan producers.
+- Rouen: Rouen-style duck, Norman cheeses, scallops, cider, Calvados, Saint-Marc Market, Seine Valley orchards and producer-led tastings.
+- Saint Petersburg: multi-ethnic historic cuisine, Russian pies, pancakes, dumplings and fish; official restaurant directory and UNESCO-documented gastronomic festivals.
+- Santa Maria da Feira: Fogaça da Feira, Fogaceiras Festival, Regueifa Doce, local fruit, dairy, fish and community agricultural traditions.
+
+All four profiles record geographic scope, last-verified date and verification status. Historical event dates are distinguished from future programmes; market schedules, producer access and current venue operations require confirmation.
