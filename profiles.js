@@ -923,10 +923,7 @@ window.GASTRONOMY_PROFILES = [
       {label:"Chaozhou City of Gastronomy — official portal",url:"https://www.czcityofgastronomy.com/"}
     ],
     status:"UNESCO and secondary reporting. Chaozhou's cuisine is shared across the wider Chaoshan region; confirm current public access to tea experiences, culinary events and city gastronomy programme."
-  }
-
-
-  ,
+  },
   {
     id:"uccn-riborg", name:"Fribourg", country:"Switzerland", focus:"Gruyère and Vacherin AOP cheeses, moitié-moitié fondue, Bénichon and bilingual food traditions",
     geographicScope:"Fribourg city and the wider Canton of Fribourg, Switzerland. Gruyère cheese production and several regional food experiences are located in the surrounding canton rather than the city centre.",
