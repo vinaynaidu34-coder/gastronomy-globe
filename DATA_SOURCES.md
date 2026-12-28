@@ -188,3 +188,14 @@ Four additional city guides have been added: Nkongsamba, Al-Madinah Al-Munawwara
 - Kelowna: Syilx Okanagan food knowledge, Okanagan orchards, farm markets, wineries, farm-to-table cuisine and community food systems.
 
 All four profiles record geographic scope, last-verified date and verification status. Planned projects, historic festival dates and Indigenous cultural experiences are clearly distinguished from confirmed current visitor offerings.
+
+## Researched field-guide batch 15 (28 December 2026)
+
+Four additional city guides have been added: Launceston, Lucknow, Manizales and Matosinhos.
+
+- Launceston: Northern Tasmanian paddock-to-plate culture, Harvest Launceston market, Tamar Valley wine route, cheese producers and fermentation innovation.
+- Lucknow: Awadhi cuisine, galouti/tunday/kakori kebabs, dum biryani, nihari, kulcha, sheermal, chaat and Chowk/Aminabad food streets.
+- Manizales: high-altitude coffee, Caldas foodways, central market, fondas, coffee-farm tours and regional culinary events.
+- Matosinhos: Atlantic Diet, traditional fishing, seaweed, Municipal Fresh Market, fish canning heritage, Rally Fish route and ocean sustainability.
+
+All four profiles record geographic scope, last-verified date and verification status. Rural and regional experiences are distinguished from city-centre offerings; market schedules, producer access, fishing seasons and future event dates require confirmation.
