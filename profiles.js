@@ -1088,6 +1088,88 @@ window.GASTRONOMY_PROFILES = [
       {label:"Okanagan Nation Alliance — Syilx 101: How Food Was Given",url:"https://learn.syilx.org/how-food-was-given-four-food-chiefs/"}
     ],
     status:"UNESCO, municipal, tourism and Indigenous educational sources. The Okanagan Valley is larger than Kelowna city; Indigenous food knowledge must be approached through Syilx-led and authorized sources."
+  },
+  {
+    id:"uccn-anceston", name:"Launceston", country:"Australia", focus:"Northern Tasmanian paddock-to-plate culture, fermentation, cool-climate wines and regional producers",
+    geographicScope:"Launceston city and Northern Tasmania, including the Tamar Valley and surrounding agricultural region. Many farms, wineries, distilleries and cheese producers are outside the city centre.",
+    lastVerified:"2026-12-28", verificationStatus:"Verified against UNESCO, the City of Launceston, Discover Tasmania and the Harvest Launceston market listing. Market hours and producer visits require confirmation before travel.",
+    overview:"Launceston is the culinary hub for Northern Tasmania, a region with a strong agricultural base and a distinctive fermentation and beverage sector. UNESCO identifies the region's farms, vineyards, independent restaurants, food manufacturers and innovation facilities as central to its food identity. Discover Tasmania highlights local beef, seafood, fresh produce, artisan cheese, berries, apples, hazelnuts, cider and cool-climate wines. The city is a gateway to the Tamar Valley, where wineries and orchards sit alongside farm-gate producers. Study Launceston through its farmers market, fermentation businesses, dairy production, wine routes and regional paddock-to-plate networks.",
+    foods:["Tasmanian beef","Fresh seafood and oysters","Artisan cheese and dairy","Seasonal berries, apples and orchard fruit","Hazelnuts and local produce","Tamar Valley cool-climate wines","Craft beer, cider and spirits"],
+    fieldwork:[
+      {name:"Visit Harvest Launceston Community Farmers' Market",kind:"Weekly farmers market and producer discovery",why:"Discover Tasmania lists Harvest Launceston every Saturday from 8:30 a.m. to 12:30 p.m. at 71 Cimitiere Street, with local produce, ethical meat and fish, dairy, artisan bread, cider and preserves. Confirm the current schedule and any holiday closures before visiting.",url:"https://www.discovertasmania.com.au/things-to-do/shopping-and-markets/harvestlaunceston/"},
+      {name:"Follow the Tamar Valley Wine Route",kind:"Wine tourism and regional agriculture",why:"The official Launceston city guide identifies the Tamar Valley as a major cool-climate wine region with more than 30 vineyards and wineries, set among orchards and farms. Confirm cellar-door appointments, transport and seasonal availability directly with each producer.",url:"https://www.launceston.tas.gov.au/Experience-Launceston/Launnie-Guides-Map/A-UNESCO-CITY-OF-GASTRONOMY"},
+      {name:"Explore cheese-making and farm-gate producers",kind:"Dairy craft and paddock-to-plate learning",why:"Discover Tasmania lists Ashgrove Cheese Dairy Door as a visitor centre with a self-guided factory tour and tasting flight, and also highlights farm visits and paddock-to-plate experiences. Check current opening hours and tour availability before travelling.",url:"https://www.discovertasmania.com.au/things-to-do/food-and-drink/launceston-unesco-city-of-gastronomy/"},
+      {name:"Research Fermen Tasmania and food innovation",kind:"Fermentation and food science",why:"UNESCO identifies Fermen Tasmania, the Centre for Food Innovation and Testlab 4.0 as part of the region's food innovation ecosystem. Confirm current public programmes, demonstrations and visitor access with the organizations before planning a visit.",url:"https://www.unesco.org/en/creative-cities/launceston"}
+    ],
+    season:"Harvest Market operates weekly according to its current tourism listing, but confirm holiday closures. Orchard fruit, berries and wine harvests vary by crop and year; check producer calendars. Winery and farm visits require direct confirmation.",
+    sources:[
+      {label:"UNESCO — Launceston Creative City of Gastronomy",url:"https://www.unesco.org/en/creative-cities/launceston"},
+      {label:"Discover Tasmania — Launceston City of Gastronomy",url:"https://www.discovertasmania.com.au/things-to-do/food-and-drink/launceston-unesco-city-of-gastronomy/"},
+      {label:"City of Launceston — A UNESCO City of Gastronomy",url:"https://www.launceston.tas.gov.au/Experience-Launceston/Launnie-Guides-Map/A-UNESCO-CITY-OF-GASTRONOMY"},
+      {label:"Discover Tasmania — Harvest Launceston Farmers' Market",url:"https://www.discovertasmania.com.au/things-to-do/shopping-and-markets/harvestlaunceston/"}
+    ],
+    status:"UNESCO, municipal and state tourism sources. Launceston is the regional hub for Northern Tasmania; winery, dairy and farm experiences require travel beyond the city."
+  },
+  {
+    id:"uccn-cknow", name:"Lucknow", country:"India", focus:"Awadhi cuisine, dum pukht cooking, kebab craft, heritage markets and ganja-jamuni tehzeeb",
+    geographicScope:"Lucknow city, Uttar Pradesh, India. Awadhi culinary traditions are shared across the wider Awadh region, but this guide focuses on Lucknow's historic neighbourhoods, food markets and culinary institutions.",
+    lastVerified:"2026-12-28", verificationStatus:"Verified against UNESCO and the Uttar Pradesh State Tourism Development Corporation (UPSTDC), including its 3 October 2026 food guide. Market and restaurant operations require current confirmation.",
+    overview:"Lucknow's cuisine is inseparable from Awadhi civilization and the city's ganja-jamuni tehzeeb, shaped by Persian, Mughal, Hindu and local traditions. UNESCO identifies the historic role of halwais and bawarchis, the craft of kebab-making and dum biryani, and the heritage markets of Chowk, Hazratganj and Aminabad. UPSTDC documents galouti kebab, Lucknowi biryani, nihari, kulcha, sheermal and chaat as key visitor foods. The city's culinary identity is carried by specialist cooks, sweet-makers, neighbourhood eateries and contemporary restaurants. Study Lucknow through slow cooking, spice blends, kebab texture, bread craft and the social life of its markets.",
+    foods:["Galouti kebab","Tunday kebab","Kakori kebab","Awadhi dum biryani","Nihari and kulcha","Sheermal","Lucknow chaat","Traditional sweets and Makhan Malai"],
+    fieldwork:[
+      {name:"Explore Chowk and Aminabad food streets",kind:"Heritage market and street-food route",why:"UNESCO and UPSTDC identify Chowk and Aminabad as key neighbourhoods for traditional food shops, kebabs, biryani, chaat and sweets. Check current vendor locations, opening hours, local etiquette and food-safety conditions before visiting.",url:"https://www.upstdc.co.in/Web/blog_details?Id=7"},
+      {name:"Study galouti, tunday and kakori kebab craft",kind:"Culinary technique and specialist craft",why:"UPSTDC's 2026 guide describes galouti kebab as a signature Lucknow dish and documents the city's broader kebab culture. Compare spice blends, mincing, tenderizing and cooking methods with established local cooks; verify restaurant menus and hours directly.",url:"https://www.upstdc.co.in/Web/blog_details?Id=7"},
+      {name:"Compare dum biryani, nihari, kulcha and sheermal",kind:"Slow-cooking and bread traditions",why:"The state tourism authority identifies biryani, nihari, kulcha and saffron-flavoured sheermal as central to Lucknow's food experience. Use the official food guide to build a comparative tasting route and ask vendors about preparation methods and ingredient variations.",url:"https://www.upstdc.co.in/Web/blog_details?Id=7"},
+      {name:"Track Lucknow Mahotsav, Awadh Mahotsav and Sanatkada Festival",kind:"Food, craft and cultural exchange",why:"UNESCO lists these festivals as part of Lucknow's cultural and culinary calendar and describes the Annual Farmer's Fair and Indian Food Expo as producer-chef exchange initiatives. These are recurring programme references, not future date confirmations; check the current city and organizer calendars.",url:"https://www.unesco.org/en/creative-cities/lucknow"}
+    ],
+    season:"UNESCO describes recurring festivals but does not confirm future dates. Some seasonal sweets and dishes have limited windows; check current vendor menus and event schedules before travel.",
+    sources:[
+      {label:"UNESCO — Lucknow Creative City of Gastronomy",url:"https://www.unesco.org/en/creative-cities/lucknow"},
+      {label:"Uttar Pradesh State Tourism Development Corporation — What to Eat in Lucknow (3 October 2026)",url:"https://www.upstdc.co.in/Web/blog_details?Id=7"},
+      {label:"UNESCO — Lucknow joins the Creative Cities Network",url:"https://www.unesco.org/en/articles/lucknow-joins-unesco-creative-cities-network-city-gastronomy"}
+    ],
+    status:"UNESCO and state tourism corporation sources. Awadhi cuisine extends beyond Lucknow; confirm current food-stall operations, restaurant hours and future festival dates."
+  },
+  {
+    id:"uccn-anizales", name:"Manizales", country:"Colombia", focus:"High-altitude coffee culture, Caldas foodways, Andean ingredients and the Coffee Cultural Landscape",
+    geographicScope:"Manizales city and the surrounding Caldas department within Colombia's UNESCO Coffee Cultural Landscape. Coffee farms and some rural food experiences are outside the city centre.",
+    lastVerified:"2026-12-28", verificationStatus:"Verified against UNESCO and Colombia's official national tourism portal. Farm tours and event dates require current confirmation.",
+    overview:"Manizales sits in the UNESCO-recognized Coffee Cultural Landscape and has built its food identity around high-altitude coffee and the culinary traditions of Caldas. UNESCO describes an 80-year-old central market as a hub connecting producers, consumers and restaurants, and traces local food influences to Indigenous, African and European traditions. Maize, achiote, cassava and panela feature in the region's culinary history, while coffee culture remains a central part of its contemporary identity. Colombia Travel describes coffee-farm visits where visitors can learn to grow, thresh, roast and prepare coffee in the regional style. Study Manizales through coffee production, market foodways, fondas and the relationship between Andean agriculture and regional cooking.",
+    foods:["High-altitude Colombian coffee","Maize and corn-based preparations","Cassava and Andean tubers","Panela and sugarcane products","Achiote-seasoned regional dishes","Caldas market foods and seasonal produce"],
+    fieldwork:[
+      {name:"Visit a coffee farm for a bean-to-cup experience",kind:"Coffee agriculture and processing",why:"Colombia Travel describes farm visits around Manizales where visitors can learn to grow, thresh and roast coffee and prepare it in the regional style. Confirm the farm's current tour schedule, transport, language and booking arrangements.",url:"https://colombia.travel/en/manizales/coffee-culture-manizales"},
+      {name:"Explore the central market and local fondas",kind:"Market and regional food discovery",why:"UNESCO identifies Manizales' central market as an important link between regional producers, consumers and restaurants. Colombia Travel describes fondas as traditional restaurants showcasing Coffee Cultural Landscape food and hospitality. Confirm current market hours and restaurant operations.",url:"https://www.unesco.org/en/creative-cities/manizales"},
+      {name:"Study the Coffee Cultural Landscape food system",kind:"Agro-food heritage and regional landscape",why:"Colombia Travel describes the Coffee Cultural Landscape across Caldas, Quindío, Risaralda and northern Valle del Cauca and identifies coffee estates as places to understand harvesting and roasting. Use this to distinguish Manizales' city food culture from the wider regional landscape.",url:"https://colombia.travel/en/coffee-cultural-landscape"},
+      {name:"Track Sabores de Caldas and the Manizales Gastronomy Congress",kind:"Culinary research and professional exchange",why:"UNESCO identifies Sabores de Caldas, the Manizales Gastronomy Congress, the Specialty Coffee Fair and Reto Sazón as local events showcasing products and recipes. These are recurring programme references, not confirmed future dates; check current organizer announcements.",url:"https://www.unesco.org/en/creative-cities/manizales"}
+    ],
+    season:"Coffee harvest and farm-tour availability vary by altitude and farm. UNESCO lists recurring gastronomic and coffee events but does not confirm future dates; check local organizers and producers before planning.",
+    sources:[
+      {label:"UNESCO — Manizales Creative City of Gastronomy",url:"https://www.unesco.org/en/creative-cities/manizales"},
+      {label:"Colombia Travel — Coffee culture in Manizales",url:"https://colombia.travel/en/manizales/coffee-culture-manizales"},
+      {label:"Colombia Travel — Coffee Cultural Landscape",url:"https://colombia.travel/en/coffee-cultural-landscape"}
+    ],
+    status:"UNESCO and official national tourism sources. Coffee farms and regional food routes extend beyond the city; confirm farm tours, market schedules and event dates."
+  },
+  {
+    id:"uccn-atosinhos", name:"Matosinhos", country:"Portugal", focus:"Atlantic Diet, traditional fishing, seaweed, fish markets, canning heritage and ocean sustainability",
+    geographicScope:"Matosinhos municipality, Porto Metropolitan Area, northern Portugal, including 12 km of Atlantic coastline and fishing communities such as Angeiras. Seafood supply and maritime experiences extend across the local coast.",
+    lastVerified:"2026-12-28", verificationStatus:"Verified against UNESCO, Matosinhos municipal tourism's World’s Best Fish portal and Visit Porto and North Portugal. Market schedules, fishing activities and restaurant operations require current confirmation.",
+    overview:"Matosinhos' gastronomy is shaped by the Atlantic Diet, traditional fishing, seaweed collection and a historic canning industry. UNESCO identifies the Municipal Fresh Market as a living centre for fishers, fishmongers and local producers, and points to the Roman Salting Tanks in Angeiras as evidence of ancient fish-preservation practices. The municipal World’s Best Fish portal links restaurants, markets, seafood routes, canning heritage and ocean-focused food experiences. The city also connects chefs with nutritionists and marine researchers to advance food and ocean literacy. Study Matosinhos through fresh fish, seafood cookery, fish preservation, maritime livelihoods and sustainable ocean food systems.",
+    foods:["Fresh Atlantic fish","Grilled sardines and seasonal fish","Octopus and shellfish","Seafood rice and traditional fish dishes","Canned fish and preserved seafood","Seaweed and Atlantic coastal ingredients"],
+    fieldwork:[
+      {name:"Explore the Matosinhos Municipal Fresh Market",kind:"Fish market and coastal supply-chain research",why:"UNESCO identifies the Municipal Fresh Market as a key place to encounter fresh catch and local producers. Use the municipal World’s Best Fish portal for current market and vendor information; confirm trading hours and access before visiting.",url:"https://www.matosinhoswbf.pt/pages/716"},
+      {name:"Follow the Rally Fish gastronomic route",kind:"Seafood restaurant and culinary route",why:"The municipal World’s Best Fish portal lists Rally Fish as a gastronomic route connecting local seafood restaurants and food experiences. Check the current route map, participating restaurants, menus and opening times before planning a tasting route.",url:"https://www.matosinhoswbf.pt/p/rallyfish"},
+      {name:"Study traditional fishing, seaweed and canning heritage",kind:"Maritime food history and preservation",why:"UNESCO describes the city's Atlantic Diet, seaweed collection and canning industries, and identifies Roman Salting Tanks in Angeiras as an archaeological food-preservation site. Confirm current public access, interpretation and any industrial-tourism visits.",url:"https://www.unesco.org/en/creative-cities/matosinhos"},
+      {name:"Explore the World’s Best Fish culinary guide and seafood experiences",kind:"Food education and local producer discovery",why:"The municipal portal maintains a gastronomic guide, seafood menu and experiences directory, and links food to ocean sustainability and research. Confirm current listings and whether any workshops or research-centre visits are open to the public.",url:"https://www.matosinhoswbf.pt/pages/716"}
+    ],
+    season:"Fish availability depends on species, fishing seasons and Atlantic conditions. Confirm current catch, market schedules, restaurant menus and seafood-route participation with local providers.",
+    sources:[
+      {label:"UNESCO — Matosinhos Creative City of Gastronomy",url:"https://www.unesco.org/en/creative-cities/matosinhos"},
+      {label:"Matosinhos municipal tourism — Gastronomy",url:"https://www.matosinhoswbf.pt/pages/716"},
+      {label:"Matosinhos municipal tourism — UNESCO Creative City",url:"https://www.matosinhoswbf.pt/pages/772"},
+      {label:"Visit Porto and North Portugal — Matosinhos joins UNESCO Creative Cities Network",url:"https://www.visitportoandnorth.travel/en/article/matosinhos-joins-UNESCO's-creative-cities-network-as-a-city-of-gastronomy"}
+    ],
+    status:"UNESCO, municipal tourism and regional tourism sources. Confirm current market hours, seafood availability, route participation and access to maritime heritage sites."
   }
 
 ];
