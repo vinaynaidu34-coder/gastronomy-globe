@@ -841,6 +841,88 @@ window.GASTRONOMY_PROFILES = [
       {label:"ICFG — Santa Maria da Feira member-city profile",url:"https://icfg.global/cities/members/santa-maria-da-feira"}
     ],
     status:"UNESCO, municipal and ICFG sources. Food experiences extend across the municipality; confirm bakery visits, farm access, seasonal production and future festival details."
+  },
+  {
+    id:"uccn-hessaloniki", name:"Thessaloniki", country:"Greece", focus:"Multicultural Macedonian cuisine, historic food markets, bougatsa, koulouri and meze traditions",
+    geographicScope:"Thessaloniki city and its waterfront districts, with some seafood and regional produce sourced from the wider Central Macedonia region.",
+    lastVerified:"2026-12-28", verificationStatus:"Verified against UNESCO, the municipal City of Gastronomy portal and the Thessaloniki tourism portal. Market hours, event dates and individual venue operations require current confirmation.",
+    overview:"Thessaloniki’s cuisine reflects more than two millennia of exchange across the Balkans and eastern Mediterranean. The municipal City of Gastronomy portal identifies Ottoman, Jewish, Armenian and Asia Minor Greek influences as fundamental to the city's culinary identity, alongside contemporary use of local olive oil, dairy, cheese, produce, fish and meat. The tourism portal highlights morning koulouri, bougatsa, meze, seafood, trigona panoramatos and the historic Kapani and Modiano markets. The Thessaloniki Food Festival, launched in 2011, connects food heritage with public events and local business. Explore the city through its markets, bakeries, neighborhood tavernas and the cultural histories behind its food.",
+    foods:["Bougatsa","Koulouri Thessalonikis","Trigona Panoramatos","Meze and tsipouro pairings","Soutzoukakia","Fresh seafood and mussels","Local cheeses, olive oil and seasonal produce","Tsoureki and syrup pastries"],
+    fieldwork:[
+      {name:"Explore Kapani and Modiano historic food markets",kind:"Market and ingredient research",why:"The Thessaloniki tourism portal identifies Kapani and Modiano as key historic markets, with seafood, spices, local cheeses and traditional tavernas. Check current market trading hours, vendor availability and any renovation/access notices before visiting.",url:"https://www.thessalonikitourism.gr/index.php/en/blog-en/what-and-where-to-eat-in-thessaloniki-food-guide"},
+      {name:"Follow the city's multicultural food history",kind:"Food history and cultural exchange",why:"The municipal City of Gastronomy portal documents the influence of Ottoman, Jewish, Armenian and Asia Minor Greek communities on Thessaloniki's cuisine. Use this framework for interviews with bakers, market vendors and cooks, avoiding a single-origin account of local dishes.",url:"https://cityofgastronomy.thessaloniki.gr/en/"},
+      {name:"Compare bougatsa, koulouri and local pastry traditions",kind:"Bakery craft and street-food research",why:"The tourism portal describes koulouri as a morning street-food ritual and bougatsa as a handmade phyllo pastry with custard, cheese, meat or spinach fillings. Compare bakeries and document variations in dough, filling and serving style.",url:"https://www.thessalonikitourism.gr/index.php/en/blog-en/what-and-where-to-eat-in-thessaloniki-food-guide"},
+      {name:"Track the Thessaloniki Food Festival",kind:"Food festival and culinary-sector research",why:"The municipal City of Gastronomy portal describes the Thessaloniki Food Festival as an ongoing city initiative launched in 2011. Check the current municipal calendar for event dates, workshops and participating producers.",url:"https://cityofgastronomy.thessaloniki.gr/en/"}
+    ],
+    season:"The municipal portal describes year-round food activity and the long-running Food Festival but does not confirm future dates. Seafood, produce and festival programmes vary; confirm current schedules and vendor operations.",
+    sources:[
+      {label:"UNESCO — Thessaloniki Creative City of Gastronomy",url:"https://www.unesco.org/en/creative-cities/thessaloniki"},
+      {label:"Municipality of Thessaloniki — City of Gastronomy portal",url:"https://cityofgastronomy.thessaloniki.gr/en/"},
+      {label:"Thessaloniki Tourism — What and where to eat",url:"https://www.thessalonikitourism.gr/index.php/en/blog-en/what-and-where-to-eat-in-thessaloniki-food-guide"}
+    ],
+    status:"UNESCO, municipal and city tourism sources. Market hours, restaurant menus and Food Festival schedules should be checked shortly before travel."
+  },
+  {
+    id:"uccn-ski", name:"Usuki", country:"Japan", focus:"Fermentation and brewing culture, organic agriculture, frugal home cooking and local food circularity",
+    geographicScope:"Usuki city, Oita Prefecture, Kyushu, Japan. Fermentation producers and agricultural experiences are located across the city and its surrounding rural areas.",
+    lastVerified:"2026-12-28", verificationStatus:"Verified against UNESCO, the Usuki Creative City of Gastronomy Promotion Council and the Usuki Tourism Association. Brewery visits and open-house schedules require direct confirmation.",
+    overview:"Usuki’s food culture is shaped by soft local water, a fermentation industry dating to around 1600 and a tradition of frugal household cooking. UNESCO highlights miso, soy sauce, sake and shochu production alongside organic farming, slow food and compost made from cut vegetation. The official city gastronomy portal documents traditional dishes such as O-han (yellow rice) served with kayaku vegetable and fish soup, and the local Kirasumameshi preparation. Three long-running miso and soy-sauce makers remain active in the central area, while local breweries continue sake and shochu production. Usuki is a strong fieldwork destination for fermentation science, water quality, circular agriculture and the preservation of household recipes.",
+    foods:["O-han (gardenia-yellow rice)","Kayaku vegetable and fish soup","Kirasumameshi (fish and okara rice dish)","Local miso","Usuki soy sauce","Sake and shochu","Miso- and soy-sauce-based dishes"],
+    fieldwork:[
+      {name:"Study Usuki's historic miso and soy-sauce producers",kind:"Fermentation and food chemistry",why:"The official city gastronomy portal identifies Kani Shoyu, Fundokin Shoyu and Fujijin Shoyu as active local producers, with histories dating to 1600, 1861 and 1883. Confirm factory tours, tastings, shop hours and any visitor restrictions directly with each producer.",url:"https://gastronomy-usuki.com/en/about/gastronomy_fermentation"},
+      {name:"Research the sake and shochu brewing network",kind:"Brewing craft and local agriculture",why:"The official portal describes four local sake breweries and a joint annual open-house event. It also documents the use of local agricultural products and circular production initiatives. Confirm the current participating breweries and next open-house dates before travel.",url:"https://gastronomy-usuki.com/en/about/gastronomy_fermentation"},
+      {name:"Learn about O-han, kayaku and Kirasumameshi",kind:"Traditional household cooking",why:"The Usuki gastronomy portal and tourism association document O-han, a yellow rice colored with gardenia, kayaku soup and Kirasumameshi made with small fish and okara. Use these as starting points for local restaurant and cook interviews.",url:"https://gastronomy-usuki.com/en/about"},
+      {name:"Trace composting and organic agriculture",kind:"Circular food systems and soil science",why:"UNESCO and the city portal describe mature compost produced from cut vegetation and the use of certified organic vegetables, including for school lunches. Confirm whether public farm visits or food-education sessions are available through the city promotion council.",url:"https://www.unesco.org/en/creative-cities/usuki"}
+    ],
+    season:"The city describes a shared sake-brewery open house each year in May; this is a recurring programme reference, not confirmation of the next edition's dates. Brewery tours, tastings and farm visits require direct confirmation.",
+    sources:[
+      {label:"UNESCO — Usuki Creative City of Gastronomy",url:"https://www.unesco.org/en/creative-cities/usuki"},
+      {label:"Usuki Creative City of Gastronomy Promotion Council — About",url:"https://gastronomy-usuki.com/en/about"},
+      {label:"Usuki Creative City — Fermentation and brewing culture",url:"https://gastronomy-usuki.com/en/about/gastronomy_fermentation"},
+      {label:"Usuki Tourism Association — English visitor information",url:"https://www.usuki-kanko.com/english"}
+    ],
+    status:"UNESCO, municipal gastronomy council and tourism association sources. Brewery and factory visits require direct confirmation; food traditions are not assumed to be universally available in every restaurant."
+  },
+  {
+    id:"uccn-attambang", name:"Battambang", country:"Cambodia", focus:"Khmer rice culture, river foodways, prahok fermentation, rice-paper craft and countryside food producers",
+    geographicScope:"Battambang city and surrounding agricultural province in northwestern Cambodia. Rice-paper makers, bamboo-rice producers and some cooking experiences are based in rural villages outside the city centre.",
+    lastVerified:"2026-12-28", verificationStatus:"Verified against UNESCO and a current local culinary tour operator's published experience listings. The UNESCO profile includes historical market and food-street initiatives; current operation requires confirmation.",
+    overview:"Battambang's gastronomy is rooted in rice cultivation, river and freshwater resources, traditional Khmer cooking and small-scale food production. UNESCO identifies rice-based products as a key contributor to the city's development and documents past initiatives around a riverbank night market, food street and recycling/compost systems. A local culinary operator describes village food crafts including handmade rice paper, fermented prahok, fish amok and kralan (sticky rice cooked in bamboo). Battambang's food story links the rice bowl landscape with household fermentation, rural cottage industries and contemporary culinary tourism.",
+    foods:["Fish amok","Prahok (fermented fish paste)","Kralan (sticky rice cooked in bamboo)","Battambang rice and rice-based products","Handmade rice paper","Teuk kroeung and local dipping sauces","Freshwater fish and seasonal produce"],
+    fieldwork:[
+      {name:"Join a morning food tour and countryside producer route",kind:"Market, street food and cottage-industry visit",why:"A local Battambang food-tour operator lists morning tuk-tuk tours visiting local food vendors and countryside cottage industries, including rice-paper making and kralan cooked over open fires. Confirm the current operator, itinerary, price, language and availability before booking.",url:"https://www.battambangfoodtours.com/"},
+      {name:"Learn about prahok fermentation and fish amok",kind:"Fermentation and traditional cooking",why:"The local operator describes generational prahok fermentation and fish amok prepared with fresh river fish and hand-pounded lemongrass paste. Use this as a practical lead for a cooking class or cook interview; verify ingredients and methods with the local practitioner.",url:"https://www.battambangfoodtours.com/"},
+      {name:"Explore Battambang's rice-paper cottage industry",kind:"Rural food craft and agricultural value chain",why:"The operator lists village visits to handmade rice-paper producers and a market-to-home cooking class. Confirm community consent, travel time, producer access and whether the experience is currently operating.",url:"https://www.battambangfoodtours.com/"},
+      {name:"Research the riverfront food street and night-market initiatives",kind:"Urban food culture and sustainability",why:"UNESCO documents the riverbank night market and the renovation of Battambang food street along the Sangke River, inaugurated during the 2020 River Festival. This is historical project information; verify current venue operation, vendor participation and any waste/compost programme locally.",url:"https://www.unesco.org/en/creative-cities/battambang"}
+    ],
+    season:"Rice harvests and rural producer access vary by season. UNESCO's riverfront market and food-street descriptions include historical initiatives; confirm present-day operation. Tour dates and prices should be verified directly with the operator.",
+    sources:[
+      {label:"UNESCO — Battambang Creative City of Gastronomy",url:"https://www.unesco.org/en/creative-cities/battambang"},
+      {label:"UNESCO — Battambang and sustainable gastronomy",url:"https://www.unesco.org/en/articles/battambang-cambodias-first-unesco-creative-city-shows-what-sustainable-gastronomy-means-khmer"},
+      {label:"Battambang Food Tours — current culinary experiences and workshops",url:"https://www.battambangfoodtours.com/"},
+      {label:"Asia News Network — Battambang's local culinary specialties",url:"https://asianews.network/unesco-formally-list-battambang-gastronomy/"}
+    ],
+    status:"UNESCO and a local operator's current experience listings. Rural food-craft activities are outside the city centre; confirm operator credentials, community access, transport, price and dates."
+  },
+  {
+    id:"uccn-haozho", name:"Chaozhou", country:"China", focus:"Teochew cuisine, Gongfu tea culture, seafood, refined cooking and a large living snack tradition",
+    geographicScope:"Chaozhou city, Guangdong Province, China, within the wider Chaoshan cultural and culinary region. Some ingredients and food traditions are shared with nearby Shantou and Jieyang.",
+    lastVerified:"2026-12-28", verificationStatus:"Verified against UNESCO and China Daily reporting on Teochew cuisine. The dedicated city gastronomy portal was intermittently unavailable during this review; its official city profile should be rechecked when accessible.",
+    overview:"Chaozhou is the historic centre of Teochew cuisine and Gongfu tea culture. UNESCO describes the city as having more than 1,600 years of history and a rich culinary repertoire of over 500 dishes, 300 snacks and 100 condiments. The city is known as a land of fish and rice, with local olive and tea production and a strong connection to seafood. China Daily's reporting on Chaoshan cuisine describes its emphasis on clean, ingredient-led flavors and examples such as oyster omelette, braised goose, cooked fish, porridge and rice snacks. Study Chaozhou through its tea rituals, seafood cookery, braising techniques, snacks and the relationship between food and local hospitality.",
+    foods:["Teochew cuisine","Gongfu tea","Teochew braised goose","Oyster omelette","Fresh cooked fish and seafood","Rice porridge and rice snacks","Local olives and tea","Traditional condiments and dipping sauces"],
+    fieldwork:[
+      {name:"Experience a Gongfu tea service",kind:"Tea culture and hospitality ritual",why:"UNESCO identifies Chaozhou Gongfu tea as a distinctive cultural treasure of the city. Seek a local tea house or tea practitioner who can explain tea selection, brewing vessels, water temperature, multiple infusions and the social role of the ritual; confirm current visitor access.",url:"https://www.unesco.org/en/creative-cities/chaozhou"},
+      {name:"Study Teochew cuisine and braising traditions",kind:"Culinary technique and food history",why:"UNESCO describes Chaozhou as the birthplace of Chaozhou cuisine, while China Daily documents the region's clean, ingredient-led style and examples such as braised goose and oyster omelette. Compare techniques and local variations with cooks rather than treating one dish as universal.",url:"https://www.chinadaily.com.cn/a/201611/25/WS5a2b7b0fa310eefe3e9a07b0.html"},
+      {name:"Explore Chaozhou's snack and condiment repertoire",kind:"Street food and ingredient research",why:"UNESCO describes a very large local repertoire of dishes, snacks and condiments and more than 100 annual food-related conferences, exhibitions, festivals and contests. Use the city gastronomy portal when available and confirm current public events and food streets with local sources.",url:"https://www.unesco.org/en/creative-cities/chaozhou"},
+      {name:"Track the city's culinary festivals and international exchange",kind:"Food heritage and creative-economy research",why:"UNESCO identifies food exhibitions and festivals linked to major traditional celebrations, including Spring Festival, Lantern Festival and Dragon Boat Festival. These are recurring cultural contexts, not confirmed future schedules; verify current event programmes and public access.",url:"https://www.unesco.org/en/creative-cities/chaozhou"}
+    ],
+    season:"UNESCO documents food events linked to major traditional festivals but does not provide future dates in the city profile. Confirm current festival programmes, market hours and visitor access locally.",
+    sources:[
+      {label:"UNESCO — Chaozhou Creative City of Gastronomy",url:"https://www.unesco.org/en/creative-cities/chaozhou"},
+      {label:"China Daily — Chaoshan cuisine and its ingredient-led style",url:"https://www.chinadaily.com.cn/a/201611/25/WS5a2b7b0fa310eefe3e9a07b0.html"},
+      {label:"Chaozhou City of Gastronomy — official portal",url:"https://www.czcityofgastronomy.com/"}
+    ],
+    status:"UNESCO and secondary reporting. Chaozhou's cuisine is shared across the wider Chaoshan region; confirm current public access to tea experiences, culinary events and city gastronomy programme."
   }
 
 ];

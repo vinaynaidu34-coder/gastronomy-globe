@@ -155,3 +155,14 @@ Four additional city guides have been added: Phetchaburi, Rouen, Saint Petersbur
 - Santa Maria da Feira: Fogaça da Feira, Fogaceiras Festival, Regueifa Doce, local fruit, dairy, fish and community agricultural traditions.
 
 All four profiles record geographic scope, last-verified date and verification status. Historical event dates are distinguished from future programmes; market schedules, producer access and current venue operations require confirmation.
+
+## Researched field-guide batch 12 (28 December 2026)
+
+Four additional city guides have been added: Thessaloniki, Usuki, Battambang and Chaozhou.
+
+- Thessaloniki: multicultural Macedonian food heritage, bougatsa, koulouri, trigona, meze and the Kapani/Modiano markets.
+- Usuki: miso, soy sauce, sake, shochu, O-han, kayaku and Kirasumameshi; fermentation producers and circular organic agriculture.
+- Battambang: rice culture, fish amok, prahok, kralan and handmade rice paper; rural producer tours and cooking classes with a local operator.
+- Chaozhou: Teochew cuisine, Gongfu tea, braised goose, oyster omelette, seafood, snacks and traditional condiments.
+
+All four profiles record geographic scope, last-verified date and verification status. Rural food-craft experiences, current market schedules and future festival dates require confirmation; regional culinary identities are not treated as exclusive to city boundaries.
