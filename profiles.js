@@ -757,10 +757,7 @@ window.GASTRONOMY_PROFILES = [
       {label:"Azerbaijan Travel — Lavangi and pumpkin-plov masterclasses",url:"https://azerbaijan.travel/culinary-masterclasses-lavangi-pumpkin-plov"}
     ],
     status:"UNESCO and official national tourism sources. Plantation visits and masterclasses may be seasonal and village-based; confirm current providers, transport and event dates."
-  }
-
-
-  ,
+  },
   {
     id:"uccn-hetchabri", name:"Phetchaburi", country:"Thailand", focus:"The City of Three Flavors: palm sugar, sea salt, key lime and royal-influenced regional cooking",
     geographicScope:"Phetchaburi city and province, Thailand, including agricultural communities and coastal areas such as Cha-am and Ban Laem. Some seafood and farm-producer experiences are outside the city centre.",
