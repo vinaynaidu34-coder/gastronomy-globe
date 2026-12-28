@@ -678,10 +678,7 @@ window.GASTRONOMY_PROFILES = [
       {label:"Qassim Tourism Portal — Klija Festival",url:"https://www.alqassim.gov.sa/QassimTourism/DestinationDetails/7?culture=en-US&ui-culture=en-US"}
     ],
     status:"UNESCO, official city gastronomy and regional tourism sources. Festival dates, date varieties available, market schedules and access to family producers require confirmation with local organizers."
-  }
-
-
-  ,
+  },
   {
     id:"uccn-ai-an", name:"Huai’an", country:"China", focus:"Huaiyang cuisine, freshwater aquaculture, Xuyi crayfish and Hongze Lake hairy crab",
     geographicScope:"Huai’an city, Jiangsu Province, China, including surrounding agricultural counties and the Xuyi/Hongze Lake food-producing areas. Xuyi crayfish and Hongze Lake hairy crab are regional products and should not be represented as originating in the city centre.",
