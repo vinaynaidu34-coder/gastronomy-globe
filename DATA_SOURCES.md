@@ -177,3 +177,14 @@ Four additional city guides have been added: Fribourg, Gangneung City, Herakleio
 - Iloilo City: La Paz batchoy, pancit molo, KBL, laswa, binakol, seafood, fiesta foodways and the city gastronomy directory.
 
 All four profiles record geographic scope, last-verified date and verification status. Regional producers and rural experiences are distinguished from city-centre offerings; market operations, producer access and future event dates require confirmation.
+
+## Researched field-guide batch 14 (28 December 2026)
+
+Four additional city guides have been added: Nkongsamba, Al-Madinah Al-Munawwarah, Cuenca and Kelowna.
+
+- Nkongsamba: Moungo coffee, Penja pepper, cocoa, local food festivals and local-authority gastronomy development projects. The Coffee Museum and Moungo Taste Trail are marked as planned projects, not assumed operational attractions.
+- Al-Madinah Al-Munawwarah: Ajwa, Safawi and Barni dates, chickpea-flour bread, sesame pastries, Suwaiqah and Al-Ainiyah markets, and the 2026 Dates Season (historical; ended 2 August 2026).
+- Cuenca: mote pillo, hornado, cuy, tamales, Corpus Christi sweets, Mercado 10 de Agosto and the municipal market network.
+- Kelowna: Syilx Okanagan food knowledge, Okanagan orchards, farm markets, wineries, farm-to-table cuisine and community food systems.
+
+All four profiles record geographic scope, last-verified date and verification status. Planned projects, historic festival dates and Indigenous cultural experiences are clearly distinguished from confirmed current visitor offerings.
