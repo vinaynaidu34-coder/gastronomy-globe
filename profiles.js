@@ -511,10 +511,7 @@ window.GASTRONOMY_PROFILES = [
       {label:"Peru official tourism portal — picanterías and Arequipa traditions (14 March 2022)",url:"https://peru.info/en-us/tourism/blogperu/3/16/did-you-know-that-picanterias-are-national-heritage--learn-about-this-and-other-arequipa-traditions"}
     ],
     status:"UNESCO and official national tourism sources. Festival details cited are historical; current picantería operations, public food events and market access require confirmation."
-  }
-
-
-  ,
+  },
   {
     id:"uccn-endigo", name:"Bendigo", country:"Australia", focus:"Dja Dja Wurrung and Taungurung food knowledge, regional agriculture and a contemporary sustainable food system",
     geographicScope:"Greater Bendigo and the wider UNESCO Creative City and Region of Gastronomy across nine local government areas in central Victoria, Australia. Harcourt and other regional food routes are outside Bendigo's urban centre.",
