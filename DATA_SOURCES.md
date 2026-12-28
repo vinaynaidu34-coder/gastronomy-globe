@@ -199,3 +199,14 @@ Four additional city guides have been added: Launceston, Lucknow, Manizales and 
 - Matosinhos: Atlantic Diet, traditional fishing, seaweed, Municipal Fresh Market, fish canning heritage, Rally Fish route and ocean sustainability.
 
 All four profiles record geographic scope, last-verified date and verification status. Rural and regional experiences are distinguished from city-centre offerings; market schedules, producer access, fishing seasons and future event dates require confirmation.
+
+## Researched field-guide batch 16 (28 December 2026) — completion of the 66-city directory
+
+Four final city guides have been added: Quanzhou, San Javier de Loncomilla, Songkhla and Zaragoza.
+
+- Quanzhou: Minnan maritime foodways, Misua Soup, Pork Zongzi, Stone-flower Jelly, coastal seafood and the Maritime Silk Road.
+- San Javier de Loncomilla: Maule Valley viticulture, País and Torontel heritage grapes, sun-dried wine, mistelas, artisanal spirits and rural food traditions.
+- Songkhla: Thai, Chinese and Muslim foodways; Songkhla Lake seabass; GI products; Khao Dok Rai rice; Saba Yoi Robusta coffee; palm-sugar spirits and Hat Yai fried chicken.
+- Zaragoza: Ternasco de Aragón PGI, migas, borage, Fuentes de Ebro onions, Aragón wines and olive oils, tapas, Mercado Central and chocolate heritage.
+
+**Coverage milestone:** all 66 UNESCO Cities of Gastronomy in the application directory now have source-attributed city field guides. Matara remains an additional independent culinary destination, not part of the 66-city UNESCO set. Every profile includes geographic scope, last-verified date and verification status. Future events, current operator access and market schedules remain subject to direct confirmation.
