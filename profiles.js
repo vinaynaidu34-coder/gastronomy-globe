@@ -354,10 +354,7 @@ window.GASTRONOMY_PROFILES = [
       {label:"Burgos official tourism — Morcilla de Burgos",url:"https://turismoburgos.org/morcilla-de-burgos/"}
     ],
     status:"UNESCO and official tourism sources. The Human Motors programme and Gastronomic District require current confirmation before being treated as bookable visitor experiences."
-  }
-
-
-  ,
+  },
   {
     id:"uccn-loriano-polis", name:"Florianópolis", country:"Brazil", focus:"Azorean and Indigenous foodways, oyster mariculture and the island’s seafood culture",
     geographicScope:"Florianópolis municipality, Santa Catarina, Brazil; island and mainland food routes. Oyster-mariculture references are associated with the municipality and its coastal production areas.",
