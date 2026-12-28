@@ -27,7 +27,7 @@ for (const p of profiles) {
   assert.ok(p.overview && p.foods.length >= 3 && p.fieldwork.length >= 1, p.name + ": incomplete field guide");
   assert.ok(p.sources.length >= 1 && p.sources.every(s => /^https?:\/\//.test(s.url)), p.name + ": source URLs required");
   if (["uccn-loriano-polis", "uccn-enaventra", "uccn-ochabamba", "uccn-anama-ity", "uccn-araty", "uccn-an-ntonio", "uccn-yonkarahisar", "uccn-reqipa", "uccn-endigo", "uccn-ergamo", "uccn-e-rida", "uccn-ortoviejo", "uccn-angzho", "uccn-verstrand-ermans", "uccn-ohicon", "uccn-raidah", "uccn-ai-an", "uccn-ermanshah", "uccn-ching", "uccn-ankaran"].includes(p.id)) {
-    assert.ok(p.geographicScope && p.lastVerified === "2026-12-28" && p.verificationStatus, p.name + ": Batch 6–9 provenance metadata required");
+    assert.ok(p.geographicScope && p.lastVerified === "2026-12-28" && p.verificationStatus, p.name + ": Batch 6–10 provenance metadata required");
   }
 }
 const html = fs.readFileSync("index.html", "utf8");
