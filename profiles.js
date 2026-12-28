@@ -594,10 +594,7 @@ window.GASTRONOMY_PROFILES = [
       {label:"Portoviejo municipal government",url:"https://www.portoviejo.gob.ec/"}
     ],
     status:"UNESCO and city programme material reproduced by The Food Capitals network. Confirm market location/hours, current festival dates, university programme access and regional producer visits before travel."
-  }
-
-
-  ,
+  },
   {
     id:"uccn-angzho", name:"Yangzhou", country:"China", focus:"Huaiyang cuisine, morning tea culture, refined dim sum and culinary skills transmission",
     geographicScope:"Yangzhou city, Jiangsu Province, China, within the Yangtze River Delta. The Huaiyang culinary tradition extends beyond Yangzhou across a broader regional food culture.",
