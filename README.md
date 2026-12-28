@@ -20,7 +20,7 @@ Open http://localhost:8000. A local server is recommended because the applicatio
 - Interactive destination map using Leaflet and OpenStreetMap
 - Searchable and region-filtered starter destination directory
 - UNESCO profile links and explicit starter-data caveats
-- Twenty-two source-attributed city field guides covering Parma, Jeonju, Chengdu, Tucson, Bergen, Tsuruoka, Belém, Dénia, Gaziantep, Phuket, Macao, Hyderabad, Hatay, Belo Horizonte, Shunde, Popayán, Ensenada, Zahlé, Östersund, Rasht, Alba and Burgos
+- Twenty-six source-attributed city field guides covering Parma, Jeonju, Chengdu, Tucson, Bergen, Tsuruoka, Belém, Dénia, Gaziantep, Phuket, Macao, Hyderabad, Hatay, Belo Horizonte, Shunde, Popayán, Ensenada, Zahlé, Östersund, Rasht, Alba, Burgos, Florianópolis, Buenaventura, Cochabamba and Panama City
 - Fieldwork anchors for producer visits, food workshops, living agricultural heritage and comparative tastings
 - Seasonal guidance that distinguishes indicative produce windows from confirmed event dates
 - Searchable field guides with source and verification notes
@@ -35,7 +35,7 @@ Open http://localhost:8000. A local server is recommended because the applicatio
 
 This project is the **UNESCO-oriented culinary travel application**. It is separate from any food-health, disease-prevalence or molecular-gastronomy research archive.
 
-The directory currently contains 66 unique cities returned by UNESCO’s official Gastronomy-filtered Creative Cities directory, with designation years. The source is the official UNESCO directory; designation status should be rechecked periodically because the network changes. Foodway notes are concise editorial descriptors, not fully researched cultural histories. Twenty-two deeper city field guides are included across five researched batches; each links to institutional, UNESCO or official destination sources and states its verification limitations. Forty-four of the 66 designated cities still need full field guides. The existing guides are not exhaustive histories and should not be generalized to every community in a city. They are not exhaustive histories and should not be generalized to every community in a city. A separate Matara record is explicitly labelled as a culinary destination, not a UNESCO-designated City of Gastronomy.
+The directory currently contains 66 unique cities returned by UNESCO’s official Gastronomy-filtered Creative Cities directory, with designation years. The source is the official UNESCO directory; designation status should be rechecked periodically because the network changes. Foodway notes are concise editorial descriptors, not fully researched cultural histories. Twenty-two deeper city field guides are included across five researched batches; each links to institutional, UNESCO or official destination sources and states its verification limitations. Forty of the 66 designated cities still need full field guides. The existing guides are not exhaustive histories and should not be generalized to every community in a city. They are not exhaustive histories and should not be generalized to every community in a city. A separate Matara record is explicitly labelled as a culinary destination, not a UNESCO-designated City of Gastronomy.
 
 Do not interpret sample seasonal descriptions as confirmed event dates. Event schedules, access, prices, opening hours, trail conditions, transport and operator availability must be checked with local organizers and providers before travel.
 
