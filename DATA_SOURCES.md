@@ -111,3 +111,14 @@ Four additional city guides have been added: Paraty, San Antonio, Afyonkarahisar
 - Arequipa: picanterías as National Cultural Heritage, rocoto relleno, solterito, adobo, chupe de camarones and corn-based chicha traditions.
 
 All four profiles record geographic scope, last-verified date and verification status. Historic event calendars and older venue-opening reports are not treated as current confirmations. District-level products and community experiences are explicitly distinguished from the city centre.
+
+## Researched field-guide batch 8 (28 December 2026)
+
+Four additional city guides have been added: Bendigo, Bergamo, Mérida and Portoviejo.
+
+- Bendigo: Dja Dja Wurrung and Taungurung Country, Traditional Owner food knowledge, the regional food system, Harcourt apples and Greater Bendigo's 2025–2029 Gastronomy Action Plan. The designation covers a nine-local-government-area region.
+- Bergamo: Orobic Cheese Valleys, PDO cheeses, casoncelli, polenta taragna, dairy visits and recurring cheese/pasta festivals.
+- Mérida: Maya and Hispanic Yucatecan food heritage, maize, Mercado Lucas de Gálvez, municipal dish documentation and a state-tourism-listed cooking class with market visit.
+- Portoviejo: Montubio foodways, viche, tonga, plantain and peanut ingredients, Mercadazo, Culinary Cup, food festivals and the Universidad Técnica de Manabí Culinary Lab.
+
+All four profiles record geographic scope, last-verified date and verification status. Published market hours, experience prices, recurring festival descriptions and venue programmes are treated as leads requiring confirmation, not guaranteed current availability.
