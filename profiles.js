@@ -513,4 +513,90 @@ window.GASTRONOMY_PROFILES = [
     status:"UNESCO and official national tourism sources. Festival details cited are historical; current picantería operations, public food events and market access require confirmation."
   }
 
+
+  ,
+  {
+    id:"uccn-endigo", name:"Bendigo", country:"Australia", focus:"Dja Dja Wurrung and Taungurung food knowledge, regional agriculture and a contemporary sustainable food system",
+    geographicScope:"Greater Bendigo and the wider UNESCO Creative City and Region of Gastronomy across nine local government areas in central Victoria, Australia. Harcourt and other regional food routes are outside Bendigo's urban centre.",
+    lastVerified:"2026-12-28", verificationStatus:"Verified against UNESCO search results, the official Bendigo Gastronomy portal and current City of Greater Bendigo strategy/action-plan material.",
+    overview:"Bendigo’s gastronomy is a regional food-system story rather than a city-only restaurant guide. The City of Greater Bendigo’s 2025–2029 Gastronomy Action Plan acknowledges Dja Dja Wurrung and Taungurung Country and identifies Traditional Owner food knowledge, local producers, markets, restaurants and food festivals as part of the region’s identity. UNESCO describes the area’s long-standing First Nations food system and the multicultural layers added through gold-rush migration. The official regional gastronomy portal highlights Harcourt apples, roadside produce, local food stories and a network of food and drink businesses. Approach this destination through Country, agricultural production, cultural knowledge and contemporary regional supply chains.",
+    foods:["Harcourt apples and regional orchard produce","First Nations food knowledge and ingredients (learn from Traditional Owners)","Regional vegetables and farm produce","Local wines, beer and cider","Multicultural food traditions shaped by gold-rush migration"],
+    fieldwork:[
+      {name:"Explore the Bendigo and Region Gastronomy Guide",kind:"Regional food-route planning",why:"The official regional gastronomy portal links to an interactive guide covering food stories, producers and visitor experiences across the region. Check the current guide for participating businesses, opening hours and transport between towns.",url:"https://bendigogastronomy.com.au/"},
+      {name:"Study Dja Dja Wurrung and Taungurung food knowledge through the City’s strategy",kind:"First Nations food systems and cultural learning",why:"The City of Greater Bendigo’s 2025–2029 action plan acknowledges Traditional Owners and makes First Nations food knowledge central to the region’s gastronomy work. Prioritize experiences led and authorized by Traditional Owner organizations; do not treat cultural knowledge as a generic tourist demonstration.",url:"https://www.bendigo.vic.gov.au/sites/default/files/2025-10/City-Greater-Bendigo-Gastronomy-Action-Plan-2025-2029.pdf"},
+      {name:"Trace the Greater Bendigo food system",kind:"Food systems and sustainability research",why:"The municipal Food System Strategy describes the full chain from production and processing to distribution, consumption and waste recovery. It provides a framework for comparing local agriculture, food access, markets and circular food initiatives.",url:"https://www.bendigo.vic.gov.au/community-services/community-and-care/greater-bendigo-food-system"},
+      {name:"Follow the Harcourt orchard and roadside-produce story",kind:"Regional producer and harvest research",why:"The official Bendigo Gastronomy portal documents Harcourt’s apple-growing identity and roadside produce stalls. Confirm harvest timing, farm-gate availability, public access and any direct-purchase arrangements with each producer.",url:"https://bendigogastronomy.com.au/"}
+    ],
+    season:"Apple availability and orchard experiences are seasonal and vary by producer. The regional portal identifies Harcourt apples but does not guarantee a current harvest window; check local producer notices and the interactive regional guide. Food events require current organizer confirmation.",
+    sources:[
+      {label:"UNESCO — Bendigo Creative City of Gastronomy",url:"https://www.unesco.org/en/creative-cities/bendigo"},
+      {label:"Bendigo and Region Gastronomy — official regional portal",url:"https://bendigogastronomy.com.au/"},
+      {label:"City of Greater Bendigo — Food System Strategy",url:"https://www.bendigo.vic.gov.au/community-services/community-and-care/greater-bendigo-food-system"},
+      {label:"City of Greater Bendigo — Gastronomy Action Plan 2025–2029",url:"https://www.bendigo.vic.gov.au/sites/default/files/2025-10/City-Greater-Bendigo-Gastronomy-Action-Plan-2025-2029.pdf"}
+    ],
+    status:"UNESCO and municipal strategy sources. The designation covers a nine-local-government-area region; regional activities may require substantial travel from Bendigo. First Nations experiences must be community-led and authorized."
+  },
+  {
+    id:"uccn-ergamo", name:"Bergamo", country:"Italy", focus:"Orobic Cheese Valleys, PDO dairy traditions, casoncelli and polenta culture",
+    geographicScope:"Bergamo city and the wider Bergamo province, including Orobic Alpine valleys and dairy-producing communities. Several cheeses and food festivals are associated with valley towns rather than the city centre.",
+    lastVerified:"2026-12-28", verificationStatus:"Verified against UNESCO and VisitBergamo's official destination content. Festival month references are recurring context, not confirmation of exact future dates.",
+    overview:"Bergamo’s gastronomy is anchored in the Orobic Alps and the Cheese Valleys, where mountain pastures and long-standing dairy skills support a distinctive cheese culture. VisitBergamo identifies nine PDO cheeses from the province and names products such as Strachitunt, Formai de Mut, Branzi, Bitto and Taleggio. In the city and surrounding area, casoncelli stuffed pasta and polenta are central food traditions; polenta taragna combines cornmeal with butter and local cheese. The regional food story connects pastoral landscapes, dairy production, family recipes and contemporary producer tourism.",
+    foods:["Casoncelli alla bergamasca","Polenta and polenta taragna","Strachitunt PDO","Formai de Mut dell’Alta Valle Brembana PDO","Taleggio PDO","Branzi and Bitto cheeses","Moscato di Scanzo"],
+    fieldwork:[
+      {name:"Visit a dairy in the Cheese Valleys",kind:"Dairy producer and mountain food-system research",why:"VisitBergamo describes the region’s dairy tradition and encourages visits to local dairies, each specializing in particular cheeses. Contact producers directly to confirm tours, tastings, transport and seasonal farm access.",url:"https://www.visitbergamo.net/en/oggetto/cheese-valleys/"},
+      {name:"Learn the casoncelli tradition",kind:"Traditional pasta craft",why:"The official destination guide explains the stuffed pasta’s filling and protected specification, and identifies workshops where visitors can learn to make it. Confirm workshop dates, language, price and minimum group size with the provider.",url:"https://www.visitbergamo.net/en/oggetto/viaggio-nei-sapori/"},
+      {name:"Compare polenta and polenta taragna across the valleys",kind:"Regional staple and ingredient study",why:"VisitBergamo describes polenta as a peasant staple and polenta taragna as a version enriched with butter and local cheeses. Compare city and valley preparations while recording the cheese and cornmeal used by each cook.",url:"https://www.visitbergamo.net/en/oggetto/i-casoncelli-e-la-polenta/"},
+      {name:"Research FORME and De Casoncello food festivals",kind:"Cheese and pasta event research",why:"VisitBergamo describes FORME as an annual October cheese festival and De Casoncello as a festival dedicated to the traditional stuffed pasta. These are recurring-event references; verify exact dates, venue and current programme before booking travel.",url:"https://www.visitbergamo.net/en/oggetto/cheese-valleys/"}
+    ],
+    season:"VisitBergamo describes FORME as an October event and the Festa della Taragna as a September gathering in Stabello; these are indicative recurring windows, not confirmed future dates. Cheese production and dairy visits are producer-specific; confirm access directly.",
+    sources:[
+      {label:"UNESCO — Bergamo Creative City of Gastronomy",url:"https://www.unesco.org/en/creative-cities/bergamo"},
+      {label:"VisitBergamo — Journey into flavors",url:"https://www.visitbergamo.net/en/oggetto/viaggio-nei-sapori/"},
+      {label:"VisitBergamo — Cheese Valleys",url:"https://www.visitbergamo.net/en/oggetto/cheese-valleys/"},
+      {label:"VisitBergamo — Casoncelli and polenta",url:"https://www.visitbergamo.net/en/oggetto/i-casoncelli-e-la-polenta/"}
+    ],
+    status:"UNESCO and official destination authority sources. Cheese valleys and producer visits extend beyond the city; verify dairy access, workshop availability and festival dates directly."
+  },
+  {
+    id:"uccn-e-rida", name:"Mérida", country:"Mexico", focus:"Maya and Yucatecan food heritage, maize, local markets and hands-on regional cooking",
+    geographicScope:"Mérida city, Yucatán, Mexico, with dishes and ingredients rooted in the wider Yucatán Peninsula. The profile distinguishes city-based markets and cooking experiences from wider regional food traditions.",
+    lastVerified:"2026-12-28", verificationStatus:"Verified against UNESCO, the Mérida municipal gastronomy page and Yucatán state tourism listings. Published market hours and cooking-class details should be reconfirmed before visiting.",
+    overview:"Mérida’s cuisine is shaped by Maya and Hispanic histories, with later Caribbean, European and other influences. The municipal government identifies maize as a central ingredient and highlights sopa de lima, papadzul, huevos motuleños, panuchos and dzotolbichay. Yucatán’s state tourism portal documents Mercado Lucas de Gálvez as a place to encounter regional produce, spices, meats, traditional foods and local craft. The city’s UNESCO profile connects gastronomy to Maya heritage, local employment and support for family businesses and culinary professionals. Approach Mérida through the relationship between maize, local ingredients, Maya food knowledge, markets and contemporary Yucatecan kitchens.",
+    foods:["Cochinita pibil","Sopa de lima","Papadzul","Huevos motuleños","Panuchos and salbutes","Relleno negro","Pavo-based regional dishes","Achiote, bitter orange and habanero"],
+    fieldwork:[
+      {name:"Explore Mercado Lucas de Gálvez",kind:"Public market and ingredient research",why:"Yucatán’s official tourism portal describes the market’s regional fruit and vegetable stalls, meats, spices, panuchos, salbutes, caldo de pavo, relleno negro and traditional sweets. The listing gives daily public hours, but reconfirm current access and hours before travel.",url:"https://yucatan.travel/sabores/267-mercado-lucas-de-galvez/"},
+      {name:"Take a Yucatecan cooking class with a market visit",kind:"Hands-on culinary learning",why:"The state tourism portal lists a Casa Lecanda cooking class using local seasonal products and describes the option to visit a market with the chef to select ingredients. The listing includes reservation contacts and indicative details; confirm current price, schedule, minimum group size and availability directly.",url:"https://yucatan.travel/sabores/297-clases-de-cocina-en-casa-lecanda/"},
+      {name:"Study the municipal account of traditional Yucatecan dishes",kind:"Food history and local cultural context",why:"Mérida’s municipal gastronomy page describes the Maya and Hispanic foundations of local cooking, maize as a staple and representative dishes including sopa de lima, papadzul, huevos motuleños and panuchos. Use this local source alongside community voices and contemporary cooks.",url:"https://www.merida.gob.mx/municipio/sitiosphp/merida/php/gastronomia.php"},
+      {name:"Research Mérida’s gastronomy festivals and family-business initiatives",kind:"Food culture and creative economy",why:"UNESCO describes the Mérida Gastronomy Festival, Koobén Festival and community Chicharra Festival as platforms for culinary professionals and local identity, alongside support for Maya family businesses. These references are not future date confirmations; check current municipal and organizer calendars.",url:"https://www.unesco.org/en/creative-cities/merida"}
+    ],
+    season:"The market listing is presented as year-round, but individual ingredients and dishes vary. Confirm market operations and cooking-class availability shortly before travel. UNESCO's festival references are not current event dates.",
+    sources:[
+      {label:"UNESCO — Mérida Creative City of Gastronomy",url:"https://www.unesco.org/en/creative-cities/merida"},
+      {label:"Mérida municipal government — Gastronomía",url:"https://www.merida.gob.mx/municipio/sitiosphp/merida/php/gastronomia.php"},
+      {label:"Yucatán state tourism — Mercado Lucas de Gálvez",url:"https://yucatan.travel/sabores/267-mercado-lucas-de-galvez/"},
+      {label:"Yucatán state tourism — Casa Lecanda cooking classes",url:"https://yucatan.travel/sabores/297-clases-de-cocina-en-casa-lecanda/"}
+    ],
+    status:"UNESCO, municipal and state tourism sources. Confirm current market hours, cooking-class price and availability, and festival dates; broader Yucatán dishes are not all unique to Mérida."
+  },
+  {
+    id:"uccn-ortoviejo", name:"Portoviejo", country:"Ecuador", focus:"Manabí Montubio foodways, viche, plantain and peanut cookery, culinary festivals and research",
+    geographicScope:"Portoviejo city and the wider Manabí province, Ecuador. Some ingredients, producers and community traditions belong to the provincial food system rather than the urban centre alone.",
+    lastVerified:"2026-12-28", verificationStatus:"Verified against UNESCO and The Food Capitals member-city profile, which credits Portoviejo's municipal government and Universidad Técnica de Manabí for programme material. Current event dates and venue operations require confirmation.",
+    overview:"Portoviejo is the capital of Manabí and a centre of coastal agriculture, maritime production and Montubio food heritage. UNESCO describes a food economy grounded in agriculture and the sea, with traditional dishes meeting contemporary techniques. The Food Capitals member-city profile identifies green plantain, peanuts, artisanal cheese and Pacific seafood as core ingredients and names viche and tonga as emblematic preparations. The city’s gastronomy programme links traditional cooks, professional chefs, culinary education and public markets, making Portoviejo a useful place to study how food heritage supports livelihoods and regional identity.",
+    foods:["Viche de pescado","Tonga","Green plantain preparations","Peanut-based sauces and stews","Artisanal Manabí cheeses","Pacific seafood","Bollo de pescado and other regional preparations"],
+    fieldwork:[
+      {name:"Visit Mercadazo at Plaza Central",kind:"Public food market and popular cuisine",why:"The Food Capitals city profile identifies Mercadazo as a central hub for Portoviejo's urban gastronomy and local food artisans. Its page describes continuous daily operation; verify the current location, actual hours, vendors and visitor access before relying on that schedule.",url:"https://www.thefoodcapitals.com/city-members/portoviejo"},
+      {name:"Research the Culinary Cup and local food festivals",kind:"Traditional cooking and culinary innovation",why:"The Food Capitals profile describes an annual Culinary Cup and seven cultural and culinary festivals celebrating dishes such as tonga and viche. These are recurring programme descriptions, not confirmed future dates; check the current municipal and organizer calendar.",url:"https://www.thefoodcapitals.com/city-members/portoviejo"},
+      {name:"Connect with the Universidad Técnica de Manabí Culinary Lab",kind:"Food science, training and product development",why:"The member-city profile describes a culinary lab developed with Universidad Técnica de Manabí to train young talent and research local ingredients for sustainable culinary innovation. Confirm current programme activity, public access and workshop availability with the university.",url:"https://www.thefoodcapitals.com/city-members/portoviejo"},
+      {name:"Trace Manabí ingredients from producer to plate",kind:"Regional food-system study",why:"UNESCO describes Portoviejo's agricultural and maritime economy, while The Food Capitals profile highlights plantain, peanuts, artisanal cheese and seafood. Use this as a framework for researching local farms, fisheries, cooks and food businesses across the province.",url:"https://www.unesco.org/en/creative-cities/portoviejo"}
+    ],
+    season:"No future festival dates are confirmed. Fish and seafood availability depends on species, season and local conditions; confirm current market operation, harvest practices and event schedules with organizers and producers.",
+    sources:[
+      {label:"UNESCO — Portoviejo Creative City of Gastronomy",url:"https://www.unesco.org/en/creative-cities/portoviejo"},
+      {label:"The Food Capitals — Portoviejo member-city profile and municipal programme",url:"https://www.thefoodcapitals.com/city-members/portoviejo"},
+      {label:"Portoviejo municipal government",url:"https://www.portoviejo.gob.ec/"}
+    ],
+    status:"UNESCO and city programme material reproduced by The Food Capitals network. Confirm market location/hours, current festival dates, university programme access and regional producer visits before travel."
+  }
+
 ];
