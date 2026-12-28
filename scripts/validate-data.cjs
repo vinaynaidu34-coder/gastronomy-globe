@@ -20,13 +20,13 @@ const profileSource = fs.readFileSync("profiles.js", "utf8");
 const profileSandbox = { window: {} };
 vm.runInNewContext(profileSource, profileSandbox);
 const profiles = profileSandbox.window.GASTRONOMY_PROFILES;
-assert.equal(profiles.length, 46, "Expected forty-six researched city field guides after Batch 11");
+assert.equal(profiles.length, 50, "Expected fifty researched city field guides after Batch 12");
 assert.equal(new Set(profiles.map(p => p.id)).size, profiles.length, "Profile IDs must be unique");
 for (const p of profiles) {
   assert.ok(cities.some(c => c.id === p.id && c.verified), p.name + ": profile must map to a verified UNESCO city");
   assert.ok(p.overview && p.foods.length >= 3 && p.fieldwork.length >= 1, p.name + ": incomplete field guide");
   assert.ok(p.sources.length >= 1 && p.sources.every(s => /^https?:\/\//.test(s.url)), p.name + ": source URLs required");
-  if (["uccn-loriano-polis", "uccn-enaventra", "uccn-ochabamba", "uccn-anama-ity", "uccn-araty", "uccn-an-ntonio", "uccn-yonkarahisar", "uccn-reqipa", "uccn-endigo", "uccn-ergamo", "uccn-e-rida", "uccn-ortoviejo", "uccn-angzho", "uccn-verstrand-ermans", "uccn-ohicon", "uccn-raidah", "uccn-ai-an", "uccn-ermanshah", "uccn-ching", "uccn-ankaran", "uccn-hetchabri", "uccn-oen", "uccn-aint-etersbrg", "uccn-anta-aria-da-eira"].includes(p.id)) {
+  if (["uccn-loriano-polis", "uccn-enaventra", "uccn-ochabamba", "uccn-anama-ity", "uccn-araty", "uccn-an-ntonio", "uccn-yonkarahisar", "uccn-reqipa", "uccn-endigo", "uccn-ergamo", "uccn-e-rida", "uccn-ortoviejo", "uccn-angzho", "uccn-verstrand-ermans", "uccn-ohicon", "uccn-raidah", "uccn-ai-an", "uccn-ermanshah", "uccn-ching", "uccn-ankaran", "uccn-hetchabri", "uccn-oen", "uccn-aint-etersbrg", "uccn-anta-aria-da-eira", "uccn-hessaloniki", "uccn-ski", "uccn-attambang", "uccn-haozho"].includes(p.id)) {
     assert.ok(p.geographicScope && p.lastVerified === "2026-12-28" && p.verificationStatus, p.name + ": Batch 6–11 provenance metadata required");
   }
 }
