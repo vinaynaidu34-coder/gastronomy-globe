@@ -166,3 +166,14 @@ Four additional city guides have been added: Thessaloniki, Usuki, Battambang and
 - Chaozhou: Teochew cuisine, Gongfu tea, braised goose, oyster omelette, seafood, snacks and traditional condiments.
 
 All four profiles record geographic scope, last-verified date and verification status. Rural food-craft experiences, current market schedules and future festival dates require confirmation; regional culinary identities are not treated as exclusive to city boundaries.
+
+## Researched field-guide batch 13 (28 December 2026)
+
+Four additional city guides have been added: Fribourg, Gangneung City, Herakleion and Iloilo City.
+
+- Fribourg: Gruyère and Vacherin Fribourgeois AOP, moitié-moitié fondue, cuchaule, biscômes and Bénichon traditions.
+- Gangneung City: Chodang tofu, potato ongshimi, mulhoe, jang-kalguksu, mountain greens, East Sea seafood and coffee culture.
+- Herakleion: Cretan diet, olive oil, edible greens, graviera, mizithra, apaki, kalitsounia, dakos and Peza/Archanes wine routes.
+- Iloilo City: La Paz batchoy, pancit molo, KBL, laswa, binakol, seafood, fiesta foodways and the city gastronomy directory.
+
+All four profiles record geographic scope, last-verified date and verification status. Regional producers and rural experiences are distinguished from city-centre offerings; market operations, producer access and future event dates require confirmation.
