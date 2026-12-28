@@ -841,10 +841,7 @@ window.GASTRONOMY_PROFILES = [
       {label:"ICFG — Santa Maria da Feira member-city profile",url:"https://icfg.global/cities/members/santa-maria-da-feira"}
     ],
     status:"UNESCO, municipal and ICFG sources. Food experiences extend across the municipality; confirm bakery visits, farm access, seasonal production and future festival details."
-  }
-
-
-  ,
+  },
   {
     id:"uccn-hessaloniki", name:"Thessaloniki", country:"Greece", focus:"Multicultural Macedonian cuisine, historic food markets, bougatsa, koulouri and meze traditions",
     geographicScope:"Thessaloniki city and its waterfront districts, with some seafood and regional produce sourced from the wider Central Macedonia region.",
